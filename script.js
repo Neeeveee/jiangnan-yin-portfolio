@@ -163,69 +163,6 @@ if (siteNav) {
   window.addEventListener("scroll", updateSiteNav, { passive: true });
 }
 
-const worksTimeline = document.querySelector("[data-works-timeline]");
-
-if (worksTimeline) {
-  const workRows = Array.from(worksTimeline.querySelectorAll("[data-work-row]"));
-  const timelineItems = Array.from(worksTimeline.querySelectorAll("[data-timeline-item]"));
-
-  const rowObserver = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          const index = entry.target.dataset.workIndex;
-          timelineItems
-            .find((item) => item.dataset.workIndex === index)
-            ?.classList.add("is-visible");
-        }
-      });
-    },
-    { rootMargin: "0px 0px -14% 0px", threshold: 0.22 }
-  );
-
-  workRows.forEach((row) => rowObserver.observe(row));
-
-  timelineItems.forEach((item) => {
-    item.addEventListener("click", (event) => {
-      const targetSelector = item.getAttribute("href");
-      const target = targetSelector ? document.querySelector(targetSelector) : null;
-
-      if (!target) return;
-
-      event.preventDefault();
-      target.scrollIntoView({ behavior: "smooth", block: "center" });
-    });
-  });
-
-  const updateWorksTimeline = () => {
-    const viewportFocus = window.innerHeight * 0.48;
-    let activeRow = null;
-    let activeDistance = Number.POSITIVE_INFINITY;
-
-    workRows.forEach((row) => {
-      const rect = row.getBoundingClientRect();
-      const rowFocus = rect.top + rect.height * 0.36;
-      const distance = Math.abs(rowFocus - viewportFocus);
-
-      if (rect.bottom > 0 && rect.top < window.innerHeight && distance < activeDistance) {
-        activeDistance = distance;
-        activeRow = row;
-      }
-    });
-
-    const activeIndex = activeRow?.dataset.workIndex;
-
-    workRows.forEach((row) => row.classList.toggle("is-active", row === activeRow));
-    timelineItems.forEach((item) => item.classList.toggle("is-active", item.dataset.workIndex === activeIndex));
-    worksTimeline.closest(".works-derek")?.classList.toggle("has-active", Boolean(activeRow));
-  };
-
-  updateWorksTimeline();
-  window.addEventListener("scroll", updateWorksTimeline, { passive: true });
-  window.addEventListener("resize", updateWorksTimeline);
-}
-
 const curtain = document.querySelector(".hero-curtain");
 
 if (curtain) {

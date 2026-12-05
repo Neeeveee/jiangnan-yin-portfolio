@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261105-footer">
+  <link rel="stylesheet" href="styles.css?v=20261205-contact-alignment">
 </head>
 <body class="landing-dark">
   <div class="progress-bar" aria-hidden="true"></div>
@@ -86,110 +86,72 @@
       </p>
     </section>
 
-    <section class="works-derek" id="works">
-      <div class="works-timeline-grid" data-works-timeline>
-        <aside class="works-notes-timeline reveal" aria-label="Project timeline">
-          <div class="notes-year-group">
-            <span class="notes-year">2026</span>
-            <div class="notes-list">
-              <a href="#work-beecue" class="notes-item" data-timeline-item data-work-index="0">
-                <span>2026 — Predictive Systems</span>
-                <strong>Bee Cue</strong>
-              </a>
-            </div>
-          </div>
-          <div class="notes-year-group">
-            <span class="notes-year">2025</span>
-            <div class="notes-list">
-              <a href="#work-pets" class="notes-item" data-timeline-item data-work-index="1">
-                <span>2025 — Service Design</span>
-                <strong>From the Pet's Perspective</strong>
-              </a>
-              <a href="#work-coralline" class="notes-item" data-timeline-item data-work-index="2">
-                <span>2025 — Smart Systems</span>
-                <strong>Coralline: Smart Purifier</strong>
-              </a>
-            </div>
-          </div>
-          <div class="notes-year-group">
-            <span class="notes-year">2024</span>
-            <div class="notes-list">
-              <a href="#work-earmura" class="notes-item" data-timeline-item data-work-index="3">
-                <span>2024 — Speculative Design</span>
-                <strong>EARMURA</strong>
-              </a>
-            </div>
-          </div>
-        </aside>
-
-        <div class="works-main">
-          <div class="works-section-label">
-            <span>Works</span>
-            <span>Recent to earliest</span>
-          </div>
-          <div class="works-grid">
-          <a class="work-derek-card reveal" id="work-beecue" href="project-five.html" data-work-row data-work-index="0">
-            <div class="work-derek-head">
-              <span>Bee Cue</span>
-              <div class="work-derek-tags">
-                <em>Predictive Systems</em>
-                <em>Climate Adaptation</em>
-                <em>2026</em>
-              </div>
-            </div>
+    <section class="works-derek" id="works" aria-labelledby="works-title">
+      <h2 id="works-title" class="works-section-label">Works</h2>
+      <div class="works-grid">
+        <article>
+          <a class="work-derek-card" id="work-beecue" href="project-five.html" aria-labelledby="work-beecue-title">
             <div class="work-derek-media">
-              <img src="images/beecue index.png" alt="Bee Cue project">
-              <span class="work-derek-overlay">View project</span>
+              <img src="images/beecue/homepage-cover.webp" alt="" decoding="async">
             </div>
-          </a>
-
-          <a class="work-derek-card reveal" id="work-pets" href="project-pets.html" data-work-row data-work-index="1">
             <div class="work-derek-head">
-              <span>From the Pet's Perspective</span>
-              <div class="work-derek-tags">
-                <em>Animal-Centered Design</em>
-                <em>Service Design</em>
-                <em>2025</em>
-              </div>
+              <h3 id="work-beecue-title">Bee Cue</h3>
+              <time datetime="2026">2026</time>
             </div>
-            <div class="work-derek-media">
-              <img src="images/pets index.png" alt="From the Pet's Perspective project">
-              <span class="work-derek-overlay">View project</span>
-            </div>
+            <ul class="work-derek-tags" role="list">
+              <li>Predictive Systems</li>
+              <li>Climate Adaptation</li>
+            </ul>
           </a>
+        </article>
 
-          <a class="work-derek-card reveal" id="work-coralline" href="project-sanitation.html" data-work-row data-work-index="2">
+        <article>
+          <a class="work-derek-card" id="work-pets" href="project-pets.html" aria-labelledby="work-pets-title">
+            <div class="work-derek-media">
+              <img src="images/pets/homepage-cover.jpg" alt="" decoding="async">
+            </div>
             <div class="work-derek-head">
-              <span>Coralline: Smart Purifier</span>
-              <div class="work-derek-tags">
-                <em>Smart Systems</em>
-                <em>Sustainable Design</em>
-                <em>2025</em>
-              </div>
+              <h3 id="work-pets-title">From the Pet's Perspective</h3>
+              <time datetime="2025">2025</time>
             </div>
-            <div class="work-derek-media">
-              <img src="images/coralline index.png" alt="Coralline Smart Purifier project">
-              <span class="work-derek-overlay">View project</span>
-            </div>
+            <ul class="work-derek-tags" role="list">
+              <li>Animal-Centered Design</li>
+              <li>Service Design</li>
+            </ul>
           </a>
+        </article>
 
-          <a class="work-derek-card reveal" id="work-earmura" href="project-earmura.html" data-work-row data-work-index="3">
+        <article>
+          <a class="work-derek-card" id="work-coralline" href="project-sanitation.html" aria-labelledby="work-coralline-title">
+            <div class="work-derek-media">
+              <img src="images/coralline index.png" alt="" loading="lazy" decoding="async">
+            </div>
             <div class="work-derek-head">
-              <span>EARMURA</span>
-              <div class="work-derek-tags">
-                <em>Speculative Design</em>
-                <em>Interactive Storytelling</em>
-                <em>2024</em>
-              </div>
+              <h3 id="work-coralline-title">Coralline: Smart Purifier</h3>
+              <time datetime="2025">2025</time>
             </div>
-            <div class="work-derek-media">
-              <img src="images/earmura index.png" alt="Earmura project">
-              <span class="work-derek-overlay">View project</span>
-            </div>
+            <ul class="work-derek-tags" role="list">
+              <li>Smart Systems</li>
+              <li>Sustainable Design</li>
+            </ul>
           </a>
+        </article>
 
-          </div>
-        </div>
+        <article>
+          <a class="work-derek-card" id="work-earmura" href="project-earmura.html" aria-labelledby="work-earmura-title">
+            <div class="work-derek-media">
+              <img src="images/earmura index.png" alt="" loading="lazy" decoding="async">
+            </div>
+            <div class="work-derek-head">
+              <h3 id="work-earmura-title">EARMURA</h3>
+              <time datetime="2024">2024</time>
+            </div>
+            <ul class="work-derek-tags" role="list">
+              <li>Speculative Design</li>
+              <li>Interactive Storytelling</li>
+            </ul>
+          </a>
+        </article>
       </div>
     </section>
 
@@ -218,6 +180,6 @@
   </footer>
 
   <script src="translations.js"></script>
-  <script src="script.js?v=20260929-nav2"></script>
+  <script src="script.js?v=20261128-works"></script>
 </body>
 </html>
