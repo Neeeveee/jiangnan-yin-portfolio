@@ -10,8 +10,9 @@
   >
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261105-footer">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261227-pets-final">
+  <link rel="stylesheet" href="case-navigation.css?v=20261214-reading-v6">
 </head>
 <body class="pets-page">
   <div class="progress-bar" aria-hidden="true"></div>
@@ -38,34 +39,33 @@
           <h1 id="pets-title">From the Pet's Perspective</h1>
           <h2>An empathetic veterinary clinic designed around how animals perceive care.</h2>
           <p>
-            The project reframes veterinary care through pets' sensory and emotional experience, connecting low-stress spatial planning, clearer treatment feedback and pet-friendly waiting furniture.
+            I redesigned a pet hospital visit from the animal's point of view: a two-floor clinic layout, waiting furniture that shelters pets, and an operating-room display that keeps owners informed.
           </p>
-          <div class="pets-actions">
-            <a href="#outcome">View Final Outcome</a>
-            <a href="#process">Explore Design Process</a>
-          </div>
           <div class="pets-tags" aria-label="Project tags">
             <span>Animal-Centered Design</span>
             <span>Service Design</span>
             <span>Spatial Experience</span>
             <span>Information Design</span>
             <span>Furniture Design</span>
+            <span>Interface Design</span>
           </div>
         </header>
         <figure class="pets-hero__media">
-          <img src="images/pets/pets-hero-clinic.jpg" alt="Illustrated exterior of the proposed animal-centered veterinary clinic">
+          <img src="images/pets/homepage-cover.jpg" width="1448" height="1086" alt="Illustration of a dog walking up the path to the proposed veterinary clinic">
         </figure>
       </div>
     </section>
 
-    <nav class="pets-anchor-nav pets-shell reveal" aria-label="Case study navigation">
+    <button class="case-study-nav-toggle" type="button" aria-expanded="false" aria-controls="case-study-navigation">On this page</button>
+    <nav class="pets-anchor-nav pets-shell case-study-nav" aria-label="Case study navigation" id="case-study-navigation">
+      <span class="case-study-nav-label">On this page</span>
       <a href="#overview">Overview</a>
       <a href="#outcome">Outcome</a>
       <a href="#challenge">Challenge</a>
-      <a href="#strategy">Strategy</a>
       <a href="#research">Research</a>
+      <a href="#strategy">Strategy</a>
       <a href="#process">Process</a>
-      <a href="#iteration">Iteration</a>
+      <a href="#iteration">Testing</a>
     </nav>
 
     <section class="pets-overview reveal" id="overview">
@@ -78,27 +78,27 @@
           <div class="pets-info-grid">
             <div>
               <span>Project Type</span>
-              <p>Academic Project / Animal-Centered Service &amp; Spatial Design</p>
+              <p>Independent Project / Service, Spatial &amp; Interface Design</p>
             </div>
             <div>
               <span>My Contribution</span>
-              <p>Research synthesis, service strategy, flow and spatial planning, interface concept, furniture design and 3D visualization</p>
+              <p>Independent end-to-end work: user research, service blueprinting, user journeys, spatial planning, interface design, furniture design and 3D visualization</p>
             </div>
             <div>
               <span>Duration</span>
-              <p>2025</p>
+              <p>8 weeks, 2025</p>
             </div>
             <div>
               <span>Deliverables</span>
-              <p>Clinic system proposal, spatial model, waiting furniture, operating-room display and design report</p>
+              <p>Service blueprint, user journeys, clinic spatial model, waiting furniture, operating-room display and design report</p>
             </div>
             <div>
               <span>Tools &amp; Methods</span>
-              <p>Blender, service blueprinting, spatial modeling, paper prototyping and rendering</p>
+              <p>Pet-owner interviews, service blueprinting, user journeys, prototype testing, Blender modeling and rendering</p>
             </div>
             <div>
               <span>Context</span>
-              <p>China Academy of Art, Art &amp; Technology Academic Project</p>
+              <p>Self-initiated independent project, China Academy of Art (Art &amp; Technology)</p>
             </div>
           </div>
           <div class="pets-boundary-note">
@@ -114,59 +114,286 @@
         <header class="pets-section__header">
           <div class="pets-section-label">Final Outcome</div>
           <div class="pets-section__intro">
-            <h2>A clinic system designed for lower stress and clearer care.</h2>
+            <h2>One visit, redesigned around how the animal experiences it.</h2>
             <p>
-              The final proposal combines separated circulation, visible treatment information and pet-specific waiting furniture into one coordinated care experience.
+              The proposal follows a pet through the clinic in four moments: arriving, waiting, being separated for surgery and recovering. Each one answers something owners described in interviews.
             </p>
           </div>
         </header>
 
-        <figure class="pets-wide-media pets-wide-media--dark">
-          <img src="images/pets/pets-final-overview.jpg" alt="Overall 3D model of the animal-centered veterinary clinic">
-        </figure>
 
-        <div class="pets-outcome-grid">
-          <article>
-            <figure class="pets-media pets-media--contain pets-media--light">
-              <img src="images/pets/pets-floor-plan.png" alt="Clinic spatial model showing the internal floor layout">
+        <ol class="pets-moments">
+          <li class="pets-moment" id="outcome-arrival">
+            <header class="pets-moment__copy">
+              <span>01 Arrival</span>
+              <h3>Four routes, kept apart where it matters.</h3>
+              <p>Cats and dogs split at the door and wait apart. Staff and supplies come in from the back, and emergencies have their own entrance and lift straight to surgery, so none of them cut through the public side.</p>
+            </header>
+            <figure class="pets-floor-map" data-floor-map>
+              <div class="pets-floor-map__controls">
+                <div class="pets-floor-map__routes" role="group" aria-label="Highlight a route">
+                  <button type="button" data-route-btn="pet" aria-pressed="false"><i aria-hidden="true"></i>Pet</button>
+                  <button type="button" data-route-btn="owner" aria-pressed="false"><i aria-hidden="true"></i>Owner</button>
+                  <button type="button" data-route-btn="staff" aria-pressed="false"><i aria-hidden="true"></i>Staff</button>
+                  <button type="button" data-route-btn="emergency" aria-pressed="false"><i aria-hidden="true"></i>Emergency</button>
+                </div>
+                <div class="pets-floor-map__floors" role="group" aria-label="Show floor">
+                  <button type="button" data-floor-btn="all" aria-pressed="true">Both floors</button>
+                  <button type="button" data-floor-btn="2" aria-pressed="false">Upper</button>
+                  <button type="button" data-floor-btn="1" aria-pressed="false">Ground</button>
+                </div>
+              </div>
+              <div class="pets-floor-map__stage">
+                <svg class="fm-svg" viewBox="24 6 540 455" role="img" aria-labelledby="fm-title">
+                <title id="fm-title">Two-floor clinic model: four separate routes for pets, owners, staff and emergencies</title>
+                <g class="fm-floor" data-floor="1">
+                <polygon class="fm-slab-side" points="40,259 401.2,438.4 401.2,447.4 40,268"/>
+                <polygon class="fm-slab-side fm-slab-side--right" points="401.2,438.4 544,259 544,268 401.2,447.4"/>
+                <polygon class="fm-zone fm-zone--back" data-zone="staff-1" data-routes="staff" data-label="Staff" points="40,259 208,259 160.4,318.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--care" data-zone="exam-cat" data-routes="pet" data-label="Cat exam" points="208,259 160.4,318.8 328.4,318.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--back" data-zone="supplies" data-routes="staff" data-label="Supplies" points="208,259 376,259 328.4,318.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--care" data-zone="exam-dog" data-routes="pet owner" data-label="Dog exam" points="376,259 328.4,318.8 496.4,318.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--urgent" data-zone="er" data-routes="emergency" data-label="Emergency" points="376,259 544,259 496.4,318.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--public" data-zone="cat-wait" data-routes="pet" data-label="Cat waiting" points="160.4,318.8 328.4,318.8 280.8,378.6" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--public" data-zone="dog-wait" data-routes="pet owner" data-label="Dog waiting" points="328.4,318.8 496.4,318.8 448.8,378.6" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--public" data-zone="reception" data-routes="pet owner" data-label="Reception" points="328.4,318.8 280.8,378.6 448.8,378.6" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--public" data-zone="entrance" data-routes="pet owner" data-label="Entrance" points="280.8,378.6 448.8,378.6 401.2,438.4" tabindex="-1"/>
+                <polygon class="fm-outline" points="40,259 544,259 401.2,438.4"/>
+                <text class="fm-floor-tag" x="40" y="247">Ground floor</text>
+                </g>
+                <line class="fm-lift" data-lift="cat" data-routes="pet" x1="255.6" y1="309.6" x2="255.6" y2="84.6"><title>Cat lift</title></line>
+                <line class="fm-lift" data-lift="dog" data-routes="pet" x1="390" y1="309.6" x2="390" y2="84.6"><title>Dog lift</title></line>
+                <line class="fm-lift" data-lift="visit" data-routes="owner" x1="383" y1="385.5" x2="383" y2="160.5"><title>Visitor lift</title></line>
+                <line class="fm-lift" data-lift="staff" data-routes="staff" x1="308.8" y1="286.6" x2="308.8" y2="61.6"><title>Staff lift</title></line>
+                <line class="fm-lift" data-lift="er" data-routes="emergency" x1="448.8" y1="286.6" x2="448.8" y2="61.6"><title>Emergency lift</title></line>
+                <g class="fm-floor" data-floor="2">
+                <polygon class="fm-slab-side" points="40,34 401.2,213.4 401.2,222.4 40,43"/>
+                <polygon class="fm-slab-side fm-slab-side--right" points="401.2,213.4 544,34 544,43 401.2,222.4"/>
+                <polygon class="fm-zone fm-zone--back" data-zone="lab-a" data-routes="staff" data-label="Laboratory" points="40,34 208,34 160.4,93.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--care" data-zone="or-cat" data-routes="pet staff" data-label="Operating" points="208,34 160.4,93.8 328.4,93.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--back" data-zone="staff-2" data-routes="staff" data-label="Staff" points="208,34 376,34 328.4,93.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--care" data-zone="or-dog" data-routes="pet staff emergency" data-label="Operating" points="376,34 328.4,93.8 496.4,93.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--back" data-zone="lab-b" data-routes="staff" data-label="Laboratory" points="376,34 544,34 496.4,93.8" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--ward" data-zone="ward" data-routes="owner" data-label="General ward" points="160.4,93.8 328.4,93.8 280.8,153.6" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--ward" data-zone="isolation" data-routes="" data-label="Isolation" points="328.4,93.8 496.4,93.8 448.8,153.6" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--urgent" data-zone="icu" data-routes="pet emergency" data-label="Intensive care" points="328.4,93.8 280.8,153.6 448.8,153.6" tabindex="-1"/>
+                <polygon class="fm-zone fm-zone--ward" data-zone="recovery" data-routes="owner" data-label="Recovery" points="280.8,153.6 448.8,153.6 401.2,213.4" tabindex="-1"/>
+                <polygon class="fm-outline" points="40,34 544,34 401.2,213.4"/>
+                <text class="fm-floor-tag" x="40" y="22">Upper floor</text>
+                </g>
+                <g class="fm-routes">
+                <g class="fm-route" data-route="owner">
+                <polyline data-floor="1" points="413.8,436.1 376.7,375.1 434.8,346.4 406.8,314.2"/>
+                <polyline data-floor="2" points="383,160.5 294.8,121.4"/>
+                <line class="fm-route-lift" x1="383" y1="385.5" x2="383" y2="160.5"/>
+                <circle class="fm-route-start" cx="413.8" cy="436.1" r="4.5"/>
+                </g>
+                <g class="fm-route" data-route="pet">
+                <polyline data-floor="1" points="394.2,436.1 356.4,374 266.8,346.4 255.6,309.6"/>
+                <polyline data-floor="1" points="356.4,374 416.6,344.1 390,309.6"/>
+                <polyline data-floor="2" points="255.6,84.6 343.8,128.3"/>
+                <polyline data-floor="2" points="390,84.6 355,128.3"/>
+                <line class="fm-route-lift" x1="255.6" y1="309.6" x2="255.6" y2="84.6"/>
+                <line class="fm-route-lift" x1="390" y1="309.6" x2="390" y2="84.6"/>
+                <circle class="fm-route-start" cx="394.2" cy="436.1" r="4.5"/>
+                </g>
+                <g class="fm-route" data-route="staff">
+                <polyline data-floor="1" points="76.4,282 142.2,279.7 308.8,286.6"/>
+                <polyline data-floor="2" points="152,52.4 454.4,52.4"/>
+                <polyline data-floor="2" points="303.2,52.4 308.8,61.6"/>
+                <line class="fm-route-lift" x1="308.8" y1="286.6" x2="308.8" y2="61.6"/>
+                <circle class="fm-route-start" cx="76.4" cy="282" r="4.5"/>
+                </g>
+                <g class="fm-route" data-route="emergency">
+                <polyline data-floor="1" points="532.8,286.6 448.8,286.6"/>
+                <polyline data-floor="2" points="448.8,61.6 412.4,75.4 364.8,126"/>
+                <line class="fm-route-lift" x1="448.8" y1="286.6" x2="448.8" y2="61.6"/>
+                <circle class="fm-route-start" cx="532.8" cy="286.6" r="4.5"/>
+                </g>
+                </g>
+                <g class="fm-labels" data-floor="1">
+                <text class="fm-label" data-for="staff-1" x="136.1" y="282.9">Staff</text>
+                <text class="fm-label" data-for="exam-cat" x="232.3" y="302.9">Cat exam</text>
+                <text class="fm-label" data-for="supplies" x="304.1" y="282.9">Supplies</text>
+                <text class="fm-label" data-for="exam-dog" x="400.3" y="302.9">Dog exam</text>
+                <text class="fm-label" data-for="er" x="472.1" y="282.9">Emergency</text>
+                <text class="fm-label" data-for="cat-wait" x="256.5" y="342.7">Cat waiting</text>
+                <text class="fm-label" data-for="dog-wait" x="424.5" y="342.7">Dog waiting</text>
+                <text class="fm-label" data-for="reception" x="352.7" y="362.7">Reception</text>
+                <text class="fm-label" data-for="entrance" x="376.9" y="402.5">Entrance</text>
+                </g>
+                <g class="fm-labels" data-floor="2">
+                <text class="fm-label" data-for="lab-a" x="136.1" y="57.9">Laboratory</text>
+                <text class="fm-label" data-for="or-cat" x="232.3" y="77.9">Operating</text>
+                <text class="fm-label" data-for="staff-2" x="304.1" y="57.9">Staff</text>
+                <text class="fm-label" data-for="or-dog" x="400.3" y="77.9">Operating</text>
+                <text class="fm-label" data-for="lab-b" x="472.1" y="57.9">Laboratory</text>
+                <text class="fm-label" data-for="ward" x="256.5" y="117.7">General ward</text>
+                <text class="fm-label" data-for="isolation" x="424.5" y="117.7">Isolation</text>
+                <text class="fm-label" data-for="icu" x="352.7" y="137.7">Intensive care</text>
+                <text class="fm-label" data-for="recovery" x="376.9" y="177.5">Recovery</text>
+                </g>
+                </svg>
+              </div>
+              <figcaption class="pets-floor-map__caption" aria-live="polite">
+                <p data-note="default"><strong>Select a route or a zone.</strong> <span>Each group moves through the building on its own path.</span></p>
+                <p data-note="pet" hidden><strong>Pet</strong> <span>Arrives with its owner and waits on the cat or dog side, then travels up a species-specific lift with staff to surgery and intensive care.</span></p>
+                <p data-note="owner" hidden><strong>Owner</strong> <span>Stays on the public side through reception, waiting and consulting, then takes a short lift ride up to visit the ward.</span></p>
+                <p data-note="staff" hidden><strong>Staff</strong> <span>Enters from the back with supplies and has its own lift up to the operating rooms and laboratories.</span></p>
+                <p data-note="emergency" hidden><strong>Emergency</strong> <span>Has a separate door and a dedicated lift straight to the operating rooms and intensive care.</span></p>
+                <p data-note="zone" hidden><strong data-fm-zone></strong> <span data-fm-zone-routes></span></p>
+              </figcaption>
             </figure>
-            <div>
-              <span>01 Spatial System</span>
-              <h3>Separated routes and readable zoning</h3>
-              <p>Pet, owner, staff and emergency circulation are organized to reduce cross-traffic, noise and unnecessary contact during treatment.</p>
-            </div>
-          </article>
-          <article>
-            <figure class="pets-media pets-media--contain">
-              <img src="images/pets/pets-operating-display.png" alt="Operating room external display concept showing surgery progress and vital information">
+          </li>
+
+          <li class="pets-moment" id="outcome-waiting">
+            <header class="pets-moment__copy">
+              <span>02 Waiting</span>
+              <h3>Every pet gets a sheltered spot beside its owner.</h3>
+              <blockquote>
+                <p>&ldquo;We met a big black dog at the doctor&rsquo;s appointment, and I don&rsquo;t know why it was in the cat area. It seemed like an emergency, but Jimmy was terrified.&rdquo;</p>
+                <cite>Bingying, owner of Jimmy, a British Shorthair</cite>
+              </blockquote>
+              <p>Open rows of chairs put cats and dogs face to face. Now they wait in separate rooms, and the new furniture gives each pet a low, half-enclosed bay built into the bench, so it can stay close without being exposed.</p>
+            </header>
+            <figure class="pets-compare" data-compare data-no-lightbox style="--pos: 64%">
+              <img class="pets-compare__after" src="images/pets/pets-waiting-after-toned.png" width="2560" height="1265" alt="After, illustrated: a solid wall now divides the space into a cat room and a dog room, each with its own bench and a built-in nook where the pet sleeps" draggable="false">
+              <img class="pets-compare__before" src="images/pets/pets-waiting-before-toned.png" width="2560" height="1265" alt="Before, illustrated: on an open row of chairs, a large black dog leans into a frightened cat's carrier on its owner's lap" draggable="false">
+              <span class="pets-compare__tag pets-compare__tag--before" aria-hidden="true">Before</span>
+              <span class="pets-compare__tag pets-compare__tag--after" aria-hidden="true">After</span>
+              <span class="pets-compare__handle" aria-hidden="true"></span>
+              <input class="pets-compare__range" type="range" min="0" max="100" value="64" step="1" aria-label="Drag to compare the waiting room before and after the redesign">
             </figure>
-            <div>
-              <span>02 Process Visibility</span>
-              <h3>Readable treatment feedback</h3>
-              <p>An external operating-room display communicates surgery progress, vital signs and basic health information to reduce uncertainty for owners.</p>
+            <div class="pets-waiting-set">
+              <figure class="pets-outcome-media">
+                <img src="images/pets/pets-final-waiting-area.jpg" width="2728" height="1536" alt="Pet-friendly waiting furniture combining human and animal seating">
+                <figcaption>Concept render: human seating and low pet bays combined in one piece of waiting furniture.</figcaption>
+              </figure>
+              <figure class="pets-outcome-media">
+                <img src="images/pets/pets-waiting-seat-detail.png" width="1264" height="838" alt="Side view of shared seating for pets and owners">
+                <figcaption>The bench in detail: owners sit at 39–47 cm, small pets shelter in the bay below with their own water sink, and large dogs lie on the 107 cm mat beside it.</figcaption>
+              </figure>
+              <figure class="pets-outcome-media">
+                <img src="images/pets/pets-pheromone-diffuser.png" width="1264" height="838" alt="Dual-position pheromone diffuser concept for veterinary waiting spaces">
+                <figcaption>Concept render: a low-power pheromone diffuser that can be placed flexibly to support calmer waiting.</figcaption>
+              </figure>
             </div>
-          </article>
-          <article>
-            <figure class="pets-media pets-media--contain">
-              <img src="images/pets/pets-final-waiting-area.jpg" alt="Pet-friendly waiting furniture combining human and animal seating">
+          </li>
+
+          <li class="pets-moment" id="outcome-surgery">
+            <header class="pets-moment__copy">
+              <span>03 Surgery</span>
+              <h3>The operating-room window tells owners what is happening.</h3>
+              <blockquote>
+                <p>&ldquo;I couldn&rsquo;t see the surgery, so I was nervous the first time. After that, I just had to trust the vet.&rdquo;</p>
+                <cite>Kim, owner of JoJo, a Pomeranian</cite>
+              </blockquote>
+              <p>A status layer on the glass shows the current stage, vital signs and what the team is doing now. Owners can follow the operation instead of guessing.</p>
+            </header>
+            <figure class="pets-outcome-media">
+              <img src="images/pets/pets-operating-display.png" width="1672" height="941" alt="Operating room external display concept showing surgery progress and vital information">
+              <figcaption>Concept render: the display sits on the operating-room window, so owners can see the team and read the status together.</figcaption>
             </figure>
-            <div>
-              <span>03 Waiting Experience</span>
-              <h3>Shared furniture with protected pet space</h3>
-              <p>Furniture integrates human seating with low, sheltered resting zones so pets can remain close to their owners without being fully exposed.</p>
-            </div>
-          </article>
-          <article>
-            <figure class="pets-media pets-media--contain">
-              <img src="images/pets/pets-ward-zoning.png" alt="Ward zoning and spatial allocation plan for different levels of veterinary care">
+          </li>
+
+          <li class="pets-moment" id="outcome-ward">
+            <header class="pets-moment__copy">
+              <span>04 Ward</span>
+              <h3>Recovery suites zoned by urgency, a short walk from the lift.</h3>
+              <p>Intensive care sits on the fast track from surgery, recovery and observation suites sit along the quiet window side, and owners can reach their pet straight from the lift.</p>
+            </header>
+            <figure class="pets-floor-map pets-ward-map" data-ward-map data-no-lightbox>
+              <div class="pets-floor-map__routes" role="group" aria-label="Highlight a ward zone">
+                <button type="button" data-ward-btn="icu" aria-pressed="false" style="--zone: #e5400d"><i aria-hidden="true"></i>Intensive care</button>
+                <button type="button" data-ward-btn="general" aria-pressed="false" style="--zone: #ee9a4d"><i aria-hidden="true"></i>General ward</button>
+                <button type="button" data-ward-btn="isolation" aria-pressed="false" style="--zone: #efc62f"><i aria-hidden="true"></i>Short-term isolation</button>
+                <button type="button" data-ward-btn="recovery" aria-pressed="false" style="--zone: #8fc45a"><i aria-hidden="true"></i>Recovery</button>
+              </div>
+              <div class="ward-map" role="img" aria-label="Ward zoning diagram plotting intensive care, general ward, short-term isolation and recovery by urgency and importance, with their share of floor area and placement rules">
+                <img class="ward-el" data-zones="general" src="images/pets/ward-zoning/card-general.svg" alt="" draggable="false" style="left:0%;top:54.7619%;width:22.3022%;height:44.9735%">
+                <img class="ward-el" data-zones="general" src="images/pets/ward-zoning/border-general.png" alt="" draggable="false" style="left:0%;top:54.6296%;width:22.3022%;height:45.1058%;transform:rotate(180deg)">
+                <div class="ward-el ward-text" data-zones="general" style="left:1.0791%;top:71.164%;width:20.5036%">In stable treatment, the condition has significant long-term health effects and requires ongoing attention.<br><br>Diabetes control, postoperative rehabilitation stabilization, chronic renal failure, etc.</div>
+                <div class="ward-el ward-text is-title" data-zones="general" style="left:1.0791%;top:56.6138%">General Ward/<br>After Surgery</div>
+                <img class="ward-el" data-zones="recovery" src="images/pets/ward-zoning/card-recovery.svg" alt="" draggable="false" style="left:77.6978%;top:55.0265%;width:22.3022%;height:44.9735%">
+                <img class="ward-el" data-zones="recovery" src="images/pets/ward-zoning/border-recovery.png" alt="" draggable="false" style="left:77.6978%;top:54.7619%;width:22.3022%;height:44.9735%;transform:scaleY(-1)">
+                <div class="ward-el ward-text" data-zones="recovery" style="left:78.777%;top:71.164%;width:20.7434%">Recovering or stabilizing chronic disease, concerned about comfort but not needing immediate action.<br><br>Good postoperative recovery period, nutritional support period, psychological adjustment, etc.</div>
+                <div class="ward-el ward-text is-title" data-zones="recovery" style="left:85.8513%;top:56.6138%">Recovery/<br>Observation</div>
+                <div class="ward-el ward-text is-label is-centered" data-zones="icu" style="left:19.2746%;top:47.3545%;color:#ea3e05">DO FIRST</div>
+                <div class="ward-el ward-text is-number is-centered" data-zones="icu" style="left:19.2746%;top:40.3439%;color:#e23e07">1</div>
+                <div class="ward-el ward-text is-label is-centered" data-zones="isolation" style="left:81.1151%;top:47.3545%;color:#e3b80b">DO LATER</div>
+                <div class="ward-el ward-text is-number is-centered" data-zones="isolation" style="left:81.1151%;top:40.3439%;color:#e3b80b">3</div>
+                <div class="ward-el ward-text is-label is-centered" data-zones="general" style="left:19.3046%;top:66.9312%;color:#f7854c">DO NEXT</div>
+                <div class="ward-el ward-text is-number is-centered" data-zones="general" style="left:19.3046%;top:60.4497%;color:#f7854c">2</div>
+                <div class="ward-el ward-text is-label is-centered" data-zones="recovery" style="left:81.0552%;top:67.1958%;color:#538b10">DO LAST</div>
+                <div class="ward-el ward-text is-number is-centered" data-zones="recovery" style="left:81.0552%;top:60.4497%;color:#538b10">4</div>
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/card-isolation.svg" alt="" draggable="false" style="left:77.6978%;top:4.7619%;width:22.3022%;height:45.2381%">
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/border-isolation.png" alt="" draggable="false" style="left:77.6978%;top:4.7619%;width:22.3022%;height:44.9735%">
+                <div class="ward-el ward-text" data-zones="isolation" style="left:78.777%;top:20.8995%;width:20.7434%">Treatment is needed as soon as possible, but the condition is mild and observation is the main concern.<br><br><span class="ward-indent">Suspected infection,</span><br><span class="ward-indent">sudden stress.</span></div>
+                <div class="ward-el ward-text is-title" data-zones="isolation" style="left:78.777%;top:8.2011%">Short-Term Isolation/<br>Transition Zone</div>
+                <img class="ward-el" data-zones="icu" src="images/pets/ward-zoning/card-icu.svg" alt="" draggable="false" style="left:0%;top:4.7619%;width:22.3022%;height:44.9735%">
+                <img class="ward-el" data-zones="icu" src="images/pets/ward-zoning/border-icu.png" alt="" draggable="false" style="left:0%;top:4.7619%;width:22.3022%;height:44.9735%;transform:scaleX(-1)">
+                <div class="ward-el ward-text" data-zones="icu" style="left:1.0791%;top:20.6349%;width:20.7434%">A high-risk situation that must be dealt with immediately and is a life or death decision.<br><br>Critical care, post-op<br>complications, infectious<br>disease episodes, etc.</div>
+                <div class="ward-el ward-text is-title" data-zones="icu" style="left:1.0791%;top:7.1429%">ICU<br>Intensive Care Unit</div>
+                <div class="ward-el ward-text is-axis" data-zones="" style="left:36.9305%;top:0%">X- Important<span class="ward-indent">Y- Urgent</span></div>
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/note-elevator.png" alt="" draggable="false" style="left:47.7831%;top:6.6139%;width:27.8151%;height:22.7511%;--o:.9">
+                <div class="ward-el ward-text " data-zones="isolation" style="left:48.5012%;top:7.9365%"><b>Near the elevator and hallway:</b><ol><li>Easy owner accompaniment and visitation</li><li>Reduced pet mobility issues</li><li>Proximity to medical resources</li><li>Facilitates frequent replacement of supplies</li></ol></div>
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/v311.svg" alt="" draggable="false" style="left:46.223%;top:15.1669%;width:1.9385%;height:33.2458%">
+                <div class="ward-el ward-text is-axis" data-zones="icu" style="left:32.2542%;top:34.3915%;color:#e93e05">35%</div>
+                <img class="ward-el" data-zones="" src="images/pets/ward-zoning/v289.svg" alt="" draggable="false" style="left:24.3405%;top:47.2188%;width:45.8034%;height:24.081%">
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/v290.svg" alt="" draggable="false" style="left:37.0655%;top:35.4196%;width:14.0468%;height:9.8%">
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/v291.svg" alt="" draggable="false" style="left:37.111%;top:35.051%;width:13.9076%;height:23.8157%">
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/v292.svg" alt="" draggable="false" style="left:37.1551%;top:50.9232%;width:13.8193%;height:7.4129%">
+                <img class="ward-el" data-zones="" src="images/pets/ward-zoning/v293.svg" alt="" draggable="false" style="left:31.5348%;top:50.3855%;width:35.2518%;height:20.6426%;transform:rotate(180deg)">
+                <div class="ward-el ward-text is-axis" data-zones="" style="left:30.8153%;top:44.9735%;color:#40660f">Y</div>
+                <img class="ward-el" data-zones="" src="images/pets/ward-zoning/person.svg" alt="" draggable="false" style="left:57.3693%;top:44.8915%;width:1.5197%;height:9.9942%">
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/v294.svg" alt="" draggable="false" style="left:38.0695%;top:40.5848%;width:2.518%;height:11.9568%">
+                <img class="ward-el" data-zones="icu" src="images/pets/ward-zoning/v295.svg" alt="" draggable="false" style="left:27.2781%;top:38.4876%;width:16.7867%;height:25.1388%">
+                <img class="ward-el" data-zones="icu" src="images/pets/ward-zoning/v296.svg" alt="" draggable="false" style="left:29.1966%;top:43.7572%;width:2.518%;height:13.2793%">
+                <img class="ward-el" data-zones="recovery" src="images/pets/ward-zoning/v297.svg" alt="" draggable="false" style="left:50.5391%;top:42.9875%;width:14.5094%;height:23.8157%">
+                <img class="ward-el" data-zones="" src="images/pets/ward-zoning/v298.svg" alt="" draggable="false" style="left:31.0552%;top:53.8389%;width:31.7746%;height:14.3812%;transform:rotate(180deg)">
+                <img class="ward-el" data-zones="icu" src="images/pets/ward-zoning/v299.svg" alt="" draggable="false" style="left:27.3381%;top:54.6257%;width:16.6667%;height:9.0017%">
+                <img class="ward-el" data-zones="recovery" src="images/pets/ward-zoning/v300.svg" alt="" draggable="false" style="left:50.5851%;top:58.8589%;width:14.4187%;height:7.9428%">
+                <img class="ward-el" data-zones="general" src="images/pets/ward-zoning/v301.svg" alt="" draggable="false" style="left:40.5276%;top:62.2984%;width:17.1463%;height:8.7357%">
+                <img class="ward-el" data-zones="icu" src="images/pets/ward-zoning/v302.svg" alt="" draggable="false" style="left:33.6645%;top:38.9301%;width:10.6087%;height:8.3833%">
+                <img class="ward-el" data-zones="recovery" src="images/pets/ward-zoning/v303.svg" alt="" draggable="false" style="left:50.4542%;top:43.4053%;width:14.6302%;height:10.0607%">
+                <div class="ward-el ward-text is-axis" data-zones="isolation" style="left:40.048%;top:31.4815%;color:#f4cd3f">15%</div>
+                <div class="ward-el ward-text is-axis" data-zones="recovery" style="left:53.2374%;top:39.1534%;color:#b8e078">15%</div>
+                <div class="ward-el ward-text is-axis" data-zones="" style="left:30.6954%;top:61.3757%;color:#40660f">X</div>
+                <img class="ward-el" data-zones="isolation" src="images/pets/ward-zoning/v305.svg" alt="" draggable="false" style="left:37.1096%;top:49.4543%;width:13.9379%;height:8.472%">
+                <img class="ward-el" data-zones="icu" src="images/pets/ward-zoning/v306.svg" alt="" draggable="false" style="left:33.7201%;top:53.2016%;width:10.4974%;height:7.618%">
+                <img class="ward-el" data-zones="recovery" src="images/pets/ward-zoning/v307.svg" alt="" draggable="false" style="left:50.5118%;top:57.1543%;width:14.5338%;height:8.9993%">
+                <div class="ward-el ward-text is-axis" data-zones="general" style="left:47.2422%;top:42.5926%;color:#f0a24f">35%</div>
+                <img class="ward-el" data-zones="general" src="images/pets/ward-zoning/v308.svg" alt="" draggable="false" style="left:40.3818%;top:46.7937%;width:17.4429%;height:11.1695%">
+                <img class="ward-el" data-zones="general" src="images/pets/ward-zoning/v309.svg" alt="" draggable="false" style="left:40.4401%;top:60.563%;width:17.3246%;height:10.0876%">
+                <img class="ward-el" data-zones="general" src="images/pets/ward-zoning/v310.svg" alt="" draggable="false" style="left:40.4676%;top:46.4266%;width:17.2663%;height:25.1363%">
+                <img class="ward-el" data-zones="icu general isolation recovery" src="images/pets/ward-zoning/note-small.png" alt="" draggable="false" style="left:25.9594%;top:76.4557%;width:15.5871%;height:15.6071%;--o:.9">
+                <div class="ward-el ward-text " data-zones="icu general isolation recovery" style="left:26.6787%;top:78.0423%"><b>Surface area:</b><br><b>35%:</b> Lots of equipment<br><b>15%:</b> Short-term</div>
+                <img class="ward-el" data-zones="icu general isolation recovery" src="images/pets/ward-zoning/v288.svg" alt="" draggable="false" style="left:24.2806%;top:55.8201%;width:1.9983%;height:24.9108%">
+                <img class="ward-el" data-zones="general recovery" src="images/pets/ward-zoning/note-periphery.png" alt="" draggable="false" style="left:43.4639%;top:76.4551%;width:32.1369%;height:22.7511%;--o:.9">
+                <div class="ward-el ward-text " data-zones="general recovery" style="left:44.3046%;top:77.7778%"><b>Be on the periphery:</b><ol><li>Peripheral layout to satisfy its “safe-haven instinct”.</li><li>Quieter environment away from high voltage areas</li><li>Visual openness, proximity to nature</li><li>better odor ventilation</li></ol></div>
+                <img class="ward-el" data-zones="general recovery" src="images/pets/ward-zoning/v313.svg" alt="" draggable="false" style="left:42.386%;top:59.5238%;width:1.4589%;height:20.9444%">
+                <img class="ward-el" data-zones="icu isolation" src="images/pets/ward-zoning/note-small.png" alt="" draggable="false" style="left:28.8971%;top:6.6144%;width:15.5871%;height:15.6071%;--o:.9">
+                <div class="ward-el ward-text " data-zones="icu isolation" style="left:29.7362%;top:8.2011%;width:13.789%"><b>Fast track</b><br>connect to the operating rooms directly</div>
+                <img class="ward-el" data-zones="icu isolation" src="images/pets/ward-zoning/v312.svg" alt="" draggable="false" style="left:24.7005%;top:15.9605%;width:14.6878%;height:28.6162%">
+                <div class="ward-el ward-text " data-zones="" style="left:58.9928%;top:36.7725%;width:15.8273%"><ul><li>Surface area percent with different parts color</li></ul></div>
+                <div class="ward-el ward-text " data-zones="" style="left:49.2806%;top:32.0106%;width:25.5396%"><ul><li>Bolding of the visible part of the line (glass)</li></ul></div>
+                <svg class="ward-map__hits" viewBox="0 0 834 378" aria-hidden="true">
+                  <path data-ward-hit="isolation" d="M310 141L342 133L425 156V214L394 222L310 199ZM648 18h186v171H648Z"/>
+                  <path data-ward-hit="recovery" d="M422 170L454 163L542 186V245L512 252L422 229ZM648 206h186v172H648Z"/>
+                  <path data-ward-hit="icu" d="M228 156L282 146L367 169V230L311 240L228 218ZM0 18h187v170H0Z"/>
+                  <path data-ward-hit="general" d="M338 187L392 176L481 200V260L426 270L338 247ZM0 206h187v171H0Z"/>
+                </svg>
+              </div>
+              <figcaption class="pets-floor-map__caption" aria-live="polite">
+                <p data-note="default"><strong>Select a zone.</strong> <span>Ward space is allocated by urgency and importance.</span></p>
+                <p data-note="icu" hidden><strong>Intensive care · Do first · 35%</strong> <span>Life-or-death cases that cannot wait. A fast track leads straight to the operating rooms, and the large share of floor area holds the equipment.</span></p>
+                <p data-note="general" hidden><strong>General ward · Do next · 35%</strong> <span>Stable pets that still need ongoing attention, such as diabetes control or rehabilitation after surgery. It sits on the quieter periphery.</span></p>
+                <p data-note="isolation" hidden><strong>Short-term isolation · Do later · 15%</strong> <span>Mild cases under observation, such as suspected infection or sudden stress. The lift and hallway are close, so owners can visit and supplies are easy to replace.</span></p>
+                <p data-note="recovery" hidden><strong>Recovery · Do last · 15%</strong> <span>Pets recovering or managing a chronic condition. The periphery gives them shelter, quiet, an open view and better ventilation.</span></p>
+              </figcaption>
             </figure>
-            <div>
-              <span>04 Ward Zoning</span>
-              <h3>Care intensity guides spatial allocation</h3>
-              <p>Critical care, postoperative recovery, isolation and observation areas are allocated according to urgency, supervision needs, circulation and environmental comfort.</p>
-            </div>
-          </article>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -184,7 +411,7 @@
 
         <div class="pets-challenge-layout">
           <figure class="pets-media pets-media--contain pets-challenge-visual">
-            <img src="images/pets/pets-problem-map.jpg" alt="Analysis of an existing pet hospital showing circulation conflicts and spatial pain points">
+            <img src="images/pets/pets-problem-map-v2.jpg" alt="Analysis of an existing pet hospital showing circulation conflicts and spatial pain points">
           </figure>
           <div class="pets-challenge-list">
             <article><span>01</span><strong>Crossing Routes</strong><p>Pets, owners, staff and emergency movement overlap, increasing confusion and stress.</p></article>
@@ -196,13 +423,57 @@
       </div>
     </section>
 
+    <section class="pets-section reveal" id="research">
+      <div class="pets-shell">
+        <header class="pets-section__header">
+          <div class="pets-section-label">Research &amp; Criteria</div>
+          <div class="pets-section__intro">
+            <h2>From lived experience to a pet-friendly design framework.</h2>
+            <p>
+              A hospital visit with my own two dogs, interviews with three pet owners and a comparison of six veterinary and animal-care precedents were translated into a shared design criteria system.
+            </p>
+          </div>
+        </header>
+
+        <div class="pets-diagram-group pets-diagram-group--lead">
+          <h3>User journey map</h3>
+          <p>Built from a real visit with my two French Bulldogs, Mimi and Meme, plus owner interviews: what we did, what we met, how each of us felt and where it hurt, and the opportunities each stage opened up.</p>
+          <figure class="diagram-canvas" data-canvas>
+            <div class="diagram-canvas__viewport" tabindex="0" role="img" aria-label="User journey map of a visit with two French Bulldogs across seven stages, showing what we did, what we met, how each of us felt, where it hurt, and space and product opportunities">
+              <img class="diagram-canvas__img" src="images/pets/pets-journey-map-unified.png?v=2" width="5664" height="3301" alt="User journey map of a visit with two French Bulldogs across seven stages, showing what we did, what we met, how each of us felt, where it hurt, and space and product opportunities" draggable="false" decoding="async">
+            </div>
+            <p class="diagram-canvas__hint">Drag or scroll to move. Pinch to zoom.</p>
+            <div class="diagram-canvas__bar">
+              <button type="button" data-zoom-out aria-label="Zoom out">&minus;</button>
+              <span data-zoom-label>100%</span>
+              <button type="button" data-zoom-in aria-label="Zoom in">+</button>
+              <button type="button" data-fit>Fit</button>
+              <button type="button" data-expand aria-pressed="false" aria-label="Open full screen">Full screen</button>
+            </div>
+          </figure>
+        </div>
+
+        <div class="pets-research-summary pets-owner-insights">
+          <article><span>Owner Insight 01</span><p>Owners want to understand what their pet is experiencing, especially during treatment and separation.</p></article>
+          <article><span>Owner Insight 02</span><p>Owners notice that most clinics are designed around staff and owners rather than the animal.</p></article>
+        </div>
+        <div class="pets-research-grid">
+          <figure class="pets-media pets-media--contain pets-research-cases" data-no-lightbox>
+            <img src="images/pets/pets-research-cases.jpg" alt="Case study comparison of six pet-friendly veterinary and animal-care spaces">
+          </figure>
+          <figure class="pets-media pets-media--contain pets-research-framework" data-no-lightbox>
+            <img src="images/pets/pets-research-framework.jpg" alt="Pet-friendly design criteria connecting space, flow and furniture">
+          </figure>
+        </div>      </div>
+    </section>
+
     <section class="pets-section reveal" id="strategy">
       <div class="pets-shell">
         <header class="pets-section__header">
           <div class="pets-section-label">Design Strategy</div>
           <div class="pets-section__intro">
             <h2>Three principles organize the experience.</h2>
-            <p>The design translates animal-centered care into spatial, emotional and informational decisions.</p>
+            <p>These three principles translate the research above into spatial, emotional and informational decisions.</p>
           </div>
         </header>
 
@@ -223,34 +494,23 @@
             <p>Use clear status information and readable service touchpoints to make care feel more understandable and less uncertain.</p>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section class="pets-section reveal" id="research">
-      <div class="pets-shell">
-        <header class="pets-section__header">
-          <div class="pets-section-label">Research &amp; Criteria</div>
-          <div class="pets-section__intro">
-            <h2>From reference cases to a pet-friendly design framework.</h2>
-            <p>
-              Six veterinary and animal-care precedents were compared across spatial organization, circulation and furniture, then translated into a shared design criteria system.
-            </p>
-          </div>
-        </header>
-
-        <div class="pets-research-grid">
-          <figure class="pets-media pets-media--contain pets-research-cases">
-            <img src="images/pets/pets-research-cases.jpg" alt="Case study comparison of six pet-friendly veterinary and animal-care spaces">
+        <div class="pets-diagram-group">
+          <h3>Service blueprint</h3>
+          <p>The blueprint puts the principles to work across a whole visit, from noticing symptoms at home to going home. It shows who does what at each stage, where the visit breaks down, and how the design responds.</p>
+          <figure class="diagram-canvas" data-canvas>
+            <div class="diagram-canvas__viewport" tabindex="0" role="img" aria-label="Service blueprint of a pet hospital visit across eight stages, from booking to discharge, with pet stress, owner and staff actions, where the visit breaks, and how the design responds">
+              <img class="diagram-canvas__img" src="images/pets/pets-service-blueprint-unified.png?v=3" width="6356" height="3042" alt="Service blueprint of a pet hospital visit across eight stages, from booking to discharge, with pet stress, owner and staff actions, where the visit breaks, and how the design responds" draggable="false" decoding="async">
+            </div>
+            <p class="diagram-canvas__hint">Drag or scroll to move. Pinch to zoom.</p>
+            <div class="diagram-canvas__bar">
+              <button type="button" data-zoom-out aria-label="Zoom out">&minus;</button>
+              <span data-zoom-label>100%</span>
+              <button type="button" data-zoom-in aria-label="Zoom in">+</button>
+              <button type="button" data-fit>Fit</button>
+              <button type="button" data-expand aria-pressed="false" aria-label="Open full screen">Full screen</button>
+            </div>
           </figure>
-          <figure class="pets-media pets-media--contain pets-research-framework">
-            <img src="images/pets/pets-research-framework.jpg" alt="Pet-friendly design criteria connecting space, flow and furniture">
-          </figure>
-        </div>
-
-        <div class="pets-research-summary">
-          <article><span>Space</span><p>Quiet zoning, visual retreat, pet separation and environmental comfort.</p></article>
-          <article><span>Flow</span><p>Clear circulation, direct first aid, reduced crossover and emergency access.</p></article>
-          <article><span>Furniture</span><p>Human-pet sharing, safe scale, soft contact and protected positions.</p></article>
         </div>
       </div>
     </section>
@@ -268,7 +528,7 @@
         </header>
 
         <figure class="pets-wide-media pets-wide-media--paper">
-          <img src="images/pets/pets-circulation-flow.png" alt="Spatial digital model showing modular zoning and circulation routes">
+          <img src="images/pets/pets-circulation-flow-v2.png" alt="Spatial digital model showing modular zoning and circulation routes">
         </figure>
 
         <div class="pets-process-points">
@@ -284,9 +544,9 @@
         <header class="pets-section__header">
           <div class="pets-section-label">Prototype Iteration</div>
           <div class="pets-section__intro">
-            <h2>Paper models exposed circulation and visibility problems early.</h2>
+            <h2>Two rounds of user testing exposed zoning and circulation problems early.</h2>
             <p>
-              Two paper-prototype rounds were used to test spatial allocation, waiting-area separation, operating-room visibility and vertical circulation before the digital model was refined.
+              Two rounds of paper-prototype testing with three users examined spatial allocation, waiting-area separation and vertical circulation before the digital model was refined.
             </p>
           </div>
         </header>
@@ -306,45 +566,12 @@
               <strong>Waiting areas required stronger sensory separation.</strong>
               <p>Pet routes and waiting positions were refined to reduce acoustic and visual conflict.</p>
             </article>
-            <article>
-              <span>Finding 03</span>
-              <strong>Operating-room visibility needed careful control.</strong>
-              <p>Visibility was shifted toward filtered information and selective glazing rather than full exposure.</p>
-            </article>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="pets-section reveal" id="experience">
-      <div class="pets-shell">
-        <header class="pets-section__header">
-          <div class="pets-section-label">Experience Details</div>
-          <div class="pets-section__intro">
-            <h2>Small touchpoints extend the spatial strategy.</h2>
-            <p>Furniture scale, posture, material and information feedback support a calmer waiting and treatment experience.</p>
-          </div>
-        </header>
-
-        <div class="pets-detail-gallery">
-          <figure class="pets-media pets-media--contain">
-            <img src="images/pets/pets-waiting-seat-detail.png" alt="Side view of shared seating for pets and owners">
-            <figcaption>Shared seating keeps pets close while offering lower, protected resting levels.</figcaption>
-          </figure>
-          <figure class="pets-media pets-media--contain">
-            <img src="images/pets/pets-pheromone-diffuser.png" alt="Dual-position pheromone diffuser concept for veterinary waiting spaces">
-            <figcaption>A low-power diffuser concept supports calmer waiting through flexible placement.</figcaption>
-          </figure>
+        <div class="pets-boundary-note pets-vet-feedback">
+          <strong>One Visit, Rethought</strong>
+          <p>Separate routes, sheltered waiting, a window that explains itself and wards zoned by urgency: each change starts from what pets and owners go through in a single visit. Two veterinarians who reviewed the concept saw it as part of a broader shift toward clinics designed around the animal.</p>
         </div>
-      </div>
-    </section>
-
-    <section class="pets-meta reveal" id="contact">
-      <div class="pets-shell">
-        <div class="pets-meta-row"><span>Year</span><p>2025</p></div>
-        <div class="pets-meta-row"><span>Role</span><p>Research, service strategy, spatial design, information design, furniture design and 3D visualization</p></div>
-        <div class="pets-meta-row"><span>Tools</span><p>Blender, service blueprinting, spatial modeling, paper prototyping and rendering</p></div>
-        <div class="pets-meta-row"><span>Category</span><p>Animal-Centered Design / Service Design / Spatial Experience</p></div>
       </div>
     </section>
 
@@ -370,12 +597,12 @@
   </main>
 
 
-  <footer class="project-footer" aria-label="Portfolio footer">
+  <footer class="project-footer" id="contact" aria-label="Portfolio footer">
     <div class="project-footer__main">
       <a class="project-footer__name" href="index.html">Jiangnan Yin<span>/ Nevena</span></a>
       <nav class="project-footer__links" aria-label="Explore and connect">
         <a href="index.html#works"><span>Back to works</span><span aria-hidden="true">↗</span></a>
-        <a href="mailto:nevena9862@163.com"><span>Email</span><span aria-hidden="true">↗</span></a>
+        <a href="mailto:nevenayin@gmail.com"><span>Email</span><span aria-hidden="true">↗</span></a>
         <a href="https://github.com/Neeeveee" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.07c-3.09.67-3.74-1.31-3.74-1.31-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.14 1.7 1.14.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.47-.28-5.06-1.23-5.06-5.49 0-1.21.43-2.2 1.14-2.98-.11-.28-.49-1.41.11-2.94 0 0 .93-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.6 1.53.22 2.66.11 2.94.71.78 1.14 1.77 1.14 2.98 0 4.27-2.6 5.2-5.08 5.48.4.35.75 1.02.75 2.06V22c0 .3.2.64.77.53A11.1 11.1 0 0 0 12 .9Z"/></svg><span>GitHub</span></a>
       </nav>
     </div>
@@ -383,6 +610,6 @@
   </footer>
 
 <script src="translations.js"></script>
-  <script src="script.js?v=20260929-nav2"></script>
+  <script src="script.js?v=20261227-canvas-pan"></script>
 </body>
 </html>

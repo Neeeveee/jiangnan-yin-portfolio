@@ -1,0 +1,190 @@
+/* Shared project reading grid. Loaded after styles.css, independently of individual project revisions. */
+.case-study-nav-toggle,
+.case-study-nav-label { display: none; }
+
+.bee-cue-page { --case-ink: var(--bee-text); --case-muted: var(--bee-muted); --case-surface: var(--bee-page-bg); }
+.pets-page { --case-ink: var(--pets-text); --case-muted: var(--pets-muted); --case-surface: var(--pets-bg); }
+.coralline-page { --case-ink: var(--coralline-text); --case-muted: var(--coralline-muted); --case-surface: var(--coralline-bg); }
+.earmura-page { --case-ink: var(--earmura-text); --case-muted: var(--earmura-muted); --case-surface: var(--earmura-bg); }
+
+body.case-nav-ready .case-study-nav {
+  position: fixed;
+  top: calc(var(--site-nav-height, 62px) + 44px);
+  left: var(--case-frame-start, 20px);
+  right: auto;
+  bottom: auto;
+  z-index: 35;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: stretch;
+  gap: 4px;
+  width: var(--case-rail-width, 220px);
+  min-height: 0;
+  max-height: calc(100dvh - var(--site-nav-height, 62px) - 76px);
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  border: 0;
+  background: transparent;
+  backdrop-filter: none;
+  transform: none;
+  transition: opacity 180ms ease, visibility 180ms ease;
+  visibility: hidden;
+  opacity: 0;
+  scrollbar-width: thin;
+}
+
+body.case-nav-ready.case-nav-visible .case-study-nav {
+  visibility: visible;
+  opacity: 1;
+}
+
+body.case-nav-ready .case-study-nav-label {
+  display: block;
+  padding: 0 0 16px 16px;
+  color: var(--case-muted);
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+
+body.case-nav-ready .case-study-nav a {
+  display: block;
+  min-height: 0;
+  padding: 9px 8px 9px 16px;
+  color: var(--case-muted);
+  border: 0;
+  border-left: 1px solid transparent;
+  border-radius: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 500;
+  white-space: normal;
+}
+
+body.case-nav-ready .case-study-nav a:hover,
+body.case-nav-ready .case-study-nav a:focus-visible,
+body.case-nav-ready .case-study-nav a[aria-current="location"] {
+  color: var(--case-ink);
+}
+
+body.case-nav-ready .case-study-nav a[aria-current="location"] {
+  border-left: 2px solid currentColor;
+  padding-left: 15px;
+  font-weight: 700;
+}
+
+body.case-nav-ready main section[id] {
+  scroll-margin-top: calc(var(--site-nav-height, 62px) + 20px);
+}
+
+/* Desktop: a real left column, with consistent outer margins and a reading column. */
+@media (min-width: 1100px) {
+  body.case-nav-ready {
+    --case-page-edge: clamp(44px, 5vw, 96px);
+    --case-frame: min(1440px, calc(100vw - 2 * var(--case-page-edge)));
+    --case-frame-start: calc((100vw - var(--case-frame)) / 2);
+    --case-rail-width: clamp(176px, 15.5vw, 224px);
+    --case-column-gap: clamp(36px, 4vw, 64px);
+    /* Center the reading column within its available area; give both sides breathing room. */
+    --case-available-width: calc(var(--case-frame) - var(--case-rail-width) - var(--case-column-gap));
+    --case-content-inset: calc(var(--case-available-width) * .075);
+    --case-content-start: calc(var(--case-frame-start) + var(--case-rail-width) + var(--case-column-gap) + var(--case-content-inset));
+    --case-content-end: calc(var(--case-frame-start) + var(--case-content-inset));
+    --case-content-width: calc(var(--case-available-width) - 2 * var(--case-content-inset));
+  }
+
+  body.case-nav-ready.earmura-page.detail-page-dark main { width: 100%; }
+  body.case-nav-ready.earmura-page.detail-page-dark main::before {
+    inset-inline: var(--case-content-start) var(--case-content-end);
+  }
+
+  body.case-nav-ready main > section:not(#top) {
+    --bee-shell: 100%;
+    --pets-shell: 100%;
+    --coralline-shell: 100%;
+    --earmura-shell: 100%;
+    width: var(--case-content-width);
+    min-width: 0;
+    max-width: none;
+    margin-left: var(--case-content-start);
+    margin-right: var(--case-content-end);
+  }
+
+  body.case-nav-ready main > section:not(#top) > :is(.section__inner, .pets-shell, .coralline-shell) {
+    width: 100%;
+    max-width: none;
+    margin-inline: 0;
+  }
+
+  body.case-nav-ready main > section:not(#top) .section__inner { min-width: 0; }
+}
+
+/* On smaller desktop windows use 90% rather than squeezing internal grids. */
+@media (min-width: 1100px) and (max-width: 1279px) {
+  body.case-nav-ready {
+    --case-content-inset: calc(var(--case-available-width) * .05);
+  }
+}
+
+/* Tablets and phones: retain the entire reading width. */
+@media (max-width: 1099px) {
+  body.case-nav-ready .case-study-nav-toggle {
+    position: fixed;
+    right: 16px;
+    bottom: max(20px, env(safe-area-inset-bottom));
+    z-index: 36;
+    display: none;
+    padding: 10px 15px;
+    font: 600 13px/1.4 Manrope, sans-serif;
+    color: var(--case-ink);
+    background: var(--case-surface);
+    border: 1px solid var(--case-muted);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+
+  body.case-nav-ready.case-nav-visible .case-study-nav-toggle { display: block; }
+  body.case-nav-ready .case-study-nav {
+    top: auto;
+    left: auto;
+    right: 16px;
+    bottom: calc(max(20px, env(safe-area-inset-bottom)) + 48px);
+    width: min(240px, calc(100vw - 32px));
+    max-height: min(65dvh, 480px);
+    padding: 16px;
+    background: var(--case-surface);
+    border: 1px solid var(--case-muted);
+    border-radius: 10px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .1);
+  }
+  body.case-nav-ready.case-nav-visible:not(.case-nav-open) .case-study-nav {
+    visibility: hidden;
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.case-nav-ready .case-study-nav { transition: none; }
+}
+
+/* Consistent editorial heading scale across the four case studies.
+   Cover titles and subtitles are deliberately excluded. */
+body:is(.bee-cue-page, .pets-page, .coralline-page, .earmura-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) h2 {
+  font-size: 36px;
+  line-height: 1.15;
+}
+
+@media (max-width: 768px) {
+  body:is(.bee-cue-page, .pets-page, .coralline-page, .earmura-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) h2 {
+    font-size: clamp(28px, 5vw, 36px);
+  }
+}
+
+/* Secondary section summaries stay subordinate to the 36px headings. */
+body:is(.bee-cue-page, .pets-page, .coralline-page, .earmura-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) > p {
+  font-size: 16px;
+  line-height: 1.65;
+}
