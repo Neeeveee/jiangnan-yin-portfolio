@@ -9,9 +9,10 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261227-challenge">
+  <link href="https://fonts.googleapis.com/css2?family=Iansui&family=Manrope:wght@400;500;600;700;800&family=Waiting+for+the+Sunrise&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261228-copy1">
   <link rel="stylesheet" href="case-navigation.css?v=20261214-reading-v6">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
 </head>
 <body class="coralline-page">
   <div class="progress-bar" aria-hidden="true"></div>
@@ -32,23 +33,23 @@
 
   <main>
     <section class="coralline-hero reveal" id="top">
+      <img class="coralline-hero__lines" src="images/coralline/coralline-lines.svg" width="2000" height="940" alt="" aria-hidden="true">
       <div class="coralline-shell coralline-hero__inner">
         <header class="coralline-hero__copy">
-          <p class="coralline-eyebrow">Product Concept / Physical Computing</p>
+          <p class="coralline-eyebrow">Independent Project / Product Concept / 2024</p>
           <h1>Coralline</h1>
           <h2>Smart dual-core air purifier for public restrooms.</h2>
           <p>
-            An eco-friendly device that combines air purification, plant cultivation and intelligent management to support healthier restroom environments for cleaning staff.
+            A concept device for the cleaning staff who work in public restrooms all day. Each unit holds one replaceable core: a filter for odor, or a planter for aloe vera.
           </p>
           <div class="coralline-tags" aria-label="Project attributes">
             <span>Air Purification</span>
             <span>Arduino Prototype</span>
-            <span>Sustainability</span>
             <span>Public Restroom</span>
           </div>
         </header>
         <figure class="coralline-hero__media">
-          <img src="images/coralline/coralline-hero.png" alt="Coralline smart dual-core air purifier hero presentation">
+          <img src="images/coralline/coralline-product.webp" width="1635" height="2000" alt="Three translucent, ribbed Coralline purifiers in small, medium and large, standing on pale stone">
         </figure>
       </div>
     </section>
@@ -59,9 +60,11 @@
       <a href="#overview">Overview</a>
       <a href="#outcome">Outcome</a>
       <a href="#challenge">Challenge</a>
-      <a href="#iteration">Iteration</a>
+      <a href="#research">Research</a>
+      <a href="#iteration">Concepts</a>
       <a href="#test">Testing</a>
-      <a href="#next-steps">Next Steps</a>
+      <a href="#feedback">Feedback</a>
+      <a href="#app">App</a>
     </nav>
 
     <section class="coralline-overview reveal" id="overview">
@@ -69,7 +72,7 @@
         <header class="coralline-section-label">Project Overview</header>
         <div class="coralline-overview__content">
           <p class="coralline-lead">
-            Coralline is a smart dual-core air purifier concept for public restrooms, connecting air-quality sensing, fan response, plant cultivation and staff-facing maintenance controls.
+            Coralline is an air purifier concept for public restrooms. It senses the air, runs its own fan and shows cleaning staff what needs attention.
           </p>
           <div class="coralline-info-grid">
             <div>
@@ -78,28 +81,28 @@
             </div>
             <div>
               <span>My Contribution</span>
-              <p>Product research, concept development, physical computing prototype, interface logic and visual presentation</p>
+              <p>I did this project on my own. I observed four restrooms, surveyed 92 people, compared three concepts, modeled the product in 3D, built two prototypes, collected feedback from two cleaners and designed the interface.</p>
             </div>
             <div>
               <span>Duration</span>
-              <p>2024</p>
+              <p>2024, app redesigned in 2026</p>
             </div>
             <div>
               <span>Deliverables</span>
-              <p>Air purifier concept, Arduino prototype, management interface, product scenario and final presentation board</p>
+              <p>Product concept and 3D model, two working prototypes, restroom display and home app</p>
             </div>
             <div>
               <span>Tools &amp; Methods</span>
-              <p>Arduino, Tinkercad, physical prototyping, 3D visualization and product system thinking</p>
+              <p>Arduino, Tinkercad, Blender, physical prototyping, observation and questionnaire</p>
             </div>
             <div>
               <span>Context</span>
-              <p>Public restroom sanitation and cleaning-staff operation</p>
+              <p>Public restrooms and the people who clean them</p>
             </div>
           </div>
           <div class="coralline-boundary-note">
             <strong>Project Scope</strong>
-            <p>This is a product-system proposal and physical computing prototype, presented through the completed visual assets, interface design and final prototype documentation.</p>
+            <p>This is a concept supported by two working prototypes: a filter-and-fan unit and an Arduino sensor circuit. Purification performance has not been measured. The final form exists as a physical shell model and 3D renders.</p>
           </div>
         </div>
       </div>
@@ -110,54 +113,66 @@
         <header class="coralline-section__header">
           <div class="coralline-section-label">Final Outcome</div>
           <div class="coralline-section__intro">
-            <h2>A purifier system that combines air cleaning, plant care and staff-facing intelligence.</h2>
-            <p>
-              The final proposal brings the physical purifier, ecological material language and maintenance interface into one coordinated product experience.
-            </p>
+            <h2>One shell, two kinds of core, built to come apart for maintenance.</h2>
+            <p>Each unit holds either a filter core or a soil core. In a filter unit, the lid and fan lift off and the sleeve pulls out with everything that needs replacing, so the shell stays in place.</p>
           </div>
         </header>
-
-        <div class="coralline-outcome-grid">
-          <article>
-            <figure class="coralline-media">
-              <img src="images/coralline/coralline-product-form.png" alt="Coralline product form presentation">
-            </figure>
-            <div>
-              <span>01 Product Object</span>
-              <h3>Coral-like transparent purifier</h3>
-              <p>A soft, organic shell language helps the object feel less industrial inside public restroom space.</p>
+        <div class="coralline-explode is-open" data-explode>
+          <div class="coralline-explode__stage" id="coralline-explode-stage">
+            <div class="coralline-explode__unit" role="img" aria-label="The purifier, with its lid, ring, fan, filter layers and sleeve inside the outer shell">
+              <img class="coralline-part coralline-part--shell-back" src="images/coralline/coralline-part-shell-back.webp" width="661" height="1300" alt="" decoding="async">
+              <img class="coralline-part coralline-part--layers" src="images/coralline/coralline-part-layers.webp" width="661" height="1300" alt="" decoding="async">
+              <img class="coralline-part coralline-part--sleeve" src="images/coralline/coralline-part-sleeve.webp" width="661" height="1300" alt="" decoding="async">
+              <img class="coralline-part coralline-part--fan" src="images/coralline/coralline-part-fan.webp" width="661" height="1300" alt="" decoding="async">
+              <img class="coralline-part coralline-part--ring" src="images/coralline/coralline-part-ring.webp" width="661" height="1300" alt="" decoding="async">
+              <img class="coralline-part coralline-part--lid" src="images/coralline/coralline-part-lid.webp" width="661" height="1300" alt="" decoding="async">
+              <img class="coralline-part coralline-part--shell" src="images/coralline/coralline-part-shell.webp" width="661" height="1300" alt="" decoding="async">
             </div>
-          </article>
-          <article>
-            <figure class="coralline-media">
-              <img src="images/coralline/coralline-management-interface.png" alt="Coralline staff management interface">
-            </figure>
-            <div>
-              <span>02 Staff Operation</span>
-              <h3>Readable maintenance controls</h3>
-              <p>Filter lifespan, wind speed, timing and air-quality targets are organized for daily cleaning staff decisions.</p>
+            <ol class="coralline-explode__labels">
+              <li style="--at: -1214; --edge: 556"><h3>Lid</h3><p>Radial fins with gaps between them.</p></li>
+              <li style="--at: -969; --edge: 570"><h3>Ring</h3><p>Seats the lid inside the shell.</p></li>
+              <li style="--at: -748; --edge: 545"><h3>Fan</h3><p>Switches with the sensor reading.</p></li>
+              <li style="--at: -420; --edge: 545"><h3>Filter layers</h3><p>From the top: coconut shell carbon 2–4 mm, zeolite 4–8, carbon 1–2, zeolite 1–2.</p></li>
+              <li style="--at: -90; --edge: 550"><h3>Inner sleeve</h3><p>Lifts the four layers out together.</p></li>
+              <li style="--at: 560; --edge: 635"><h3>Outer shell</h3><p>Ribbed and translucent, like coral.</p></li>
+              <li class="coralline-explode__soil"><img src="images/coralline/coralline-part-soil.webp" width="498" height="1551" alt="Soil core planted with aloe vera" decoding="async"><h3>Soil core</h3><p>Aloe and soil in their own inner sleeve. It replaces the filter core in a unit used for planting.</p></li>
+            </ol>
+            <button class="coralline-explode__toggle" type="button" aria-expanded="true" aria-controls="coralline-explode-stage" hidden>
+              <span data-when="closed">Take it apart</span><span data-when="open">Put it back together</span>
+            </button>
+          </div>
+        </div>
+        <div class="coralline-turn" data-viewer>
+          <div class="coralline-turn__stage">
+            <img src="images/coralline/coralline-turn-poster.webp" width="1040" height="1120" alt="" loading="lazy" decoding="async">
+            <canvas tabindex="0" role="img" aria-label="3D model of the purifier. Drag, or use the left and right arrow keys, to turn it."></canvas>
+            <p class="coralline-turn__hint">Drag to turn</p>
+          </div>
+          <div class="coralline-turn__text">
+            <h3>See it from every side</h3>
+            <p>This is my Blender model, simplified for the web. Swap the core to compare filtering and planting in the same shell.</p>
+            <div class="coralline-turn__controls">
+              <div class="coralline-turn__cores" role="group" aria-label="Choose a core">
+                <button type="button" data-core="filter" aria-pressed="true">Filter core</button>
+                <button type="button" data-core="soil" aria-pressed="false">Soil core</button>
+              </div>
+              <button type="button" data-inside aria-pressed="false">Hide the shell</button>
             </div>
-          </article>
-          <article>
-            <figure class="coralline-media">
-              <img src="images/coralline/coralline-arduino-prototype.png" alt="Coralline Arduino air-quality sensor and fan-control prototype">
-            </figure>
-            <div>
-              <span>03 Physical Computing</span>
-              <h3>Sensor-triggered fan response</h3>
-              <p>Air-quality readings drive a simple threshold logic that turns purification on and off.</p>
+          </div>
+        </div>
+        <div class="coralline-sizes">
+          <div>
+            <h3>Three heights, one structure</h3>
+            <p>The shell, core, fan and lid repeat at each height. Cleaning staff still found the device too large for small restrooms, so more sizes are part of the iteration plan.</p>
+          </div>
+          <figure class="coralline-photo" data-no-lightbox>
+            <div class="coralline-annotated">
+              <img src="images/coralline/coralline-sizes.webp" width="1600" height="1373" alt="Small, medium and large purifiers standing side by side at the same scale" loading="lazy" decoding="async">
+              <div class="coralline-size" style="--x: 12.3%"><strong>31 cm</strong><span>Small</span></div>
+              <div class="coralline-size" style="--x: 46.7%"><strong>54 cm</strong><span>Medium</span></div>
+              <div class="coralline-size" style="--x: 84.5%"><strong>79 cm</strong><span>Large</span></div>
             </div>
-          </article>
-          <article>
-            <figure class="coralline-media">
-              <img src="images/coralline/coralline-dual-filter-system.png" alt="Coralline dual-filter key feature presentation">
-            </figure>
-            <div>
-              <span>04 Dual Filter System</span>
-              <h3>Two filter cores for layered purification</h3>
-              <p>The key feature shifts from restroom placement to two complementary filter types that support odor removal and ventilation as a replaceable product system.</p>
-            </div>
-          </article>
+          </figure>
         </div>
       </div>
     </section>
@@ -168,21 +183,60 @@
           <div class="coralline-section-label">Design Challenge</div>
           <div class="coralline-section__intro">
             <h2>Public restroom air quality is usually treated as maintenance, not experience.</h2>
-            <p>
-              Coralline reframes restroom purification as a service object for cleaning staff. Instead of only filtering air, the device makes air quality, filter lifespan and operation time easier to monitor and adjust.
-            </p>
+            <p>Coralline treats the purifier as a tool for cleaning staff, so air quality, filter lifespan and running time are easier to see and adjust.</p>
           </div>
         </header>
-
-        <div class="coralline-challenge-layout">
-          <figure class="coralline-media">
-            <img src="images/coralline/coralline-restroom-context.png" alt="Public restroom sanitation and air-quality context">
+        <div class="coralline-scene">
+          <figure class="coralline-photo" data-no-lightbox>
+            <img src="images/coralline/coralline-restroom-sketch.webp" width="2000" height="1123" alt="My illustration of a public restroom: mold in the ceiling corner, a cleaner covering their nose, and two more cleaners mopping and scrubbing" loading="lazy" decoding="async">
+            <span class="coralline-scene__pin" style="--x: 21%; --y: 27%" aria-hidden="true">1</span>
+            <span class="coralline-scene__pin" style="--x: 44%; --y: 47%" aria-hidden="true">2</span>
+            <span class="coralline-scene__pin" style="--x: 90%; --y: 60%" aria-hidden="true">3</span>
           </figure>
-          <div class="coralline-challenge-list">
-            <article><span>01</span><strong>Air quality is invisible</strong><p>Staff need clearer feedback about when purification is needed and when it can stop.</p></article>
-            <article><span>02</span><strong>Maintenance is fragmented</strong><p>Filter lifespan, operating time and cleaning routines are often managed separately.</p></article>
-            <article><span>03</span><strong>Sanitation objects feel mechanical</strong><p>The product needs to belong in public restrooms without adding more hard technical clutter.</p></article>
+          <svg class="coralline-scene__arrows" viewBox="0 0 1000 540" fill="none" aria-hidden="true">
+            <path pathLength="1" d="M118 196 C 126 238, 168 262, 214 250 S 268 214, 296 236"/><path pathLength="1" d="M281 236 C 288 237, 294 238, 300 240 C 300 233, 299 226, 296 219"/>
+            <path pathLength="1" d="M560 112 C 588 150, 552 176, 520 192 S 462 240, 458 322"/><path pathLength="1" d="M446 308 C 450 314, 454 320, 457 327 C 462 320, 467 314, 473 309"/>
+            <path pathLength="1" d="M912 352 C 916 388, 884 392, 858 384 S 806 378, 782 404"/><path pathLength="1" d="M783 387 C 782 394, 780 401, 778 408 C 785 407, 793 406, 800 408"/>
+          </svg>
+          <ol class="coralline-scene__notes">
+            <li><h3>Ventilation falls short</h3><p>Damp and odor linger when vents are missing, broken or off.</p></li>
+            <li><h3>No real-time feedback</h3><p>Nothing tells staff how the air is, or when to act.</p></li>
+            <li><h3>Fresh air is manual work</h3><p>One more task on top of a heavy cleaning round.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="coralline-section reveal" id="research">
+      <div class="coralline-shell">
+        <header class="coralline-section__header">
+          <div class="coralline-section-label">Research</div>
+          <div class="coralline-section__intro">
+            <h2>None of the four sites had ventilation that worked well.</h2>
+            <p>I observed four public restrooms and surveyed 92 people. Cleaning staff were often too guarded or busy to interview.</p>
           </div>
+        </header>
+        <ol class="coralline-sites">
+          <li><h3>Oulei Gold Street</h3><p class="coralline-sites__type">Shopping mall, busy</p><p>Vents in the ceiling, but no equipment behind them.</p><figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-site-oulei-grid.webp" width="808" height="608" alt="Tool room and staff room signs, an empty ceiling vent, and a cleaning inspection board" loading="lazy" decoding="async"></figure></li>
+          <li><h3>Xiangshan Art Commune</h3><p class="coralline-sites__type">Public park, quiet</p><p>One noisy floor blower, and mold along the grout.</p><figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-site-xiangshan-grid.webp" width="808" height="608" alt="Tiled floor with a wet-floor sign, a tap with moldy grout, a floor blower, and a cleaning log" loading="lazy" decoding="async"></figure></li>
+          <li><h3>Jin Street</h3><p class="coralline-sites__type">Shopping mall, busy</p><p>Three fans installed, none of them running.</p><figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-site-jin-grid.webp" width="808" height="608" alt="Cleaning supplies beside a stall, a crowded corner, an unused floor dryer, and a tool room" loading="lazy" decoding="async"></figure></li>
+          <li><h3>Tianmu Mountain</h3><p class="coralline-sites__type">Scenic area, quiet</p><p>Two vents not in use. The air was hot and stuffy.</p><figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-site-tianmu-grid.webp" width="808" height="608" alt="Dark restroom interior, a row of sinks, a mop bucket, and wooden stall doors" loading="lazy" decoding="async"></figure></li>
+        </ol>
+        <div class="coralline-survey">
+          <div>
+            <h3>What the questionnaire showed</h3>
+            <p>92 people answered. Bold answers stood out.</p>
+          </div>
+          <div class="coralline-survey__themes">
+            <div><h4>Discomfort</h4><ol><li class="is-major">Strong odors</li><li>Lacks deodorization</li><li>Slippery floors</li><li>Outdated facilities</li><li>Feeling unsafe</li></ol></div>
+            <div><h4>Challenges</h4><ol><li class="is-major">Harsh environment</li><li class="is-major">Low social respect</li><li>Heavy workload</li><li>Inconvenient tools</li></ol></div>
+            <div><h4>Opportunity</h4><ol><li class="is-major">Cleaning tools</li><li>Air purification</li><li>Monitoring equipment</li></ol></div>
+          </div>
+        </div>
+        <div class="coralline-notes">
+          <article><h3>Smell comes first</h3><p>Odor stood out most, so I designed for it first.</p></article>
+          <article><h3>Installed is not working</h3><p>Fans sat unused, so the device has to run by itself.</p></article>
+          <article><h3>Paper logs miss the air</h3><p>Logs cover cleaning, not air. That has to show at a glance.</p></article>
         </div>
       </div>
     </section>
@@ -190,20 +244,58 @@
     <section class="coralline-section reveal" id="iteration">
       <div class="coralline-shell">
         <header class="coralline-section__header">
-          <div class="coralline-section-label">Iteration</div>
+          <div class="coralline-section-label">Concept Selection</div>
           <div class="coralline-section__intro">
-            <h2>Potential solutions were narrowed through modeling and material exploration.</h2>
-            <p>
-              Early directions compared purification placement, filter access, shell form and material behavior. Modeling and material exploration helped translate the concept from a restroom sanitation problem into a product with visible structure and maintainable parts.
-            </p>
+            <h2>The easiest concept to maintain won, then took on what the others did better.</h2>
+            <p>I scored three concepts from 1 to 5 on the same five criteria. The coral cluster had the highest total, and maintainability set it apart from the other two.</p>
           </div>
         </header>
-        <div class="coralline-research-grid coralline-iteration-stack">
-          <figure class="coralline-media">
-            <img src="images/coralline/coralline-potential-solutions.png" alt="Coralline potential solutions exploration">
-          </figure>
-          <figure class="coralline-media">
-            <img src="images/coralline/coralline-modeling-material-exploration.png" alt="Coralline modeling and material exploration">
+        <div class="coralline-concepts">
+          <article>
+            <figure class="coralline-photo"><img src="images/coralline/coralline-concept-1.webp" width="1200" height="900" alt="Sketch of a hanging bowl with a honeycomb filter sphere and trailing plants" loading="lazy" decoding="async"></figure>
+            <h3>Honeycomb bowl</h3>
+            <p>Needed frequent cleaning, and the plants got in the way of the filter.</p>
+            <dl>
+              <div><dt>Performance</dt><dd style="--score: 4">4</dd></div>
+              <div><dt>Durability</dt><dd style="--score: 4">4</dd></div>
+              <div><dt>Aesthetics</dt><dd style="--score: 3">3</dd></div>
+              <div><dt>Ergonomics</dt><dd style="--score: 3">3</dd></div>
+              <div><dt>Maintainability</dt><dd style="--score: 3">3</dd></div>
+              <div class="coralline-concepts__total"><dt>Total out of 25</dt><dd>17</dd></div>
+            </dl>
+          </article>
+          <article>
+            <figure class="coralline-photo"><img src="images/coralline/coralline-concept-2.webp" width="1200" height="900" alt="Sketch of a low perforated dome with plants growing through it" loading="lazy" decoding="async"></figure>
+            <h3>Planted stone</h3>
+            <p>Had no modular structure and made poor use of the filter cartridge.</p>
+            <dl>
+              <div><dt>Performance</dt><dd style="--score: 5">5</dd></div>
+              <div><dt>Durability</dt><dd style="--score: 5">5</dd></div>
+              <div><dt>Aesthetics</dt><dd style="--score: 4">4</dd></div>
+              <div><dt>Ergonomics</dt><dd style="--score: 3">3</dd></div>
+              <div><dt>Maintainability</dt><dd style="--score: 3">3</dd></div>
+              <div class="coralline-concepts__total"><dt>Total out of 25</dt><dd>20</dd></div>
+            </dl>
+          </article>
+          <article>
+            <figure class="coralline-photo"><img src="images/coralline/coralline-concept-3.webp" width="1200" height="900" alt="Sketch of three upright coral-like tubes with ribbed lids and inner filters" loading="lazy" decoding="async"></figure>
+            <h3>Coral cluster</h3>
+            <p>Chosen. The filter lifts out for replacement, but it had no planting and looked cold and rigid.</p>
+            <dl>
+              <div><dt>Performance</dt><dd style="--score: 5">5</dd></div>
+              <div><dt>Durability</dt><dd style="--score: 5">5</dd></div>
+              <div><dt>Aesthetics</dt><dd style="--score: 4">4</dd></div>
+              <div><dt>Ergonomics</dt><dd style="--score: 4">4</dd></div>
+              <div><dt>Maintainability</dt><dd style="--score: 5">5</dd></div>
+              <div class="coralline-concepts__total"><dt>Total out of 25</dt><dd>23</dd></div>
+            </dl>
+          </article>
+        </div>
+        <div class="coralline-followup">
+          <h3>What changed after selection</h3>
+          <p>The final design kept the replaceable filter and answered both weaknesses. A soil core brought planting back, and a ribbed, translucent shell softened the plain tubes. Height, curvature, lid and texture were then compared in 3D.</p>
+          <figure class="coralline-media coralline-media--full">
+            <img src="images/coralline/coralline-modeling-material-exploration.png" width="1805" height="602" alt="Coralline modeling and material exploration" loading="lazy" decoding="async">
           </figure>
         </div>
       </div>
@@ -212,83 +304,168 @@
     <section class="coralline-section reveal" id="test">
       <div class="coralline-shell">
         <header class="coralline-section__header">
-          <div class="coralline-section-label">Odor Removal &amp; Ventilation Test</div>
+          <div class="coralline-section-label">Prototype Testing</div>
           <div class="coralline-section__intro">
-            <h2>Filter combinations were tested for odor removal and ventilation performance.</h2>
-            <p>
-              This section focuses on how the main filter materials work together, comparing odor-removal potential and airflow behavior before the product logic is translated into staff-facing controls.
-            </p>
+            <h2>The first prototype showed me what I could not yet measure.</h2>
+            <p>I tested a rough filter-and-fan unit with ammonia in a closed box. It gave no reliable concentration data, so I make no claim about how well it purifies air. It did show me what to build next.</p>
           </div>
         </header>
-        <div class="coralline-system-layout coralline-test-layout">
-          <div class="coralline-test-media-grid">
-            <figure class="coralline-media coralline-media--full">
-              <img src="images/coralline/coralline-assembly-volume-test.png" alt="Coralline assembly volume test">
-            </figure>
-            <figure class="coralline-media coralline-media--full">
-              <img src="images/coralline/coralline-odor-removal-test.png" alt="Coralline odor removal test">
-            </figure>
-            <figure class="coralline-media coralline-media--full">
-              <img src="images/coralline/coralline-ventilation-flow-test.png" alt="Coralline ventilation flow test">
-            </figure>
-          </div>
-          <div class="coralline-system-list">
-            <article>
-              <span>01</span>
-              <h3>Assembly volume test</h3>
-              <p>A low-fidelity test shell was used to check internal spacing, component order and maintenance access before the final product housing was developed.</p>
-            </article>
-            <article>
-              <span>02</span>
-              <h3>Odor removal</h3>
-              <p>Testing focused on how the filter setup could reduce unpleasant restroom smells without adding heavy maintenance.</p>
-            </article>
-            <article>
-              <span>03</span>
-              <h3>Ventilation flow</h3>
-              <p>Air movement was checked so the purifier could support circulation rather than simply contain odor.</p>
-            </article>
+        <div class="coralline-timeline" data-timeline>
+          <ol tabindex="0" aria-label="Prototype timeline">
+            <li><p class="coralline-timeline__phase">Phase 1: Odor and ventilation</p><figure class="coralline-photo"><img src="images/coralline/coralline-process-frame.webp" width="968" height="648" alt="Four photos: cut board pieces, gluing with UV light, fitting the fan, and the finished frame" loading="lazy" decoding="async"></figure><h3>Build the frame</h3><p>Cut the board, join it with UV glue and fit the fan on top.</p></li>
+            <li><figure class="coralline-photo"><img src="images/coralline/coralline-process-cut.webp" width="968" height="648" alt="Four photos: cutting mesh, cutting filter cotton, marking the size, and splitting the cotton" loading="lazy" decoding="async"></figure><h3>Cut the filter layers</h3><p>Cut mesh and filter cotton, mark them to the size of the frame, then split the cotton into two sheets.</p></li>
+            <li class="is-wide"><figure class="coralline-photo"><img src="images/coralline/coralline-process-fill.webp" width="1456" height="648" alt="Six photos: placing zeolite, stapling the first layer, adding zeolite and activated carbon, and the assembled cartridge" loading="lazy" decoding="async"></figure><h3>Fill the cartridge</h3><p>Seal each layer in mesh, then stack them into one cartridge. From the top: carbon 2–4 mm, zeolite 4–8 mm, carbon 1–2 mm, zeolite 1–2 mm.</p></li>
+            <li><figure class="coralline-photo"><img src="images/coralline/coralline-process-test.webp" width="968" height="648" alt="Four photos: gluing in the cartridge, the running unit, the sealed box, and adding the ammonia sample" loading="lazy" decoding="async"></figure><h3>Test with an odor sample</h3><p>Fit the cartridge and check that the unit runs. Then close it in a box with ammonia and time the purification.</p></li>
+            <li class="coralline-timeline__turn"><p class="coralline-timeline__phase">What went wrong</p><ul><li>Gas readings were inaccurate</li><li>Ventilation was hard to control</li><li>Weak odors were hard to detect</li></ul><h3>Let a sensor decide</h3><p>The next phase added a sensor and let its reading control the fan.</p></li>
+            <li><p class="coralline-timeline__phase">Phase 2: Sensor-controlled fan</p><figure class="coralline-photo"><img src="images/coralline/coralline-process-circuit.webp" width="968" height="648" alt="Simulated Arduino circuit beside the code that switches the fan" loading="lazy" decoding="async"></figure><h3>Simulate the circuit</h3><p>Try the wiring online first, with a dial standing in for changes in air quality. The fan turns on above 40 and off below 20.</p></li>
+            <li class="is-wide"><figure class="coralline-photo"><img src="images/coralline/coralline-process-wire.webp" width="1456" height="648" alt="Six photos: preparing wires, connecting the breadboard, and the finished circuit with the fan spinning" loading="lazy" decoding="async"></figure><h3>Wire the sensor and fan</h3><p>Connect the MQ135 sensor, transistor and motor to the Arduino. The fan now switches by itself. Testing in different conditions is still to do.</p></li>
+          </ol>
+          <div class="coralline-timeline__controls" hidden>
+            <button type="button" data-step="-1" aria-label="Previous steps">←</button>
+            <button type="button" data-step="1" aria-label="Next steps">→</button>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="coralline-section reveal" id="next-steps">
+    <section class="coralline-section reveal" id="feedback">
       <div class="coralline-shell">
         <header class="coralline-section__header">
-          <div class="coralline-section-label">User Testing &amp; Future Iteration</div>
+          <div class="coralline-section-label">Feedback &amp; Iteration</div>
           <div class="coralline-section__intro">
-            <h2>The next phase would validate the product through staff use and maintenance scenarios.</h2>
-            <p>
-              After form, filter and ventilation logic were defined, the project would move into user testing with cleaning staff to evaluate operation clarity, refill routines and long-term restroom placement.
-            </p>
+            <h2>Feedback showed that the planted core adds work for cleaning staff.</h2>
+            <p>I showed a physical shell model to two restroom cleaners. They raised concerns about upkeep, size and harsh conditions. These are their expectations, not test results.</p>
           </div>
         </header>
-        <div class="coralline-system-layout">
-          <figure class="coralline-media coralline-media--full">
-            <img src="images/coralline/coralline-user-testing-plan.png" alt="Coralline user testing plan with cleaning staff">
-          </figure>
-          <div class="coralline-system-list">
-            <article><span>01</span><h3>Staff walkthrough</h3><p>Invite cleaning staff to complete daily operation tasks and identify where status, timing or filter information feels unclear.</p></article>
-            <article><span>02</span><h3>Maintenance routine</h3><p>Test how easily filters can be checked, replaced and recorded during normal restroom cleaning cycles.</p></article>
-            <article><span>03</span><h3>Placement refinement</h3><p>Compare wall, counter and corner positions to balance airflow, visibility, accessibility and restroom traffic.</p></article>
-          </div>
+        <div class="coralline-feedback">
+          <figure class="coralline-photo"><img src="images/coralline/coralline-feedback-staff.webp" width="1400" height="1037" alt="Two restroom cleaning staff looking at a phone, with a shell model of the purifier in the foreground" loading="lazy" decoding="async"></figure>
+          <table class="coralline-table">
+            <caption>From feedback to the iteration plan</caption>
+            <thead><tr><th scope="col">What I heard</th><th scope="col">Planned change</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Plants are a chore to water and clean</th><td>Automatic watering and planting kits</td></tr>
+              <tr><th scope="row">Too large for small restrooms</th><td>More sizes for different spaces</td></tr>
+              <tr><th scope="row">May be too slow where pollution is heavy</th><td>A stronger version, once measured</td></tr>
+              <tr><th scope="row">Casing may corrode in damp rooms</th><td>Open: needs a humidity test</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <section class="coralline-meta coralline-shell reveal" id="contact">
-      <div class="coralline-meta-row">
-        <span>Tools</span>
-        <p>Arduino, Tinkercad, physical prototyping, 3D visualization, product system thinking</p>
-      </div>
-      <div class="coralline-meta-row">
-        <span>Focus</span>
-        <p>Air purification, dual-filter system, odor removal, ventilation testing, cleaning-staff operation and future iteration planning</p>
-      </div>
-      <div class="coralline-meta-row">
-        <span>Material Language</span>
-        <p>Transparent coral-like shell, porous filter structure, blue light feedback, restroom-scale placement</p>
+    <section class="coralline-section reveal" id="app">
+      <div class="coralline-shell">
+        <header class="coralline-section__header">
+          <div class="coralline-section-label">App Redesign</div>
+          <div class="coralline-section__intro">
+            <h2>A display for the restroom wall, and an app for the home.</h2>
+            <p>The first version mixed controls for cleaning staff with controls for the home, so I split it in two. The display stays on for staff to read at a glance, and the phone app is for people who take Coralline home. I redesigned both in 2026 and have not tested them yet.</p>
+          </div>
+        </header>
+        <div class="coralline-app" data-app data-state="fine">
+          <div class="coralline-app__head">
+            <h3>Restroom display</h3>
+            <div class="coralline-app__moments" role="group" aria-label="Choose a situation" hidden>
+              <button type="button" data-moment="fine" aria-pressed="true">Normal</button>
+              <button type="button" data-moment="odor" aria-pressed="false">Odor rises</button>
+              <button type="button" data-moment="filter" aria-pressed="false">Filter is due</button>
+              <button type="button" data-moment="water" aria-pressed="false">Water is low</button>
+            </div>
+          </div>
+          <div class="coralline-tablet">
+            <div class="coralline-dash">
+              <div class="coralline-dash__status">
+                <svg class="coralline-dash__air" viewBox="0 0 300 300" preserveAspectRatio="none" fill="none" aria-hidden="true"></svg>
+                <div class="coralline-dash__unit" aria-hidden="true"><img src="images/coralline/coralline-part-shell-back.webp" alt="" loading="lazy"><img class="is-core" src="images/coralline/coralline-part-layers.webp" alt="" loading="lazy"><img class="is-core" src="images/coralline/coralline-part-sleeve.webp" alt="" loading="lazy"><img class="is-top" src="images/coralline/coralline-part-fan.webp" alt="" loading="lazy"><img class="is-top" src="images/coralline/coralline-part-ring.webp" alt="" loading="lazy"><img class="is-top" src="images/coralline/coralline-part-lid.webp" alt="" loading="lazy"><img src="images/coralline/coralline-part-shell.webp" alt="" loading="lazy"></div>
+                <img class="coralline-dash__plant" src="images/coralline/coralline-part-soil.webp" alt="" loading="lazy">
+                <p class="coralline-dash__clock"><time data-clock>16:20</time> <span>Floor 1 restroom</span></p>
+                <div aria-live="polite">
+                  <div data-show="fine" class="coralline-dash__view"><h4>Air is fresh</h4><p>Nothing to do right now.</p><button type="button" data-go="boost">Run fan for 15 min</button></div>
+                  <div data-show="boost" class="coralline-dash__view" hidden><h4>Fan is on</h4><p>It stops by itself after 15 minutes.</p><button type="button" data-go="fine">Stop fan</button></div>
+                  <div data-show="odor" class="coralline-dash__view" hidden><h4>Clearing the air</h4><p>The fan started by itself. Nothing to do.</p></div>
+                  <div data-show="filter" class="coralline-dash__view" hidden><h4>Change the filter</h4><p>Unit 2. It takes three steps.</p><button type="button" data-go="step1">Start</button></div>
+                  <div data-show="step1" class="coralline-dash__view" hidden><h4>1. Lift off the top</h4><p>Lid, ring and fan come up together.</p><button type="button" data-go="step2">Next</button></div>
+                  <div data-show="step2" class="coralline-dash__view" hidden><h4>2. Pull out the sleeve</h4><p>The used filter comes out with it.</p><button type="button" data-go="step3">Next</button></div>
+                  <div data-show="step3" class="coralline-dash__view" hidden><h4>3. Fit the new one</h4><p>Then put the top back on.</p><button type="button" data-go="filterdone">Done</button></div>
+                  <div data-show="filterdone" class="coralline-dash__view" hidden><h4>Filter changed</h4><p>Saved. Nothing to write down.</p><button type="button" data-go="fine">OK</button></div>
+                  <div data-show="water" class="coralline-dash__view" hidden><h4>Add water</h4><p>Unit 1. The aloe waters itself from the tank.</p><button type="button" data-go="waterdone">Tank is full</button></div>
+                  <div data-show="waterdone" class="coralline-dash__view" hidden><h4>Tank is full</h4><p>Saved. Nothing to write down.</p><button type="button" data-go="fine">OK</button></div>
+                </div>
+              </div>
+              <div class="coralline-dash__card">
+                <h4>Air today</h4><span class="coralline-dash__limit">Fan starts</span>
+                <ol class="coralline-dash__chart" aria-label="Sensor reading for the last nine hours"><li style="--v: 12"><i></i><span>8</span></li><li style="--v: 18"><i></i><span>9</span></li><li style="--v: 31"><i></i><span>10</span></li><li style="--v: 46" class="is-high"><i></i><span>11</span></li><li style="--v: 24"><i></i><span>12</span></li><li style="--v: 15"><i></i><span>13</span></li><li style="--v: 28"><i></i><span>14</span></li><li style="--v: 37"><i></i><span>15</span></li><li style="--v: 14"><i></i><span>16</span></li></ol>
+              </div>
+              <div class="coralline-dash__card">
+                <h4>Filter and water</h4>
+                <ul class="coralline-dash__units"><li><strong>Unit 1</strong><div data-show="fine boost odor filter step1 step2 step3 filterdone"><span>Water</span><i style="--v: 64"></i><b>Good</b></div><div data-show="water" class="is-due" hidden><span>Water</span><i style="--v: 8"></i><b>Low</b></div><div data-show="waterdone" hidden><span>Water</span><i style="--v: 100"></i><b>Full</b></div></li><li><strong>Unit 2</strong><div data-show="fine boost odor water waterdone"><span>Filter</span><i style="--v: 46"></i><b>Good</b></div><div data-show="filter step1 step2 step3" class="is-due" hidden><span>Filter</span><i style="--v: 4"></i><b>Change</b></div><div data-show="filterdone" hidden><span>Filter</span><i style="--v: 100"></i><b>New</b></div></li><li><strong>Unit 3</strong><div><span>Filter</span><i style="--v: 82"></i><b>Good</b></div></li></ul>
+              </div>
+              <div class="coralline-dash__card is-clean">
+                <h4>Last cleaned</h4>
+                <output data-cleaned>15:10</output>
+                <button type="button" data-clean>Cleaned now</button>
+              </div>
+            </div>
+          </div>
+          <p class="coralline-app__note">Working prototype with sample data. Choose a situation above, or use the buttons on the display. The self-watering tank is planned, not built.</p>
+        </div>
+        <div class="coralline-app-why">
+          <figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-panel-scene.webp" width="1500" height="1000" alt="Rendered public restroom with the redesigned display on the wall beside the purifiers" loading="lazy" decoding="async"></figure>
+          <div>
+            <h3>The fan follows two limits</h3>
+            <svg viewBox="0 0 400 176" fill="none" role="img" aria-label="Line chart of the sensor reading: the fan turns on when it passes 40 and stays on until it drops below 20">
+              <rect x="124" y="14" width="152" height="146" fill="#dcebf0"/>
+              <path d="M0 80H400M0 120H400" stroke="#8a9296" stroke-dasharray="3 5"/>
+              <path d="M0 160H400" stroke="#111"/>
+              <path d="M0 134C30 130 42 95 62 97S84 110 96 104 116 86 124 80 150 32 176 36 204 90 222 86 258 104 276 120 320 142 400 138" stroke="#111" stroke-width="2.5"/>
+              <circle cx="124" cy="80" r="5" fill="#111"/><circle cx="276" cy="120" r="5" fill="#111"/>
+              <g fill="#111" font-family="Manrope, sans-serif" font-size="12" font-weight="600"><text x="400" y="74" text-anchor="end">40</text><text x="400" y="114" text-anchor="end">20</text><text x="134" y="152">Fan on</text></g>
+            </svg>
+            <p>This is the rule from the Arduino prototype. Above 40 the fan starts, below 20 it stops. In between it keeps going as it was, so it does not flick on and off.</p>
+          </div>
+        </div>
+        <div class="coralline-compare">
+          <figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-first-display.webp" width="1200" height="914" alt="First version of the display, with seven groups of numbers and controls at the same size" loading="lazy" decoding="async"><figcaption><strong>Before</strong> First version, 2024</figcaption></figure>
+          <figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-new-display.webp" width="1400" height="906" alt="Redesigned display, with one large message on top and three simple details below" loading="lazy" decoding="async"><figcaption><strong>Now</strong> Redesign, 2026</figcaption></figure>
+        </div>
+        <div class="coralline-notes coralline-compare__why">
+          <article><h3>Easy to learn</h3><p>I designed for Li, a persona of a 68-year-old cleaner. The display should make sense without training.</p></article>
+          <article><h3>One message first</h3><p>Every number used to have the same weight. Now large words and color say what is happening and what to do.</p></article>
+          <article><h3>Fewer, plainer details</h3><p>“300.52” and model numbers became Good, Low and Change. Fan speed is automatic.</p></article>
+        </div>
+        <div class="coralline-home">
+          <div class="coralline-app__head"><h3>Home app</h3></div>
+          <div class="coralline-home__demo">
+            <div class="coralline-phone" data-phone data-mode="auto"><div class="coralline-phone__stage"><div class="coralline-phone__view" data-view="air" data-tab="air"><h4 tabindex="-1">My Coral</h4><p>Living room</p><div class="coralline-glow" aria-hidden="true"><svg viewBox="0 0 240 240" preserveAspectRatio="none" fill="none"><path d="M-10 34 C 40 20, 80 48, 125 34 S 205 20, 250 38"/><path d="M-10 66 C 40 52, 80 80, 125 66 S 205 52, 250 70"/><path d="M-10 98 C 40 84, 80 112, 125 98 S 205 84, 250 102"/><path d="M-10 130 C 40 116, 80 144, 125 130 S 205 116, 250 134"/><path d="M-10 162 C 40 148, 80 176, 125 162 S 205 148, 250 166"/></svg><img src="images/coralline/coralline-product.webp" alt="" loading="lazy"><i></i></div><div class="coralline-phone__air"><strong>Fresh</strong><p><span>Reading</span> <output data-home-reading>12</output></p></div>
+<div class="coralline-phone__modes" role="group" aria-label="Mode"><button type="button" data-mode aria-pressed="true">Auto</button><button type="button" data-mode aria-pressed="false">Sleep</button><button type="button" data-mode aria-pressed="false">Boost</button></div>
+<div class="coralline-phone__tiles"><button type="button" data-to="filter"><b>Filter core</b><span><span data-changed="0">73% left</span><span data-changed="1" hidden>100% left</span></span></button><button type="button" data-to="soil"><b>Soil core</b><span><span data-water="0">Water today</span><span data-water="1" hidden>Watered</span></span></button></div></div><div class="coralline-phone__view" data-view="light" data-tab="light" hidden><h4 tabindex="-1">Light</h4><p>Set the mood of the room</p><div class="coralline-glow" aria-hidden="true"><img src="images/coralline/coralline-product.webp" alt="" loading="lazy"><i></i></div><div class="coralline-phone__swatches" role="group" aria-label="Light color"><button type="button" data-light="#8fdbe0" aria-label="Aqua" aria-pressed="true" style="--c: #8fdbe0"></button><button type="button" data-light="#86b4f0" aria-label="Blue" aria-pressed="false" style="--c: #86b4f0"></button><button type="button" data-light="#bba6ee" aria-label="Violet" aria-pressed="false" style="--c: #bba6ee"></button><button type="button" data-light="#f5a99a" aria-label="Coral" aria-pressed="false" style="--c: #f5a99a"></button><button type="button" data-light="#f3cf8c" aria-label="Warm" aria-pressed="false" style="--c: #f3cf8c"></button></div>
+<label class="coralline-phone__level"><span>Brightness</span><output data-level-out>60%</output><input type="range" min="0" max="100" step="5" value="60" data-level></label></div><div class="coralline-phone__view" data-view="care" data-tab="care" hidden><h4 tabindex="-1">Care</h4><p>Two cores, two schedules</p><div class="coralline-phone__task"><div><strong>Water the aloe</strong><span><span data-water="0">Due today</span><span data-water="1" hidden>Next in 14 days</span></span></div><button type="button" data-do="water"><span data-water="0">Done</span><span data-water="1" hidden>Undo</span></button></div>
+<div class="coralline-phone__list">
+<button type="button" data-to="filter"><img src="images/coralline/coralline-core-filter.webp" alt="" loading="lazy"><span><b>Filter core</b><i class="coralline-phone__bar" data-life style="--v: 73"></i><small><span data-changed="0">73% left</span><span data-changed="1" hidden>100% left</span></small><small><span data-changed="0">Replace by May 9, 2027</span><span data-changed="1" hidden>Replace by Jun 26, 2027</span></small></span></button>
+<button type="button" data-to="soil"><img src="images/coralline/coralline-part-soil.webp" alt="" loading="lazy"><span><b>Soil core</b><i class="coralline-phone__bar" style="--v: 46"></i><small>46% left</small><small>Refresh by Jun 15, 2027</small></span></button>
+</div></div><div class="coralline-phone__view" data-view="filter" data-tab="care" hidden><button type="button" data-to="care" class="coralline-phone__back">Care</button><h4 tabindex="-1">Filter core</h4><p>Coconut shell carbon and zeolite</p><img class="coralline-phone__pic" src="images/coralline/coralline-core-filter.webp" alt="Filter core with four layers of carbon and zeolite" loading="lazy"><strong class="coralline-phone__left"><span data-changed="0">73% left</span><span data-changed="1" hidden>100% left</span></strong><i class="coralline-phone__bar" data-life style="--v: 73"></i><dl><div><dt>Fitted</dt><dd><span data-changed="0">Nov 10, 2026</span><span data-changed="1" hidden>Today</span></dd></div><div><dt>Replace by</dt><dd><span data-changed="0">May 9, 2027</span><span data-changed="1" hidden>Jun 26, 2027</span></dd></div></dl><div class="coralline-phone__actions"><button type="button" data-to="filter-make" class="is-main">Get a new one</button><button type="button" data-do="changed"><span data-changed="0">I changed it</span><span data-changed="1" hidden>Undo</span></button></div></div><div class="coralline-phone__view" data-view="soil" data-tab="care" hidden><button type="button" data-to="care" class="coralline-phone__back">Care</button><h4 tabindex="-1">Soil core</h4><p>Aloe growing in soil</p><img class="coralline-phone__pic" src="images/coralline/coralline-part-soil.webp" alt="Aloe growing in the soil core" loading="lazy"><strong class="coralline-phone__left">46% left</strong><i class="coralline-phone__bar" style="--v: 46"></i><dl><div><dt>Next watering</dt><dd><span data-water="0">Today</span><span data-water="1" hidden>In 14 days</span></dd></div><div><dt>Refresh soil by</dt><dd>Jun 15, 2027</dd></div></dl><div class="coralline-phone__actions"><button type="button" data-to="soil-make" class="is-main">Get fresh soil</button><button type="button" data-do="water"><span data-water="0">I watered it</span><span data-water="1" hidden>Undo</span></button></div></div><div class="coralline-phone__view" data-view="parts" data-tab="parts" hidden><h4 tabindex="-1">Parts</h4><p>Make them for free, or buy them at cost.</p><div class="coralline-phone__list"><button type="button" data-to="filter-make"><img src="images/coralline/coralline-core-filter.webp" alt="" loading="lazy"><span><b>Filter core</b><small>Carbon and zeolite</small></span></button><button type="button" data-to="soil-make"><img src="images/coralline/coralline-part-soil.webp" alt="" loading="lazy"><span><b>Soil core</b><small>Soil, with or without aloe</small></span></button><button type="button" data-to="shell-make"><img src="images/coralline/coralline-part-shell.webp" alt="" loading="lazy"><span><b>Shell</b><small>Three heights</small></span></button></div></div><div class="coralline-phone__view" data-view="filter-make" data-tab="parts" hidden><button type="button" data-to="parts" class="coralline-phone__back">Parts</button><h4 tabindex="-1">Filter core</h4><p>Free and open 3D file</p><div class="coralline-phone__modes" role="group" aria-label="How to get it"><button type="button" data-to="filter-make" aria-pressed="true">Make it</button><button type="button" data-to="filter-buy" aria-pressed="false">Buy it</button></div><img class="coralline-phone__pic" src="images/coralline/coralline-core-filter.webp" alt="" loading="lazy"><h5>You need</h5><ul><li>Coconut shell carbon, 1–2 and 2–4 mm</li><li>Zeolite, 1–2 and 4–8 mm</li></ul><h5>Steps</h5><ol><li>Print the sleeve</li><li>Fill the four layers</li><li>Slide it into the shell</li></ol><div class="coralline-phone__actions"><button type="button" class="is-main" data-do="filter-file"><span data-filter-file="0">Download 3D file</span><span data-filter-file="1" hidden>Saved to this phone</span></button></div></div><div class="coralline-phone__view" data-view="filter-buy" data-tab="parts" hidden><button type="button" data-to="parts" class="coralline-phone__back">Parts</button><h4 tabindex="-1">Filter core</h4><p>Sold at cost, with no profit</p><div class="coralline-phone__modes" role="group" aria-label="How to get it"><button type="button" data-to="filter-make" aria-pressed="false">Make it</button><button type="button" data-to="filter-buy" aria-pressed="true">Buy it</button></div><img class="coralline-phone__pic" src="images/coralline/coralline-core-filter.webp" alt="" loading="lazy"><div class="coralline-phone__options" role="group" aria-label="Options"><button type="button" data-option aria-pressed="true">Ready to use</button><button type="button" data-option aria-pressed="false">Refill only</button></div><p class="coralline-phone__fine">The refill fits a sleeve you already have or printed yourself.</p><div class="coralline-phone__actions"><button type="button" class="is-main" data-do="filter-order"><span data-filter-order="0">Order at cost</span><span data-filter-order="1" hidden>Order placed</span></button></div></div><div class="coralline-phone__view" data-view="soil-make" data-tab="parts" hidden><button type="button" data-to="parts" class="coralline-phone__back">Parts</button><h4 tabindex="-1">Soil core</h4><p>Free and open 3D file</p><div class="coralline-phone__modes" role="group" aria-label="How to get it"><button type="button" data-to="soil-make" aria-pressed="true">Make it</button><button type="button" data-to="soil-buy" aria-pressed="false">Buy it</button></div><img class="coralline-phone__pic" src="images/coralline/coralline-part-soil.webp" alt="" loading="lazy"><h5>You need</h5><ul><li>Potting soil</li><li>A young aloe</li></ul><h5>Steps</h5><ol><li>Print the sleeve</li><li>Fill it with soil</li><li>Plant the aloe and water it</li></ol><div class="coralline-phone__actions"><button type="button" class="is-main" data-do="soil-file"><span data-soil-file="0">Download 3D file</span><span data-soil-file="1" hidden>Saved to this phone</span></button></div></div><div class="coralline-phone__view" data-view="soil-buy" data-tab="parts" hidden><button type="button" data-to="parts" class="coralline-phone__back">Parts</button><h4 tabindex="-1">Soil core</h4><p>Sold at cost, with no profit</p><div class="coralline-phone__modes" role="group" aria-label="How to get it"><button type="button" data-to="soil-make" aria-pressed="false">Make it</button><button type="button" data-to="soil-buy" aria-pressed="true">Buy it</button></div><img class="coralline-phone__pic" src="images/coralline/coralline-part-soil.webp" alt="" loading="lazy"><div class="coralline-phone__options" role="group" aria-label="Options"><button type="button" data-option aria-pressed="true">With aloe</button><button type="button" data-option aria-pressed="false">Soil only</button></div><p class="coralline-phone__fine">Soil only is for moving the aloe you already have.</p><div class="coralline-phone__actions"><button type="button" class="is-main" data-do="soil-order"><span data-soil-order="0">Order at cost</span><span data-soil-order="1" hidden>Order placed</span></button></div></div><div class="coralline-phone__view" data-view="shell-make" data-tab="parts" hidden><button type="button" data-to="parts" class="coralline-phone__back">Parts</button><h4 tabindex="-1">Shell</h4><p>Free and open 3D file</p><div class="coralline-phone__modes" role="group" aria-label="How to get it"><button type="button" data-to="shell-make" aria-pressed="true">Make it</button><button type="button" data-to="shell-buy" aria-pressed="false">Buy it</button></div><img class="coralline-phone__pic" src="images/coralline/coralline-part-shell.webp" alt="" loading="lazy"><h5>You need</h5><ul><li>A 3D printer</li><li>Clear filament</li></ul><h5>Steps</h5><ol><li>Pick a height</li><li>Print it in sections</li><li>Join the sections</li></ol><div class="coralline-phone__actions"><button type="button" class="is-main" data-do="shell-file"><span data-shell-file="0">Download 3D file</span><span data-shell-file="1" hidden>Saved to this phone</span></button></div></div><div class="coralline-phone__view" data-view="shell-buy" data-tab="parts" hidden><button type="button" data-to="parts" class="coralline-phone__back">Parts</button><h4 tabindex="-1">Shell</h4><p>Sold at cost, with no profit</p><div class="coralline-phone__modes" role="group" aria-label="How to get it"><button type="button" data-to="shell-make" aria-pressed="false">Make it</button><button type="button" data-to="shell-buy" aria-pressed="true">Buy it</button></div><img class="coralline-phone__pic" src="images/coralline/coralline-part-shell.webp" alt="" loading="lazy"><div class="coralline-phone__options" role="group" aria-label="Options"><button type="button" data-option aria-pressed="true">31 cm</button><button type="button" data-option aria-pressed="false">54 cm</button><button type="button" data-option aria-pressed="false">79 cm</button></div><p class="coralline-phone__fine">The price covers material and shipping.</p><div class="coralline-phone__actions"><button type="button" class="is-main" data-do="shell-order"><span data-shell-order="0">Order at cost</span><span data-shell-order="1" hidden>Order placed</span></button></div></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air" aria-current="page">Air</button><button type="button" data-to="light">Light</button><button type="button" data-to="care">Care</button><button type="button" data-to="parts">Parts</button></div></div>
+            <div class="coralline-home__guide">
+              <article><h3>Two cores, two schedules</h3><p>The filter core wears out and the soil core needs water. Each has its own life, date and reminder.</p><button type="button" data-show-in-phone="care">Open Care</button></article>
+              <article><h3>Make it or buy it</h3><p>I see Coralline as a public-interest project. The idea is to share the 3D files, so anyone can make a core or a shell. People who would rather not could buy one at cost.</p><button type="button" data-show-in-phone="parts">Open Parts</button></article>
+              <article><h3>Light for the room</h3><p>At home it is also a lamp, so color and brightness have their own screen.</p><button type="button" data-show-in-phone="light">Open Light</button></article>
+              <p class="coralline-app__note">Working prototype with sample dates. Downloads and orders are simulated.</p>
+            </div>
+          </div>
+          <h3 class="coralline-home__all">All screens</h3>
+          <div class="coralline-flow" tabindex="0" role="group" aria-label="All screens of the home app">
+            <div class="coralline-flow__board">
+              <ul><li><span class="coralline-flow__name">Air</span><div class="coralline-flow__shot" style="--x: 150px; --y: 30px; --z: 0.76" inert><div class="coralline-phone"><div class="coralline-phone__stage"><div class="coralline-phone__view"><h4 tabindex="-1">My Coral</h4><p>Living room</p><div class="coralline-glow" aria-hidden="true"><svg viewBox="0 0 240 240" preserveAspectRatio="none" fill="none"><path d="M-10 34 C 40 20, 80 48, 125 34 S 205 20, 250 38"/><path d="M-10 66 C 40 52, 80 80, 125 66 S 205 52, 250 70"/><path d="M-10 98 C 40 84, 80 112, 125 98 S 205 84, 250 102"/><path d="M-10 130 C 40 116, 80 144, 125 130 S 205 116, 250 134"/><path d="M-10 162 C 40 148, 80 176, 125 162 S 205 148, 250 166"/></svg><img src="images/coralline/coralline-product.webp" alt="" loading="lazy"><i></i></div><div class="coralline-phone__air"><strong>Fresh</strong><p><span>Reading</span> <output data-home-reading>12</output></p></div>
+<div class="coralline-phone__modes" role="group" aria-label="Mode"><button type="button" data-mode aria-pressed="true">Auto</button><button type="button" data-mode aria-pressed="false">Sleep</button><button type="button" data-mode aria-pressed="false">Boost</button></div>
+<div class="coralline-phone__tiles"><button type="button" data-to="filter"><b>Filter core</b><span><span data-changed="0">73% left</span><span data-changed="1" hidden>100% left</span></span></button><button type="button" data-to="soil"><b>Soil core</b><span><span data-water="0">Water today</span><span data-water="1" hidden>Watered</span></span></button></div></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air" aria-current="page">Air</button><button type="button" data-to="light">Light</button><button type="button" data-to="care">Care</button><button type="button" data-to="parts">Parts</button></div></div></div><p style="--x: 0px; --y: 205px; --w: 132px; --r: -3deg">One word first. The number is there for the curious.</p><p style="--x: 222px; --y: 512px; --w: 190px; --r: -2deg">Both cores are one tap away</p></li><li><span class="coralline-flow__name">Light</span><div class="coralline-flow__shot" style="--x: 560px; --y: 80px; --z: 0.64" inert><div class="coralline-phone"><div class="coralline-phone__stage"><div class="coralline-phone__view"><h4 tabindex="-1">Light</h4><p>Set the mood of the room</p><div class="coralline-glow" aria-hidden="true"><img src="images/coralline/coralline-product.webp" alt="" loading="lazy"><i></i></div><div class="coralline-phone__swatches" role="group" aria-label="Light color"><button type="button" data-light="#8fdbe0" aria-label="Aqua" aria-pressed="true" style="--c: #8fdbe0"></button><button type="button" data-light="#86b4f0" aria-label="Blue" aria-pressed="false" style="--c: #86b4f0"></button><button type="button" data-light="#bba6ee" aria-label="Violet" aria-pressed="false" style="--c: #bba6ee"></button><button type="button" data-light="#f5a99a" aria-label="Coral" aria-pressed="false" style="--c: #f5a99a"></button><button type="button" data-light="#f3cf8c" aria-label="Warm" aria-pressed="false" style="--c: #f3cf8c"></button></div>
+<label class="coralline-phone__level"><span>Brightness</span><output data-level-out>60%</output><input type="range" min="0" max="100" step="5" value="60" data-level></label></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air">Air</button><button type="button" data-to="light" aria-current="page">Light</button><button type="button" data-to="care">Care</button><button type="button" data-to="parts">Parts</button></div></div></div><p style="--x: 392px; --y: 110px; --w: 150px; --r: -2deg">Pick a color and Coralline follows</p><p style="--x: 762px; --y: 120px; --w: 98px; --r: 3deg">At home it is a lamp too</p></li><li><span class="coralline-flow__name">Care</span><div class="coralline-flow__shot" style="--x: 0px; --y: 590px; --z: 0.76" inert><div class="coralline-phone"><div class="coralline-phone__stage"><div class="coralline-phone__view"><h4 tabindex="-1">Care</h4><p>Two cores, two schedules</p><div class="coralline-phone__task"><div><strong>Water the aloe</strong><span><span data-water="0">Due today</span><span data-water="1" hidden>Next in 14 days</span></span></div><button type="button" data-do="water"><span data-water="0">Done</span><span data-water="1" hidden>Undo</span></button></div>
+<div class="coralline-phone__list">
+<button type="button" data-to="filter"><img src="images/coralline/coralline-core-filter.webp" alt="" loading="lazy"><span><b>Filter core</b><i class="coralline-phone__bar" data-life style="--v: 73"></i><small><span data-changed="0">73% left</span><span data-changed="1" hidden>100% left</span></small><small><span data-changed="0">Replace by May 9, 2027</span><span data-changed="1" hidden>Replace by Jun 26, 2027</span></small></span></button>
+<button type="button" data-to="soil"><img src="images/coralline/coralline-part-soil.webp" alt="" loading="lazy"><span><b>Soil core</b><i class="coralline-phone__bar" style="--v: 46"></i><small>46% left</small><small>Refresh by Jun 15, 2027</small></span></button>
+</div></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air">Air</button><button type="button" data-to="light">Light</button><button type="button" data-to="care" aria-current="page">Care</button><button type="button" data-to="parts">Parts</button></div></div></div><p style="--x: 228px; --y: 706px; --w: 90px; --r: -3deg">Tap a core to look closer</p></li><li><span class="coralline-flow__name">Filter core</span><div class="coralline-flow__shot" style="--x: 330px; --y: 630px; --z: 0.64" inert><div class="coralline-phone"><div class="coralline-phone__stage"><div class="coralline-phone__view"><button type="button" data-to="care" class="coralline-phone__back">Care</button><h4 tabindex="-1">Filter core</h4><p>Coconut shell carbon and zeolite</p><img class="coralline-phone__pic" src="images/coralline/coralline-core-filter.webp" alt="Filter core with four layers of carbon and zeolite" loading="lazy"><strong class="coralline-phone__left"><span data-changed="0">73% left</span><span data-changed="1" hidden>100% left</span></strong><i class="coralline-phone__bar" data-life style="--v: 73"></i><dl><div><dt>Fitted</dt><dd><span data-changed="0">Nov 10, 2026</span><span data-changed="1" hidden>Today</span></dd></div><div><dt>Replace by</dt><dd><span data-changed="0">May 9, 2027</span><span data-changed="1" hidden>Jun 26, 2027</span></dd></div></dl><div class="coralline-phone__actions"><button type="button" data-to="filter-make" class="is-main">Get a new one</button><button type="button" data-do="changed"><span data-changed="0">I changed it</span><span data-changed="1" hidden>Undo</span></button></div></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air">Air</button><button type="button" data-to="light">Light</button><button type="button" data-to="care" aria-current="page">Care</button><button type="button" data-to="parts">Parts</button></div></div></div><p style="--x: 528px; --y: 572px; --w: 290px; --r: 1deg">A real date, so nobody has to guess</p></li><li><span class="coralline-flow__name">Soil core</span><div class="coralline-flow__shot" style="--x: 610px; --y: 690px; --z: 0.64" inert><div class="coralline-phone"><div class="coralline-phone__stage"><div class="coralline-phone__view"><button type="button" data-to="care" class="coralline-phone__back">Care</button><h4 tabindex="-1">Soil core</h4><p>Aloe growing in soil</p><img class="coralline-phone__pic" src="images/coralline/coralline-part-soil.webp" alt="Aloe growing in the soil core" loading="lazy"><strong class="coralline-phone__left">46% left</strong><i class="coralline-phone__bar" style="--v: 46"></i><dl><div><dt>Next watering</dt><dd><span data-water="0">Today</span><span data-water="1" hidden>In 14 days</span></dd></div><div><dt>Refresh soil by</dt><dd>Jun 15, 2027</dd></div></dl><div class="coralline-phone__actions"><button type="button" data-to="soil-make" class="is-main">Get fresh soil</button><button type="button" data-do="water"><span data-water="0">I watered it</span><span data-water="1" hidden>Undo</span></button></div></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air">Air</button><button type="button" data-to="light">Light</button><button type="button" data-to="care" aria-current="page">Care</button><button type="button" data-to="parts">Parts</button></div></div></div><p style="--x: 676px; --y: 1102px; --w: 170px; --r: -2deg">The aloe has its own rhythm</p></li><li><span class="coralline-flow__name">Parts</span><div class="coralline-flow__shot" style="--x: 320px; --y: 1210px; --z: 0.76" inert><div class="coralline-phone"><div class="coralline-phone__stage"><div class="coralline-phone__view"><h4 tabindex="-1">Parts</h4><p>Make them for free, or buy them at cost.</p><div class="coralline-phone__list"><button type="button" data-to="filter-make"><img src="images/coralline/coralline-core-filter.webp" alt="" loading="lazy"><span><b>Filter core</b><small>Carbon and zeolite</small></span></button><button type="button" data-to="soil-make"><img src="images/coralline/coralline-part-soil.webp" alt="" loading="lazy"><span><b>Soil core</b><small>Soil, with or without aloe</small></span></button><button type="button" data-to="shell-make"><img src="images/coralline/coralline-part-shell.webp" alt="" loading="lazy"><span><b>Shell</b><small>Three heights</small></span></button></div></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air">Air</button><button type="button" data-to="light">Light</button><button type="button" data-to="care">Care</button><button type="button" data-to="parts" aria-current="page">Parts</button></div></div></div><p style="--x: 352px; --y: 1092px; --w: 190px; --r: -2deg">Running low? Two ways to get a new one</p></li><li><span class="coralline-flow__name">Make it</span><div class="coralline-flow__shot" style="--x: 40px; --y: 1280px; --z: 0.64" inert><div class="coralline-phone"><div class="coralline-phone__stage"><div class="coralline-phone__view"><button type="button" data-to="parts" class="coralline-phone__back">Parts</button><h4 tabindex="-1">Filter core</h4><p>Free and open 3D file</p><div class="coralline-phone__modes" role="group" aria-label="How to get it"><button type="button" data-to="filter-make" aria-pressed="true">Make it</button><button type="button" data-to="filter-buy" aria-pressed="false">Buy it</button></div><img class="coralline-phone__pic" src="images/coralline/coralline-core-filter.webp" alt="" loading="lazy"><h5>You need</h5><ul><li>Coconut shell carbon, 1–2 and 2–4 mm</li><li>Zeolite, 1–2 and 4–8 mm</li></ul><h5>Steps</h5><ol><li>Print the sleeve</li><li>Fill the four layers</li><li>Slide it into the shell</li></ol><div class="coralline-phone__actions"><button type="button" class="is-main" data-do="filter-file"><span data-filter-file="0">Download 3D file</span><span data-filter-file="1" hidden>Saved to this phone</span></button></div></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air">Air</button><button type="button" data-to="light">Light</button><button type="button" data-to="care">Care</button><button type="button" data-to="parts" aria-current="page">Parts</button></div></div></div><p style="--x: 232px; --y: 1330px; --w: 86px; --r: -4deg">Like making things?</p><p style="--x: 56px; --y: 1690px; --w: 220px; --r: -2deg">Free files. Change them however you like.</p></li><li><span class="coralline-flow__name">Buy it</span><div class="coralline-flow__shot" style="--x: 636px; --y: 1280px; --z: 0.64" inert><div class="coralline-phone"><div class="coralline-phone__stage"><div class="coralline-phone__view"><button type="button" data-to="parts" class="coralline-phone__back">Parts</button><h4 tabindex="-1">Filter core</h4><p>Sold at cost, with no profit</p><div class="coralline-phone__modes" role="group" aria-label="How to get it"><button type="button" data-to="filter-make" aria-pressed="false">Make it</button><button type="button" data-to="filter-buy" aria-pressed="true">Buy it</button></div><img class="coralline-phone__pic" src="images/coralline/coralline-core-filter.webp" alt="" loading="lazy"><div class="coralline-phone__options" role="group" aria-label="Options"><button type="button" data-option aria-pressed="true">Ready to use</button><button type="button" data-option aria-pressed="false">Refill only</button></div><p class="coralline-phone__fine">The refill fits a sleeve you already have or printed yourself.</p><div class="coralline-phone__actions"><button type="button" class="is-main" data-do="filter-order"><span data-filter-order="0">Order at cost</span><span data-filter-order="1" hidden>Order placed</span></button></div></div></div><div class="coralline-phone__nav" role="group" aria-label="App sections"><button type="button" data-to="air">Air</button><button type="button" data-to="light">Light</button><button type="button" data-to="care">Care</button><button type="button" data-to="parts" aria-current="page">Parts</button></div></div></div><p style="--x: 550px; --y: 1330px; --w: 84px; --r: 3deg">Short on time?</p><p style="--x: 600px; --y: 1690px; --w: 220px; --r: 1deg">No printer? Buy it at cost, or only the refill.</p></li></ul>
+              <svg class="coralline-flow__arrows" viewBox="0 0 860 1760" fill="none" aria-hidden="true"><g><path pathLength="1" d="M60 306 C 58 350, 92 372, 158 352"/><path pathLength="1" d="M143 348 Q 155 353, 158 352 L 148 363"/><path pathLength="1" d="M446 196 C 420 270, 500 300, 486 340 S 530 398, 572 384"/><path pathLength="1" d="M558 379 Q 569 385, 572 384 L 561 394"/><path pathLength="1" d="M206 500 C 214 540, 150 530, 118 582"/><path pathLength="1" d="M131 575 Q 120 579, 118 582 L 118 567"/></g><g><path pathLength="1" d="M210 800 C 246 822, 280 776, 326 796"/><path pathLength="1" d="M318 784 Q 323 795, 326 796 L 311 798"/><path pathLength="1" d="M560 640 C 582 720, 540 800, 566 860 S 552 930, 518 930"/><path pathLength="1" d="M531 938 Q 521 930, 518 930 L 531 922"/><path pathLength="1" d="M216 976 C 250 1080, 420 1060, 480 1050 S 566 1010, 606 1010"/><path pathLength="1" d="M593 1002 Q 603 1010, 606 1010 L 593 1018"/><path pathLength="1" d="M806 1096 C 850 1070, 850 1000, 800 970"/><path pathLength="1" d="M808 983 Q 803 971, 800 970 L 815 969"/><path pathLength="1" d="M640 1090 C 650 1140, 560 1130, 520 1202"/><path pathLength="1" d="M533 1195 Q 522 1199, 520 1202 L 521 1187"/></g><g><path pathLength="1" d="M322 1440 C 296 1462, 262 1420, 230 1440"/><path pathLength="1" d="M245 1441 Q 233 1438, 230 1440 L 238 1427"/><path pathLength="1" d="M538 1440 C 564 1462, 596 1420, 630 1440"/><path pathLength="1" d="M623 1427 Q 627 1438, 630 1440 L 615 1440"/><path pathLength="1" d="M50 1704 C 8 1700, 6 1650, 34 1616"/><path pathLength="1" d="M20 1620 Q 32 1618, 34 1616 L 31 1631"/><path pathLength="1" d="M826 1712 C 866 1690, 858 1600, 824 1552"/><path pathLength="1" d="M826 1567 Q 826 1554, 824 1552 L 838 1558"/></g></svg>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -314,7 +491,7 @@
   </main>
 
 
-  <footer class="project-footer" aria-label="Portfolio footer">
+  <footer class="project-footer" id="contact" aria-label="Portfolio footer">
     <div class="project-footer__main">
       <a class="project-footer__name" href="index.html">Jiangnan Yin<span>/ Nevena</span></a>
       <nav class="project-footer__links" aria-label="Explore and connect">
@@ -327,6 +504,7 @@
   </footer>
 
 <script src="translations.js"></script>
+  <script src="coralline.js?v=20261228-copy1"></script>
   <script src="script.js?v=20261227-hero2"></script>
 </body>
 </html>
