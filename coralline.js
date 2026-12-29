@@ -39,7 +39,7 @@
       const load = (src) => new Promise((resolve, reject) => {
         document.head.append(Object.assign(document.createElement("script"), { src, onload: resolve, onerror: reject }));
       });
-      Promise.all([load("3d/coralline/model.js?v=20261228-copy1"), load("3d/coralline/viewer.js?v=20261228-copy1")])
+      Promise.all([load("3d/coralline/model.js?v=20261228-copy2"), load("3d/coralline/viewer.js?v=20261228-copy2")])
         .then(() => window.startCorallineViewer(viewer))
         .catch((error) => console.warn("3D model not available:", error));
     }, { rootMargin: "600px" });

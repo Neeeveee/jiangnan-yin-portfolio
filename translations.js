@@ -739,7 +739,7 @@
     "Free files. Change them however you like.": "文件免费，想怎么改都行。",
     "Short on time?": "没时间？",
     "No printer? Buy it at cost, or only the refill.": "没有打印机？按成本价买，也可以只买滤材。",
-    "Independent Project / Product Concept / 2024": "独立项目 / 产品概念 / 2024",
+    "Independent Project / Concept & Working Prototypes / 2024": "独立项目 / 概念与可运行原型 / 2024",
     "A concept device for the cleaning staff who work in public restrooms all day. Each unit holds one replaceable core: a filter for odor, or a planter for aloe vera.": "为整天在公共卫生间工作的保洁人员设计的概念设备。每台装一个可更换的芯：过滤异味的滤芯，或种芦荟的种植芯。",
     "Coralline is an air purifier concept for public restrooms. It senses the air, runs its own fan and shows cleaning staff what needs attention.": "Coralline 是面向公共卫生间的空气净化器概念。它能感知空气、自动开关风扇，并告诉保洁人员哪里需要处理。",
     "I did this project on my own. I observed four restrooms, surveyed 92 people, compared three concepts, modeled the product in 3D, built two prototypes, collected feedback from two cleaners and designed the interface.": "这个项目由我独立完成：观察了四处卫生间，收集了 92 份问卷，比较了三个方案，完成三维建模，制作了两个原型，收集了两位保洁员的反馈，并设计了界面。",
