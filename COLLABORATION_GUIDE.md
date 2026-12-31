@@ -20,6 +20,9 @@
 ├── project-pets.html             # From the Pet's Perspective 项目页
 ├── project-sanitation.html       # Coralline 项目页
 ├── project-four.html             # He Said It's Clean 项目页
+├── ask.js / ask.css              # 桌宠 Meme 和问答（现成问题的答案在 ask.js 的 ANSWERS；访客自己打的问题交给 AI，连不上时退回 ANSWERS）
+├── worker/                       # Meme 的 AI 后台（Cloudflare，网址 ask-meme.nevenayin.workers.dev），说明见 worker/README.md
+├── tools/meme-sprites.py         # 生成 Meme 的动作图 images/meme-sprites.png
 ├── play/clean/                   # He Said It's Clean 网页可玩版（三天，英文；?day=2、?day=3 可直接跳到对应的一天）
 ├── play/twine/                   # He Said It's Clean 文字原型英文版（Twine 导出，译自中文测试版）
 ├── styles.css                    # 全站样式

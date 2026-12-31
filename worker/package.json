@@ -1,0 +1,17 @@
+{
+  "name": "ask-meme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node test/fake-claude.js & wrangler dev --port 8787 --var ALLOWED_ORIGINS:http://localhost:8000,http://localhost:8001 --var ANTHROPIC_BASE_URL:http://127.0.0.1:8790 --var ANTHROPIC_API_KEY:fake; kill %1 2>/dev/null",
+    "dev": "wrangler dev --port 8787 --var ALLOWED_ORIGINS:http://localhost:8000,http://localhost:8001",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

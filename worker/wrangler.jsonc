@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ask-meme",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    // To try another model, change this one line.
+    "MODEL": "claude-haiku-5-5",
+    // Only these websites may use the backend.
+    "ALLOWED_ORIGINS": "https://www.nevenayin.com,https://nevenayin.com",
+    // Typed questions answered per day, for the whole site.
+    "DAILY_LIMIT": "200",
+    // Typed questions each visitor can ask per minute.
+    "PER_MINUTE": "6"
+  },
+  "durable_objects": { "bindings": [{ "name": "DAILY", "class_name": "DailyCounter" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DailyCounter"] }],
+  // Keeps error messages only, not a line for every visitor.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } }
+}
