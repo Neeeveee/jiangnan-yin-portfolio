@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>He Said It's Clean</title>
+  <meta name="description" content="A short first-person game about cleaning.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-scene="title">
+  <main id="game">
+    <div class="view" id="view" aria-hidden="true">
+      <div class="stage" id="stage">
+        <img data-img="title" src="assets/island.webp" alt="">
+        <img data-img="bedroom" src="assets/bedroom.webp" alt="">
+        <img data-img="bathroom" src="assets/bathroom.webp" alt="">
+        <img data-img="canteen" src="assets/canteen.webp" alt="">
+        <img data-img="beach" src="assets/beach.webp" alt="">
+        <img data-img="hallway" src="assets/hallway.webp" alt="">
+        <img data-img="board" src="assets/board.webp" alt="">
+        <img data-img="tree" src="assets/tree.webp" alt="">
+        <img data-img="memory" src="assets/memory.webp" alt="">
+        <img data-img="dock" src="assets/dock.webp" alt="">
+        <img data-img="float" src="assets/float.webp" alt="">
+        <img data-who="frank" src="assets/frank.webp" alt="">
+        <img data-who="sit" src="assets/frank-eyes.webp" alt="">
+        <img data-who="sit" src="assets/hand.webp" alt="">
+        <img class="sand" src="assets/hand-sand.webp" alt="">
+        <img data-who="frank-dock" src="assets/frank-dock.webp" alt="">
+        <img data-who="finn" src="assets/finn-door.webp" alt="">
+        <img data-who="seat" src="assets/resident-seat.webp" alt="">
+        <img data-who="door" src="assets/resident-door.webp" alt="">
+        <div id="glassface"><img id="me" src="assets/mirror-0.webp" alt=""></div>
+        <div id="stains"></div>
+        <div id="steam"><i></i><i></i><i></i></div>
+      </div>
+      <div class="cool"></div>
+      <div class="dusk"></div>
+      <div class="night"></div>
+      <canvas id="bubbles"></canvas>
+      <svg id="cloth" viewBox="0 0 110 94"><defs><radialGradient id="cg"><stop offset="0" stop-color="#fffdf4"/><stop offset=".7" stop-color="#ffeedd"/><stop offset="1" stop-color="#f7bcc8"/></radialGradient></defs><path fill="url(#cg)" d="M16 32C29 18 40 27 55 19c14-7 27-2 38 8-5 14 2 26-4 42-14 9-24 2-37 8-13 5-25 3-35-6 4-13-6-25-1-39Z"/><path d="M31 37c9 5 14-2 23 3M37 59c10-6 21 4 34-4M73 33c-3 6 1 10-1 15" fill="none" stroke="#e79fb4" stroke-width="4" stroke-linecap="round"/></svg>
+    </div>
+
+    <h1 id="title"><small>He Said</small> It's Clean</h1>
+    <div id="spots"></div>
+    <button type="button" class="way" id="way" hidden><i aria-hidden="true"></i><span></span></button>
+
+    <header class="hud" id="hud" hidden>
+      <div class="now">
+        <p class="day">Day 1</p>
+        <ul id="tasks" aria-label="Tasks"></ul>
+      </div>
+      <dl class="bars" id="bars">
+        <div data-stat="anxiety"><dt><img src="assets/stat-anxiety.webp" alt="">Anxiety<b></b></dt><dd><i></i></dd></div>
+        <div data-stat="cleanliness"><dt><img src="assets/stat-cleanliness.webp" alt="">Cleanliness<b></b></dt><dd><i></i></dd></div>
+        <div data-stat="health"><dt><img src="assets/stat-health.webp" alt="">Health<b></b></dt><dd><i></i></dd></div>
+      </dl>
+      <nav class="tools" id="tools" aria-label="My things">
+        <button type="button" data-tool="map"><img src="assets/icon-map.webp" alt=""><span>Map</span></button>
+        <button type="button" data-tool="history"><img src="assets/icon-history.webp" alt=""><span>History</span></button>
+        <button type="button" data-tool="magnifier"><img src="assets/icon-magnifier.webp" alt=""><span>Magnifier</span></button>
+        <button type="button" data-tool="diary"><img src="assets/icon-diary.webp" alt=""><span>Diary</span></button>
+        <button type="button" data-tool="settings"><img src="assets/icon-settings.webp" alt=""><span>Settings</span></button>
+      </nav>
+    </header>
+
+    <section class="panel" id="panel" tabindex="-1">
+      <div id="text" aria-live="polite"></div>
+      <div class="actions" id="actions"></div>
+    </section>
+
+    <div class="veil" id="veil" hidden>
+      <section class="pop" id="pop" role="dialog" aria-modal="true" tabindex="-1">
+        <div class="pop-body" id="popBody"></div>
+        <button type="button" class="soft" id="popClose">Close</button>
+      </section>
+    </div>
+    <section class="quiet" id="quiet" role="dialog" aria-modal="true" aria-label="Paused" tabindex="-1" hidden>
+      <div id="quietText"></div>
+      <div class="actions" id="quietActions"></div>
+      <div id="quietHelp"></div>
+    </section>
+    <button type="button" class="soft exit" id="exit">Exit</button>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="light" aria-hidden="true"></div>
+  </main>
+  <noscript>This game needs JavaScript.</noscript>
+  <script src="game.js"></script>
+</body>
+</html>

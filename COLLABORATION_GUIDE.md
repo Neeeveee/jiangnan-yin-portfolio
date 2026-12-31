@@ -16,10 +16,12 @@
 .
 ├── index.html                    # 作品集首页
 ├── project-five.html             # Bee Cue 项目页
-├── project-earmura.html          # Earmura 项目页
+├── project-earmura.html          # Earmura 项目页（首页已不展示）
 ├── project-pets.html             # From the Pet's Perspective 项目页
 ├── project-sanitation.html       # Coralline 项目页
-├── project-four.html             # 其他项目页
+├── project-four.html             # He Said It's Clean 项目页
+├── play/clean/                   # He Said It's Clean 网页可玩版（三天，英文；?day=2、?day=3 可直接跳到对应的一天）
+├── play/twine/                   # He Said It's Clean 文字原型英文版（Twine 导出，译自中文测试版）
 ├── styles.css                    # 全站样式
 ├── script.js                     # 全站交互脚本
 ├── images/                       # 首页和项目页图片

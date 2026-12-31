@@ -172,6 +172,7 @@ if (caseStudyNav) {
     .map(link => ({ link, section: document.getElementById(link.hash.slice(1)) }))
     .filter(entry => entry.section);
   const narrow = window.matchMedia("(max-width: 1099px)");
+  const footerText = document.querySelector(".project-footer :is(a, p, strong, span)");
   const setOpen = open => {
     document.body.classList.toggle("case-nav-open", open);
     toggle.setAttribute("aria-expanded", String(open));
@@ -180,7 +181,11 @@ if (caseStudyNav) {
   const updateContents = () => {
     scheduled = false;
     const offset = (siteNav?.offsetHeight || 62) + 24;
-    const visible = !hero || hero.getBoundingClientRect().bottom <= offset + 40;
+    const pastHero = !hero || hero.getBoundingClientRect().bottom <= offset + 40;
+    // On desktop the rail steps aside before it would sit on top of the footer text.
+    const meetsFooter = !narrow.matches && footerText
+      && footerText.getBoundingClientRect().top < caseStudyNav.getBoundingClientRect().bottom + 32;
+    const visible = pastHero && !meetsFooter;
     document.body.classList.toggle("case-nav-visible", visible);
     if (!visible) setOpen(false);
     let active = null;

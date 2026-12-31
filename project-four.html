@@ -4,114 +4,323 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>He Said It's Clean | Nevena Yin</title>
+  <meta name="description" content="A narrative game about what happens when cleaning stops helping.">
   <link rel="icon" href="favicon.png" type="image/png" sizes="48x48">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261227-hero2">
+  <link href="https://fonts.googleapis.com/css2?family=Iansui&family=Manrope:wght@400;500;600;700;800&family=Waiting+for+the+Sunrise&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261228-clean1">
+  <link rel="stylesheet" href="case-navigation.css?v=20261214-reading-v6">
+  <link rel="stylesheet" href="clean.css?v=20261231-13">
 </head>
-<body class="landing-dark detail-page-dark">
+<body class="coralline-page clean-page">
   <div class="progress-bar" aria-hidden="true"></div>
 
-  <header class="floating-nav detail-floating-nav">
-    <a href="index.html">Index</a>
-    <a href="#intro">Info</a>
-    <a href="index.html#works">Works</a>
-    <a href="#contact">Contact</a>
+  <header class="site-nav coralline-site-nav" data-site-nav>
+    <a class="site-nav-brand" href="index.html" aria-label="Go to index">
+      <span>Yin Jiangnan</span>
+      <span>/ Nevena</span>
+    </a>
+    <nav class="floating-nav coralline-main-nav" aria-label="Primary navigation">
+      <a href="index.html">Index</a>
+      <a href="index.html#works">Works</a>
+      <a href="#overview">Info</a>
+      <a href="#outcome">Outcome</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
   <main>
-    <section class="detail-hero-banner reveal detail-hero-placeholder">
-      <div class="work-derek-placeholder-inner">
-        <strong>He Said It's Clean</strong>
-        <p>Emotion-centered UX for anxiety, compulsive behavior, and trust-building.</p>
+    <section class="coralline-hero clean-hero" id="top">
+      <div class="coralline-shell coralline-hero__inner">
+        <header class="coralline-hero__copy">
+          <p class="coralline-eyebrow">Independent Project / Serious Game / 2025</p>
+          <h1>He Said It's Clean</h1>
+          <h2>A narrative game about what happens when cleaning stops helping.</h2>
+          <p>Finn goes to an island where being clean is the only rule. Every task calms him down, and every task takes a little of his health.</p>
+          <div class="coralline-tags" aria-label="Project attributes">
+            <span>Narrative Game</span>
+            <span>User Research</span>
+            <span>Interface Design</span>
+          </div>
+        </header>
+        <figure class="clean-show">
+          <div class="clean-show__laptop"><img src="images/clean/clean-play-bedroom.webp" width="1800" height="1012" alt="The game on a laptop: Finn's bedroom on the first day" fetchpriority="high"></div>
+          <img class="clean-show__map" src="images/clean/clean-hero-map.webp" width="900" height="628" alt="The map of the island">
+          <img class="clean-show__diary" src="images/clean/clean-hero-diary.webp" width="900" height="675" alt="The diary, with a photo and torn pages">
+        </figure>
       </div>
-      <h1>HE SAID IT'S CLEAN</h1>
     </section>
 
-    <section class="detail-intro-grid reveal" id="intro">
-      <div class="detail-intro-label">Intro</div>
-      <div class="detail-intro-main">
-        <p>
-          This project explores anxiety and compulsive cleanliness through an emotion-centered UX approach. It shifted from direct problem solving toward trust-building, iterative user testing, and designing an experience that supports rest, release, and emotional safety.
-        </p>
-        <div class="detail-side-block">
-          <span>Deliverables:</span>
-          <div class="detail-side-list">
-            <div>Emotion UX</div>
-            <div>Behavioral Design</div>
-            <div>UX Research</div>
-            <div>Feedback Loops</div>
-            <div>Serious Gaming</div>
+    <button class="case-study-nav-toggle" type="button" aria-expanded="false" aria-controls="case-study-navigation">On this page</button>
+    <nav class="coralline-anchor-nav case-study-nav" aria-label="Case study navigation" id="case-study-navigation">
+      <span class="case-study-nav-label">On this page</span>
+      <a href="#overview">Overview</a>
+      <a href="#outcome">Outcome</a>
+      <a href="#research">Research</a>
+      <a href="#insight">Core Insight</a>
+      <a href="#rules">Core Idea</a>
+      <a href="#story">Characters</a>
+      <a href="#testing">Testing</a>
+      <a href="#interface">Interface</a>
+      <a href="#reflection">Reflection</a>
+    </nav>
+
+    <section class="coralline-overview reveal" id="overview">
+      <div class="coralline-shell coralline-overview__grid">
+        <header class="coralline-section-label">Project Overview</header>
+        <div class="coralline-overview__content">
+          <p class="coralline-lead">
+            He Said It's Clean is a story game for people who clean more than they want to. Nobody tells them to stop. They play it and see what cleaning gives them, and what it takes.
+          </p>
+          <div class="coralline-info-grid">
+            <div><span>Project Type</span><p>Academic Project / Serious Game / Interaction Design</p></div>
+            <div><span>My Contribution</span><p>Research, game mechanics, story, Twine prototype, playtests, interface, characters and scenes. I directed the browser version, and Claude Code wrote the code.</p></div>
+            <div><span>Duration</span><p>2025, browser version added in 2026</p></div>
+            <div><span>Deliverables</span><p>Three-day browser game, Twine prototype, game interface, characters and scenes</p></div>
+            <div><span>Tools &amp; Methods</span><p>Twine, Blender, Unity, Figma, questionnaire, interviews, diary tracking, playtesting and Claude Code</p></div>
+            <div><span>Context</span><p>People whose cleaning habits have started to work against them</p></div>
           </div>
-          <div class="detail-pills">
-            <em>Year / 2024</em>
-            <em>Project / He Said It's Clean</em>
-            <em>Type / Experience Design</em>
+          <div class="coralline-boundary-note">
+            <strong>Project Scope</strong>
+            <p>There is a short browser game and a longer text prototype, and both can be played. This is a design project, not a treatment.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="detail-gallery-grid reveal">
-      <div class="detail-gallery-note">
-        <div>
-          <strong>Prototype and testing visuals can be added here</strong>
-          Process diagrams, gameplay flow, user testing screenshots, or short motion clips can slot into this section later.
+    <section class="coralline-section reveal" id="outcome">
+      <div class="coralline-shell">
+        <header class="coralline-section__header"><div class="coralline-section-label">Final Outcome</div><div class="coralline-section__intro"><h2>Three days on an island where everyone is clean and nobody looks well.</h2><p>Players are Finn. They decide what to clean, what to leave, and whether to go home.</p></div></header>
+        <div class="clean-board clean-screen" data-draw>
+          <a class="clean-screen__shot" href="play/clean/index.html" target="_blank" rel="noopener" aria-label="Open the game"><img src="images/clean/clean-play-bedroom.webp" width="1800" height="1012" alt="Finn's bedroom on day 1, with the task on the left, three values and five tools on the right, and points of light on things he can look at" loading="lazy" decoding="async"></a>
+          <svg class="clean-arrows" viewBox="0 0 1000 510" fill="none" aria-hidden="true"><path d="M66 108 C 70 132, 90 148, 122 150" pathLength="1"/><path d="M110 156 L122 150 L111 143" pathLength="1"/><path d="M610 62 C 632 82, 640 104, 634 126" pathLength="1"/><path d="M630 113 L634 126 L643 117" pathLength="1"/><path d="M872 172 C 850 192, 816 198, 782 190" pathLength="1"/><path d="M794 186 L782 190 L791 199" pathLength="1"/><path d="M120 350 C 216 362, 382 328, 450 246" pathLength="1"/><path d="M448 259 L450 246 L438 250" pathLength="1"/><path d="M884 366 C 850 372, 812 356, 782 330" pathLength="1"/><path d="M795 332 L782 330 L786 342" pathLength="1"/></svg>
+          <ul class="clean-notes">
+            <li style="--x:0;--y:2;--w:16;--r:-3deg">What he is supposed to do today</li>
+            <li style="--x:37;--y:0.5;--w:26;--r:1deg">He can only watch all three values on day 1</li>
+            <li style="--x:80;--y:9.5;--w:20;--r:2deg">Five tools. Some of them are hidden in the room.</li>
+            <li style="--x:0;--y:29;--w:11.5;--r:-2deg">A point of light means there is something to look at</li>
+            <li style="--x:81;--y:36.8;--w:19;--r:-2deg">This way to the bathroom</li>
+          </ul>
         </div>
-      </div>
-      <div class="detail-gallery-note">
-        <div>
-          <strong>Behavioral loop and system logic</strong>
-          This space is reserved for ERP / CBT framing, reward loops, and iteration evidence from the project.
+        <ul class="clean-toolbar"><li><img src="play/clean/assets/icon-map.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><h3>Map</h3><p>Go to any place that is open.</p></li><li><img src="play/clean/assets/icon-history.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><h3>History</h3><p>Look back at what each choice changed.</p></li><li><img src="play/clean/assets/icon-magnifier.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><h3>Magnifier</h3><p>Check the bacteria on his skin.</p></li><li><img src="play/clean/assets/icon-diary.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><h3>Diary</h3><p>Keep photos and the torn pages he finds.</p></li><li><img src="play/clean/assets/icon-settings.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><h3>Settings</h3><p>Sound, motion and text.</p></li></ul>
+        <p class="clean-cta"><a href="play/clean/index.html" target="_blank" rel="noopener">Play the game</a><span>About 10 minutes, in the browser</span></p>
+
+        <h3 class="clean-subhead">What happens to Finn</h3>
+        <div class="clean-board clean-tale" data-draw>
+          <svg class="clean-tale__path" viewBox="0 0 1000 560" fill="none" aria-hidden="true"><path d="M130 90 C 280 20, 360 170, 500 120 S 720 20, 860 90 C 1010 190, 900 262, 640 262 S 40 250, 110 380 C 160 460, 380 330, 500 410 S 760 440, 860 380"/></svg>
+          <ol>
+            <li style="--x:0;--y:1;--r:-2.5deg"><img src="images/clean/clean-play-letter.webp" width="1100" height="619" alt="A letter with the rules of the island" loading="lazy" decoding="async"><b>Day 1</b><p>A letter on the stool tells Finn the rules of the island.</p></li>
+            <li style="--x:36;--y:3;--r:1.5deg"><img src="images/clean/clean-play-wipe.webp" width="1100" height="619" alt="A stain on the bathroom floor, half covered in bubbles" loading="lazy" decoding="async"><b>His first task</b><p>There is a stain on the floor. He can rub it off, or leave it there.</p></li>
+            <li style="--x:72;--y:0;--r:-1deg"><img src="images/clean/clean-play-magnifier.webp" width="1100" height="619" alt="A magnifying glass over green and red bacteria" loading="lazy" decoding="async"><b>Afterwards</b><p>He looks through the magnifier. The good bacteria are gone too.</p></li>
+            <li style="--x:0;--y:30;--r:2deg"><img src="images/clean/clean-play-canteen.webp" width="1800" height="1012" alt="Pale residents eat in the canteen, and one of them talks to Finn" loading="lazy" decoding="async"><b>Day 2</b><p>Everyone in the canteen looks like him. One of them offers him a seat.</p></li>
+            <li style="--x:36;--y:32;--r:-1.5deg"><img src="images/clean/clean-play-beach.webp" width="1100" height="619" alt="Frank sits on a pink beach with sand on his hands" loading="lazy" decoding="async"><b>On the beach</b><p>He meets Frank, who has sand all over his hands and does not mind.</p></li>
+            <li style="--x:72;--y:29.5;--r:1.5deg"><img src="images/clean/clean-play-mirror3.webp" width="1100" height="619" alt="A pale, almost bald face looks back from the bathroom mirror" loading="lazy" decoding="async"><b>Day 3</b><p>He looks in the mirror and sees a resident. The boat leaves today.</p></li>
+          </ol>
+        </div>
+        <div class="clean-aging" data-clean-aging>
+          <div class="clean-aging__face" data-at="0"><img src="play/clean/assets/me-0.webp" width="420" height="470" alt="Finn with thick pink hair and warm skin" data-look="0" loading="lazy" decoding="async"><img src="play/clean/assets/me-1.webp" width="420" height="470" alt="Finn, a little paler" data-look="1" loading="lazy" decoding="async"><img src="play/clean/assets/me-2.webp" width="420" height="470" alt="Finn with thinner hair and pale purple skin" data-look="2" loading="lazy" decoding="async"><img src="play/clean/assets/me-3.webp" width="420" height="470" alt="Finn, almost bald and purple, looking like a resident" data-look="3" loading="lazy" decoding="async"></div>
+          <div class="clean-aging__copy"><h3>Drag to keep him cleaning</h3><p>There is no warning in the game. Players only find out when he looks in the mirror.</p><label><span class="sr">Days of cleaning in a row</span><input type="range" min="0" max="3" step="1" value="0"></label><ol aria-hidden="true"><li>Arrives</li><li>1 day</li><li>2 days</li><li>3 days</li></ol></div>
         </div>
       </div>
     </section>
 
-    <section class="detail-meta-board reveal" id="contact">
-      <div class="detail-meta-row">
-        <div class="detail-meta-label">Year</div>
-        <div class="detail-meta-value">2024</div>
-      </div>
-      <div class="detail-meta-row">
-        <div class="detail-meta-label">Tools</div>
-        <div class="detail-meta-value">Interviews, iteration, empathy research, game mechanics, UX writing</div>
-      </div>
-      <div class="detail-meta-row">
-        <div class="detail-meta-label">Category</div>
-        <div class="detail-meta-value">Emotion UX / Behavioral Design</div>
+    <section class="coralline-section reveal" id="research">
+      <div class="coralline-shell">
+        <header class="coralline-section__header"><div class="coralline-section-label">Research</div><div class="coralline-section__intro"><h2>Cleaning brings relief. It just does not last.</h2><p>I wanted to know what makes someone start cleaning, and whether they really feel better afterwards.</p></div></header>
+        <div class="clean-ask">
+          <div class="clean-people">
+            <div class="clean-people__crowd" role="img" aria-label="96 dots. Five are circled, and two of those are filled in."><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="is-talk"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="is-diary"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="is-diary"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="is-talk"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class="is-talk"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+            <ol>
+              <li><b>96</b><p>filled in the questionnaire</p></li>
+              <li class="is-talk"><b>5</b><p>of them were interviewed</p></li>
+              <li class="is-diary"><b>2</b><p>of those five kept a diary</p></li>
+            </ol>
+          </div>
+          <a class="clean-form" href="images/clean/clean-questionnaire-full.webp" target="_blank" rel="noopener"><img src="images/clean/clean-questionnaire.webp" width="1200" height="846" alt="The full questionnaire, two pages" loading="lazy" decoding="async"><span>Open the questionnaire</span></a>
+        </div>
+        <div class="clean-chart" data-draw>
+          <div class="clean-chart__main"><div><svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle r="70" cx="100" cy="100" pathLength="100" style="--a:46;--o:0" class="is-low"/><circle r="70" cx="100" cy="100" pathLength="100" style="--a:44;--o:47" class="is-mid"/><circle r="70" cx="100" cy="100" pathLength="100" style="--a:7;--o:92" class="is-high"/></svg><p><b>53%</b><span>show some cleaning anxiety</span></p></div>
+          <ul><li class="is-low"><b>47%</b><span>under 16 points</span></li><li class="is-mid"><b>45%</b><span>16 to 20 points</span></li><li class="is-high"><b>8%</b><span>21 points or more</span></li></ul></div>
+          <ul class="clean-chart__more"><li class=""><div><svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle class="is-rest" r="78" cx="100" cy="100"/><circle r="78" cx="100" cy="100" pathLength="100" style="--a:31;--o:0"/></svg><b>31%</b></div><p>get anxious when they cannot clean as usual</p></li><li class=""><div><svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle class="is-rest" r="78" cx="100" cy="100"/><circle r="78" cx="100" cy="100" pathLength="100" style="--a:23;--o:0"/></svg><b>23%</b></div><p>find that hard to tolerate</p></li><li class="is-other"><div><svg viewBox="0 0 200 200" fill="none" aria-hidden="true"><circle class="is-rest" r="78" cx="100" cy="100"/><circle r="78" cx="100" cy="100" pathLength="100" style="--a:25;--o:0"/></svg><b>25%</b></div><p>want everything to meet their own standards</p></li></ul>
+        </div>
+        <p class="clean-caption">96 responses. The points add up five statements, each rated from 1 to 5. This is not a diagnosis.</p>
+
+        <h3 class="clean-subhead">Two cleaning diaries</h3>
+        <div class="clean-diaries">
+          <article><header><img src="images/clean/clean-persona-1.webp" width="130" height="175" alt="" loading="lazy" decoding="async"><p><strong>Student, 20</strong><span>Lives alone</span></p></header><ul><li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 21v-3L5.5 13a1.4 1.4 0 0 1 2.3-1.6L9.5 13V5a1.3 1.3 0 0 1 2.6 0v5-6.3a1.3 1.3 0 0 1 2.6 0V10 5.5a1.3 1.3 0 0 1 2.6 0V15c0 2-1 3-1.3 4v2"/></svg><div><h4>Touched an elevator button</h4><p>Washed hands for over 20 seconds</p></div><div class="clean-mood"><span><svg class="clean-face is-bad" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6M6.8 7.4 L9.6 6.4 M17.2 7.4 L14.4 6.4"/><path d="M8 17 Q12 13 16 17"/></svg>Anxious</span><i aria-hidden="true"></i><span><svg class="clean-face is-mid" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6"/><path d="M8 16 L16 16"/></svg>Better for a while</span></div></li><li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10.5 18.5h3M10 9.5c1-1.6 3-1.6 4 0M10.6 12.3c.8-.9 2-.9 2.8 0"/></svg><div><h4>Saw fingerprints on the phone</h4><p>Wiped it three times</p></div><div class="clean-mood"><span><svg class="clean-face is-bad" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6M6.8 7.4 L9.6 6.4 M17.2 7.4 L14.4 6.4"/><path d="M8 17 Q12 13 16 17"/></svg>Irritated</span><i aria-hidden="true"></i><span><svg class="clean-face is-mid" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6"/><path d="M8 16 L16 16"/></svg>A little better</span></div></li><li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 20h18L17.5 9h-11zM8 9l-1 11M16 9l1 11M5 14.5h14M12 9v11M12 5.500v-3"/></svg><div><h4>Saw dust on the floor</h4><p>Vacuumed, then mopped twice</p></div><div class="clean-mood"><span><svg class="clean-face is-bad" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6M6.8 7.4 L9.6 6.4 M17.2 7.4 L14.4 6.4"/><path d="M8 17 Q12 13 16 17"/></svg>Annoyed</span><i aria-hidden="true"></i><span><svg class="clean-face is-mid" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6"/><path d="M8 16 L16 16"/></svg>Still worried about the corners</span></div></li></ul></article>
+          <article><header><img src="images/clean/clean-persona-2.webp" width="130" height="175" alt="" loading="lazy" decoding="async"><p><strong>Marketing specialist, 28</strong><span>Lives with a roommate</span></p></header><ul><li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8.500 4 3.500 7l1.800 4L8 10v10.500h8V10l2.700 1 1.800-4-5-3c-1 2.200-6 2.200-7 0Z"/></svg><div><h4>Someone coughed nearby</h4><p>Washed all the clothes right after getting home</p></div><div class="clean-mood"><span><svg class="clean-face is-bad" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6M6.8 7.4 L9.6 6.4 M17.2 7.4 L14.4 6.4"/><path d="M8 17 Q12 13 16 17"/></svg>Nervous</span><i aria-hidden="true"></i><span><svg class="clean-face is-mid" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6"/><path d="M8 16 L16 16"/></svg>Not sure about wearing them</span></div></li><li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 20.500V11a7 7 0 0 1 14 0v9.500M8.500 12.500c3 0 5-1.200 6-3.500.5 2 1.300 3 2.500 3.500M8.500 12.500V16a3.500 3.500 0 0 0 7 .0v-4"/></svg><div><h4>Cooking fumes in the air</h4><p>Washed hair twice that day</p></div><div class="clean-mood"><span><svg class="clean-face is-bad" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6M6.8 7.4 L9.6 6.4 M17.2 7.4 L14.4 6.4"/><path d="M8 17 Q12 13 16 17"/></svg>Annoyed</span><i aria-hidden="true"></i><span><svg class="clean-face is-ok" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6"/><path d="M8 15 Q12 18.5 16 15"/></svg>A little better</span></div></li><li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7.500 3.500c-3 0-4 2.500-3.500 5.500.500 2.500 1.500 3 1.800 6 .2 2.500.5 5.500 2 5.500 2 0 1.500-5.500 4.200-5.500s2.200 5.500 4.200 5.500c1.500 0 1.800-3 2-5.500.300-3 1.300-3.500 1.800-6 .500-3-.500-5.500-3.500-5.500-2 0-3 1-4.500 1s-2.500-1-4.500-1Z"/></svg><div><h4>Worried about bacteria in food</h4><p>Brushed three times, then used mouthwash</p></div><div class="clean-mood"><span><svg class="clean-face is-bad" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6M6.8 7.4 L9.6 6.4 M17.2 7.4 L14.4 6.4"/><path d="M8 17 Q12 13 16 17"/></svg>Uncomfortable</span><i aria-hidden="true"></i><span><svg class="clean-face is-mid" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8.6 9.4v.6M15.4 9.4v.6"/><path d="M8 16 L16 16"/></svg>Clean, but still worried</span></div></li></ul></article>
+        </div>
+
+        <h3 class="clean-subhead">Five interviews</h3>
+        <ul class="clean-questions"><li class="is-trigger"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 22 20.500H2Z"/><path d="M12 9.500v5M12 17.300v.4"/></svg><h4>What makes you clean right away?</h4><p>Dust, public objects, dirty dishes, things out of place</p></li><li class="is-feel"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 21v-3.500H6a1.500 1.500 0 0 1-1.500-1.500v-2.500L3 12l2-3.500C5.500 5 8.500 3 12 3c4.500 0 7.500 3 7.500 7 0 3-1.500 4-1.500 6.500V21"/><path d="M9.500 10c0-3 5-3 5 0s-4 2.800-4 .8 2.500-1.800 2.500-.2"/></svg><h4>Is it comfortable, or is it a burden?</h4><p>Both. It feels in control, until the mess comes back.</p></li><li class="is-self"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="4" width="14" height="17.500" rx="1.500"/><path d="M9 4V2.500h6V4M8 9.500h5M8 13h3.500M12.500 16l2 2 3-3.500"/></svg><h4>Do you feel better afterwards?</h4><p>Yes, but it takes up far too much time.</p></li><li class="is-social"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="3.500"/><circle cx="4.500" cy="5" r="2"/><circle cx="19.500" cy="6" r="2"/><circle cx="5.500" cy="19.500" r="2"/><circle cx="18.500" cy="19" r="2"/><path d="m6 6.500 3.300 3M17.900 7.200l-3 2.500M7 18l2.700-3M17 17.600l-2.500-3"/></svg><h4>Do guests have to follow your rules?</h4><p>Some let it go. For others it has caused arguments.</p></li><li class="is-standard"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 3.500h4.500v17H4zM8.500 3.500H13v17H8.500zM14 5l4-1 3.500 15.500-4 1zM5.500 7H7M10 7h1.500"/></svg><h4>Which places have to be clean?</h4><p>The kitchen, the bathroom and the floor</p></li></ul>
+
+        <h3 class="clean-subhead">How it is treated today</h3>
+        <div class="clean-treat">
+          <article><img src="images/clean/clean-cbt.webp" width="500" height="433" alt="Thoughts, emotions and behaviors, linked in a circle" loading="lazy" decoding="async"><div><h4>Cognitive behavioral therapy</h4><p>Look at the thought behind the cleaning, and test whether it is true.</p></div></article>
+          <article><ol data-draw><li>Touch a public surface</li><li>Do not wash it off</li><li>Wait. The feeling gets weaker.</li></ol><div><h4>Exposure and response prevention</h4><p>Start with something small, and practise not cleaning.</p></div></article>
+        </div>
+        <p class="clean-caption">From an interview with a psychology professor at a university in China. Both work, but they are hard to keep up in daily life.</p>
+
+        <h3 class="clean-subhead">What I got wrong at the start</h3>
+        <ul class="clean-wrong" data-draw>
+          <li><img src="images/clean/clean-cycle-mess.webp" width="340" height="340" alt="Clothes all over a floor" loading="lazy" decoding="async"><p><s>They clean because they are afraid of germs.</s></p><p>Most of them just want things in order.</p></li>
+          <li><span class="clean-germs"><img src="play/clean/assets/good-green.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><img src="play/clean/assets/bad-red.webp" width="160" height="160" alt="" loading="lazy" decoding="async"><img src="play/clean/assets/bad-purple.webp" width="160" height="160" alt="" loading="lazy" decoding="async"></span><p><s>If I explain good bacteria, they will relax.</s></p><p>They read it, and still felt that all germs are bad.</p></li>
+          <li><img src="images/clean/clean-cycle-regret.webp" width="340" height="340" alt="A person holding their head in their hands" loading="lazy" decoding="async"><p><s>They would rather go to therapy.</s></p><p>They wanted something they could try at home, at their own pace.</p></li>
+        </ul>
       </div>
     </section>
 
-    <section class="detail-see-also related-work reveal">
-      <div class="detail-see-also-header">
-        <span>See also</span>
+    <section class="coralline-section reveal" id="insight">
+      <div class="coralline-shell">
+        <header class="coralline-section__header"><div class="coralline-section-label">Core Insight</div><div class="coralline-section__intro"><h2>Every time cleaning works, the need for it grows.</h2><p>The interviews and diaries kept leading back to the same circle.</p></div></header>
+        <div class="clean-board clean-cycle" data-draw>
+          <svg class="clean-arrows" viewBox="0 0 1000 800" fill="none" aria-hidden="true"><path d="M654 62 C 706 72, 744 104, 764 152" pathLength="1"/><path d="M754 144 L764 152 L766 139" pathLength="1"/><path d="M850 424 C 858 476, 846 520, 822 560" pathLength="1"/><path d="M822 547 L822 560 L833 554" pathLength="1"/><path d="M586 690 C 530 716, 470 716, 414 690" pathLength="1"/><path d="M427 689 L414 690 L421 701" pathLength="1"/><path d="M178 560 C 154 520, 142 476, 150 424" pathLength="1"/><path d="M155 436 L150 424 L142 434" pathLength="1"/><path d="M236 152 C 256 104, 294 72, 346 62" pathLength="1"/><path d="M336 71 L346 62 L334 58" pathLength="1"/></svg>
+          <p class="clean-cycle__core">And then it starts again.</p>
+          <ol>
+            <li class="is-trigger" style="--x:33;--y:0"><div><img src="images/clean/clean-cycle-touch.webp" width="340" height="340" alt="" loading="lazy" decoding="async"><img src="images/clean/clean-cycle-mess.webp" width="340" height="340" alt="" loading="lazy" decoding="async"><img src="images/clean/clean-cycle-dishes.webp" width="340" height="340" alt="" loading="lazy" decoding="async"></div><h3>Something sets it off</h3><p>A handshake, clothes on the floor, dishes in the sink.</p></li>
+            <li class="is-feel" style="--x:67;--y:18"><div><img src="images/clean/clean-cycle-wipe.webp" width="340" height="340" alt="" loading="lazy" decoding="async"><img src="images/clean/clean-cycle-relief.webp" width="340" height="340" alt="" loading="lazy" decoding="async"><img src="images/clean/clean-cycle-anxious.webp" width="340" height="340" alt="" loading="lazy" decoding="async"></div><h3>Cleaning helps, for now</h3><p>It is a relief. If they cannot clean, they feel anxious or guilty.</p></li>
+            <li class="is-self" style="--x:60;--y:53"><div><img src="images/clean/clean-cycle-regret.webp" width="340" height="340" alt="" loading="lazy" decoding="async"><img src="images/clean/clean-cycle-chain.webp" width="340" height="340" alt="" loading="lazy" decoding="async"></div><h3>They start to doubt it</h3><p>“Am I overreacting?” They notice, but it is hard to stop.</p></li>
+            <li class="is-social" style="--x:10;--y:53"><div><img src="images/clean/clean-cycle-friends.webp" width="340" height="340" alt="" loading="lazy" decoding="async"><img src="images/clean/clean-cycle-family.webp" width="340" height="340" alt="" loading="lazy" decoding="async"></div><h3>It reaches other people</h3><p>Guests have to follow the rules. Friends and family argue about it.</p></li>
+            <li class="is-standard" style="--x:0;--y:18"><div><img src="images/clean/clean-cycle-time.webp" width="340" height="340" alt="" loading="lazy" decoding="async"><img src="images/clean/clean-cycle-washroom.webp" width="340" height="340" alt="" loading="lazy" decoding="async"></div><h3>The rules get stricter</h3><p>More places have to be clean, and it takes more time.</p></li>
+          </ol>
+        </div>
       </div>
-      <div class="detail-see-also-list">
-        <a class="detail-see-also-card" href="project-earmura.html">
-          <img src="images/earmura index.png" alt="EARMURA preview">
-          <div class="detail-see-also-copy">
-            <span>Speculative / Web Design</span>
-            <strong>EARMURA</strong>
+    </section>
+
+    <section class="coralline-section reveal" id="rules">
+      <div class="coralline-shell">
+        <header class="coralline-section__header"><div class="coralline-section-label">Core Idea</div><div class="coralline-section__intro"><h2>I turned the circle into three values that pull against each other.</h2><p>Cleaning always works right away, so the game rewards it. Players find out later what it takes from them.</p></div></header>
+        <div class="clean-half">
+          <div class="clean-mech">
+            <article><img src="images/clean/clean-finn-towel.webp" width="223" height="620" alt="Finn with a towel" loading="lazy" decoding="async"><div><h3>He cleans</h3><ul class="clean-vals"><li class="is-down" style="--s:0.78"><img src="play/clean/assets/stat-anxiety.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><b>−1</b><span>Anxiety</span></li><li class="is-up" style="--s:1.35"><img src="play/clean/assets/stat-cleanliness.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><b>+2</b><span>Cleanliness</span></li><li class="is-down" style="--s:0.78"><img src="play/clean/assets/stat-health.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><b>−1</b><span>Health</span></li></ul></div></article>
+            <article><img src="images/clean/clean-finn-walk.webp" width="324" height="620" alt="Finn walks away" loading="lazy" decoding="async"><div><h3>He leaves it</h3><ul class="clean-vals"><li class="is-up" style="--s:1.12"><img src="play/clean/assets/stat-anxiety.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><b>+1</b><span>Anxiety</span></li><li class="is-down" style="--s:0.78"><img src="play/clean/assets/stat-cleanliness.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><b>−1</b><span>Cleanliness</span></li><li class="is-up" style="--s:1.12"><img src="play/clean/assets/stat-health.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><b>+1</b><span>Health</span></li></ul></div></article>
+            <article><img src="images/clean/clean-frank-sit.webp" width="448" height="620" alt="Frank meditates" loading="lazy" decoding="async"><div><h3>He sits with Frank</h3><ul class="clean-vals"><li class="is-down" style="--s:0.6"><img src="play/clean/assets/stat-anxiety.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><b>−2</b><span>Anxiety</span></li><li class="is-up" style="--s:1.0"><img src="play/clean/assets/stat-health.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><b>+0.5</b><span>Health</span></li></ul></div></article>
           </div>
-          <div class="detail-see-also-arrow">&rarr;</div>
-        </a>
-        <a class="detail-see-also-card" href="project-five.html">
-          <img src="images/beecue index.png" alt="Bee Cue project preview">
-          <div class="detail-see-also-copy">
-            <span>Data Logic</span>
-            <strong>Bee Cue</strong>
+          <div class="clean-try" data-clean-play>
+            <div class="clean-try__face"><img src="play/clean/assets/me-0.webp" width="420" height="470" alt="" data-face="0" loading="lazy" decoding="async"><img src="play/clean/assets/me-1.webp" width="420" height="470" alt="" data-face="1" hidden loading="lazy" decoding="async"><img src="play/clean/assets/me-2.webp" width="420" height="470" alt="" data-face="2" hidden loading="lazy" decoding="async"><img src="play/clean/assets/me-3.webp" width="420" height="470" alt="" data-face="3" hidden loading="lazy" decoding="async"><p><span>Day</span> <b data-day>1</b></p></div>
+            <dl><div class="is-anxiety"><dt><img src="play/clean/assets/stat-anxiety.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><span>Anxiety</span></dt><dd><i data-bar="anxiety" style="--v:.5"></i><b data-num="anxiety">5</b></dd></div><div class="is-cleanliness"><dt><img src="play/clean/assets/stat-cleanliness.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><span>Cleanliness</span></dt><dd><i data-bar="cleanliness" style="--v:.5"></i><b data-num="cleanliness">5</b></dd></div><div class="is-health"><dt><img src="play/clean/assets/stat-health.webp" width="260" height="260" alt="" loading="lazy" decoding="async"><span>Health</span></dt><dd><i data-bar="health" style="--v:.5"></i><b data-num="health">5</b></dd></div></dl>
+            <div class="clean-try__pick" role="group" aria-label="Choose what Finn does">
+              <button type="button" data-act="clean"><img src="images/clean/clean-finn-towel.webp" width="223" height="620" alt="" loading="lazy" decoding="async"><span>Clean</span></button>
+              <button type="button" data-act="skip"><img src="images/clean/clean-finn-walk.webp" width="324" height="620" alt="" loading="lazy" decoding="async"><span>Leave it</span></button>
+              <button type="button" data-act="meditate"><img src="images/clean/clean-finn-sit.webp" width="454" height="620" alt="" loading="lazy" decoding="async"><span>Meditate</span></button>
+            </div>
+            <div class="clean-try__note" aria-live="polite">
+              <p data-note="start">What should Finn do today? Try a few days in a row.</p>
+              <p data-note="clean" hidden>He feels calmer, but he does not look better.</p>
+              <p data-note="over" hidden>That is three days of cleaning in a row. Now it takes twice as much of his health.</p>
+              <p data-note="skip" hidden>He keeps thinking about it, but his body has time to recover.</p>
+              <p data-note="meditate" hidden>He calms down without cleaning anything.</p>
+              <p data-note="end" hidden>His health is gone. He is one of the residents now.</p>
+            </div>
+            <button type="button" data-act="reset" class="clean-try__reset">Start over</button>
           </div>
-          <div class="detail-see-also-arrow">&rarr;</div>
-        </a>
+        </div>
+
+        <h3 class="clean-subhead">How the rules carry the story</h3>
+        <p class="clean-lede">The full story takes nine days, in three periods. The browser game plays one day from each.</p>
+        <div class="clean-plot" data-draw>
+          <ol>
+            <li><img src="images/clean/clean-scene-bedroom.webp" width="1000" height="495" alt="Finn’s bedroom" loading="lazy" decoding="async"><h4><span>Days 1 to 3</span> Rules and order</h4><p>Cleaning calms him down right away. His health drops a little every time.</p></li>
+            <li><img src="images/clean/clean-scene-beach.webp" width="1000" height="493" alt="Two figures by a pink sea" loading="lazy" decoding="async"><h4><span>Days 4 to 8</span> Something is strange</h4><p>The other guests look ill. He finds Frank, and learns to sit with the feeling.</p></li>
+            <li><img src="images/clean/clean-scene-memory.webp" width="1000" height="495" alt="A turquoise room full of drawers" loading="lazy" decoding="async"><h4><span>Day 9</span> Time to decide</h4><p>He knows what the island does now. The boat is waiting.</p></li>
+          </ol>
+          <h4 class="clean-plot__or">Three ways it can end</h4>
+          <ul>
+            <li><img src="images/clean/clean-res-hand.webp" width="620" height="620" alt="" loading="lazy" decoding="async"><div><h4>He stays</h4><p>A new guest arrives, and now Finn is the one who offers them a seat.</p></div></li>
+            <li><img src="images/clean/clean-finn-sit.webp" width="454" height="620" alt="" loading="lazy" decoding="async"><div><h4>He waits</h4><p>He misses the boat. There is another one next week.</p></div></li>
+            <li><img src="images/clean/clean-finn-walk.webp" width="324" height="620" alt="" loading="lazy" decoding="async"><div><h4>He leaves</h4><p>Some days he still cleans too much. Some days he makes dinner instead.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="coralline-section reveal" id="story">
+      <div class="coralline-shell">
+        <header class="coralline-section__header"><div class="coralline-section-label">Characters</div><div class="coralline-section__intro"><h2>The residents are who Finn becomes if he stays.</h2><p>They all have his face, so nobody in the game has to explain it.</p></div></header>
+        <div class="clean-cast">
+          <article class="is-finn"><div class="clean-id"><img src="images/clean/clean-card-finn.webp" width="860" height="552" alt="Island ID card for Finn" loading="lazy" decoding="async"></div><div class="clean-poses"><img src="images/clean/clean-finn-sit.webp" width="454" height="620" alt="Finn meditating" loading="lazy" decoding="async"><img src="images/clean/clean-finn-walk.webp" width="324" height="620" alt="Finn walking" loading="lazy" decoding="async"><img src="images/clean/clean-finn-towel.webp" width="223" height="620" alt="Finn, tired, with a towel" loading="lazy" decoding="async"></div><div class="clean-cast__text"><h3>Finn is the player</h3><p>He works in an office and cleans to calm down. It helps less every time, so he books a stay on an island with strict rules.</p></div></article>
+          <article class="is-frank"><div class="clean-id"><img src="images/clean/clean-card-frank.webp" width="860" height="552" alt="Island ID card for Frank" loading="lazy" decoding="async"></div><div class="clean-poses"><img src="images/clean/clean-frank-walk.webp" width="349" height="620" alt="Frank walking with a bag on a stick" loading="lazy" decoding="async"><img src="images/clean/clean-frank-sit.webp" width="448" height="620" alt="Frank meditating" loading="lazy" decoding="async"><img src="images/clean/clean-frank-pick.webp" width="465" height="620" alt="Frank picking up litter" loading="lazy" decoding="async"></div><div class="clean-cast__text"><h3>Frank stopped following the rules</h3><p>He used to clean more than anyone. Now he is the only person who never tells Finn to, and the one who teaches him to meditate.</p></div></article>
+          <article class="is-residents"><div class="clean-id"><img src="images/clean/clean-card-residents.webp" width="860" height="552" alt="Island ID card for the residents" loading="lazy" decoding="async"></div><div class="clean-poses"><img src="images/clean/clean-res-spray.webp" width="402" height="620" alt="A resident spraying disinfectant" loading="lazy" decoding="async"><img src="images/clean/clean-res-sit.webp" width="390" height="620" alt="A resident putting on hand sanitizer" loading="lazy" decoding="async"><img src="images/clean/clean-res-hand.webp" width="620" height="620" alt="A resident eating alone" loading="lazy" decoding="async"></div><div class="clean-cast__text"><h3>The residents were guests once</h3><p>Their skin has turned purple and their hair is falling out. They still look a lot like Finn, because this is what happens if he never stops.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="coralline-section reveal" id="testing">
+      <div class="coralline-shell">
+        <header class="coralline-section__header"><div class="coralline-section-label">Prototype &amp; Testing</div><div class="coralline-section__intro"><h2>I tested the story in text before drawing the island.</h2><p>Four people played it over two rounds. Their comments are shortened from my notes.</p></div></header>
+        <div class="clean-twine"><img src="images/clean/clean-twine.webp" width="1660" height="864" alt="Map of the Twine prototype, with passages branching from the start through nine days to the endings" loading="lazy" decoding="async"><div><h3>Nine days, three endings, all in text</h3><p>I built the whole story in Twine, so I could check the logic before making any pictures.</p><p class="clean-cta"><a href="play/twine/index.html" target="_blank" rel="noopener">Play the text prototype</a></p></div></div>
+
+        <div class="clean-rounds">
+          <section><h3>Round 1. Does the story make sense?</h3><ul>
+            <li class="is-wide"><img src="images/clean/clean-fix-chat.webp" width="1100" height="370" alt="Frank sitting on the beach" loading="lazy" decoding="async"><div class="clean-saids"><div class="clean-said"><img src="images/clean/clean-doll-pink.webp" width="286" height="420" alt="" loading="lazy" decoding="async"><p>The meditation feels stiff, and a bit rushed.</p></div><div class="clean-said"><img src="images/clean/clean-doll-blue.webp" width="187" height="420" alt="" loading="lazy" decoding="async"><p>The meditation has nothing to do with what came before it.</p></div></div><p class="clean-fixed">Now Finn talks to Frank first, and then they meditate.</p></li>
+            <li><img src="images/clean/clean-fix-values.webp" width="255" height="114" alt="The health value as a moving bar" loading="lazy" decoding="async"><div class="clean-saids"><div class="clean-said"><img src="images/clean/clean-doll-red.webp" width="229" height="420" alt="" loading="lazy" decoding="async"><p>My health ended up lower than when I started. Why?</p></div></div><p class="clean-fixed">It used to say “Health: 5”. Now it is a bar that moves.</p></li>
+            <li><img src="images/clean/clean-fix-magnifier.webp" width="640" height="320" alt="The magnifier among the tools" loading="lazy" decoding="async"><div class="clean-saids"><div class="clean-said"><img src="images/clean/clean-doll-yellow.webp" width="207" height="420" alt="" loading="lazy" decoding="async"><p>Is the magnifier part of the story, or can I use it every day?</p></div></div><p class="clean-fixed">It was a text link. Now it stays with the other tools.</p></li>
+          </ul></section>
+          <section><h3>Round 2. Do the pictures bother anyone?</h3><ul>
+            <li><img src="images/clean/clean-scene-bathroom.webp" width="1000" height="495" alt="The bathroom in soft green and orange" loading="lazy" decoding="async"><div class="clean-saids"><div class="clean-said"><img src="images/clean/clean-doll-pink.webp" width="286" height="420" alt="" loading="lazy" decoding="async"><p>I do not want to look at the dirt in the bathroom.</p></div></div><p class="clean-fixed">The dirt is gone.</p></li>
+            <li><img src="images/clean/clean-scene-canteen.webp" width="1000" height="493" alt="The canteen in soft pink and blue" loading="lazy" decoding="async"><div class="clean-saids"><div class="clean-said"><img src="images/clean/clean-doll-red.webp" width="229" height="420" alt="" loading="lazy" decoding="async"><p>The canteen looks so real that it bothers me.</p></div></div><p class="clean-fixed">Soft shapes, no clutter.</p></li>
+            <li><img src="images/clean/clean-fix-bacteria.webp" width="520" height="340" alt="Green and red bacteria under the magnifier" loading="lazy" decoding="async"><div class="clean-saids"><div class="clean-said"><img src="images/clean/clean-doll-yellow.webp" width="207" height="420" alt="" loading="lazy" decoding="async"><p>The bacteria look like they are from another game.</p></div></div><p class="clean-fixed">Redrawn in the colors of the island.</p></li>
+            <li><img src="images/clean/clean-scene-hallway.webp" width="1000" height="495" alt="A bright coral hallway with a green door" loading="lazy" decoding="async"><div class="clean-saids"><div class="clean-said"><img src="images/clean/clean-doll-blue.webp" width="187" height="420" alt="" loading="lazy" decoding="async"><p>The hallway is too dark to stay in for long.</p></div></div><p class="clean-fixed">Brighter, with light from the door.</p></li>
+          </ul></section>
+        </div>
+
+        <figure class="clean-advice">
+          <figcaption>Advice from a psychology professor who played the prototype</figcaption>
+          <div><p>Some players may have painful experiences behind their habits. The game should not force them to change.</p><p>So players can also stay on the island, and the game does not treat that as losing.</p></div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="coralline-section reveal" id="interface">
+      <div class="coralline-shell">
+        <header class="coralline-section__header"><div class="coralline-section-label">Interface</div><div class="coralline-section__intro"><h2>Testing changed how the tools work.</h2><p>What each tool does is shown under Final Outcome. These are the reasons behind them.</p></div></header>
+        <div class="clean-board clean-flow" data-draw>
+          <svg class="clean-arrows" viewBox="0 0 1000 860" fill="none" aria-hidden="true"><path d="M96 306 C 104 286, 122 262, 146 238" pathLength="1"/><path d="M143 251 L146 238 L133 241" pathLength="1"/><path d="M400 330 C 420 280, 372 200, 330 182" pathLength="1"/><path d="M343 180 L330 182 L338 193" pathLength="1"/><path d="M690 58 C 712 72, 726 84, 734 108" pathLength="1"/><path d="M724 100 L734 108 L737 95" pathLength="1"/><path d="M546 248 C 580 262, 630 250, 664 216" pathLength="1"/><path d="M661 229 L664 216 L651 219" pathLength="1"/><path d="M78 744 C 64 712, 72 668, 98 640" pathLength="1"/><path d="M95 653 L98 640 L86 644" pathLength="1"/><path d="M352 750 C 356 716, 300 690, 236 668" pathLength="1"/><path d="M249 665 L236 668 L244 678" pathLength="1"/><path d="M604 784 C 600 744, 624 706, 652 682" pathLength="1"/><path d="M648 694 L652 682 L639 684" pathLength="1"/><path d="M860 790 C 882 762, 862 726, 822 700" pathLength="1"/><path d="M835 700 L822 700 L828 712" pathLength="1"/></svg>
+          <ul>
+            <li style="--x:0;--y:4"><h3>Diary</h3><img src="images/clean/clean-play-diary.webp" width="1100" height="619" alt="An open diary with a photo and torn pages" loading="lazy" decoding="async"><p style="--x:0;--y:31;--w:20;--r:-2deg">Photos he takes fill up this side</p><p style="--x:28;--y:33.5;--w:25;--r:1.500deg">The gaps show how many torn pages he still has to find</p></li>
+            <li style="--x:56;--y:8"><h3>Map</h3><img src="images/clean/clean-play-map.webp" width="1100" height="619" alt="A map of the island" loading="lazy" decoding="async"><p style="--x:64;--y:0.6;--w:34;--r:1deg">Added after a player found the jumps between places too sudden</p><p style="--x:45;--y:13;--w:10.5;--r:-2deg">Frank shows up here once they have met</p></li>
+            <li style="--x:0;--y:46"><h3>Magnifier</h3><img src="images/clean/clean-play-magnifier.webp" width="1100" height="619" alt="Bacteria under a magnifying glass, with a bar comparing the two sides" loading="lazy" decoding="async"><p style="--x:1;--y:75;--w:22;--r:-2deg">This was two numbers before. Now you can watch them fight.</p><p style="--x:29;--y:75.5;--w:21;--r:2deg">And see which side is winning</p></li>
+            <li style="--x:56;--y:50"><h3>History</h3><img src="images/clean/clean-play-history.webp" width="1100" height="619" alt="Three curves for health, cleanliness and anxiety" loading="lazy" decoding="async"><p style="--x:54;--y:79;--w:21;--r:2deg">A player asked why his health had dropped</p><p style="--x:79;--y:79.5;--w:21;--r:-2deg">So each choice shows what it changed</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="coralline-section reveal" id="reflection">
+      <div class="coralline-shell">
+        <header class="coralline-section__header"><div class="coralline-section-label">Reflection</div><div class="coralline-section__intro"><h2>I stopped trying to make players quit cleaning.</h2></div></header>
+        <div class="clean-end">
+          <article><h3>What changed my mind</h3><p>When I started, I thought the game should get people to clean less. Then I interviewed people who clean a lot, and they already knew it was too much. The professor also told me not to push them. So now you can stay on the island if you want to, and the game won't tell you that you lost.</p></article>
+          <article><h3>If I had more time</h3><ol><li>I'd ask a psychologist to play the browser version first. I don't want to give it to anyone with OCD before that.</li><li>I'd find some new people to play it. So far I've only tested the text version.</li><li>I'd make the other six days of the story too. Finn changes quite fast in three days, and I'd like it to happen little by little.</li></ol></article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="clean-see-also-title" class="coralline-see-also related-work reveal">
+      <div class="coralline-shell">
+        <header>
+          <span id="clean-see-also-title">See also</span>
+        </header>
+        <div class="coralline-see-also-list">
+          <a href="project-five.html">
+            <img alt="Bee Cue project preview" src="images/beecue index.png">
+            <div><span>Predictive Support System</span><strong>Bee Cue</strong></div>
+            <b aria-hidden="true">→</b>
+          </a>
+          <a href="project-pets.html">
+            <img alt="From the Pet's Perspective project preview" src="images/pets index.png">
+            <div><span>Animal-Centered Design</span><strong>From the Pet's Perspective</strong></div>
+            <b aria-hidden="true">→</b>
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
-
-  <footer class="project-footer" aria-label="Portfolio footer">
+  <footer class="project-footer" id="contact" aria-label="Portfolio footer">
     <div class="project-footer__main">
       <a class="project-footer__name" href="index.html">Jiangnan Yin<span>/ Nevena</span></a>
       <nav class="project-footer__links" aria-label="Explore and connect">
@@ -123,7 +332,8 @@
     <div class="project-footer__meta"><span>© 2026 Jiangnan Yin</span><span>Seattle</span></div>
   </footer>
 
-<script src="translations.js"></script>
-  <script src="script.js?v=20261227-hero2"></script>
+  <script src="translations.js"></script>
+  <script src="clean.js?v=20261231-7"></script>
+  <script src="script.js?v=20261231-rail-footer"></script>
 </body>
 </html>
