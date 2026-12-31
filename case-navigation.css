@@ -5,7 +5,6 @@
 .bee-cue-page { --case-ink: var(--bee-text); --case-muted: var(--bee-muted); --case-surface: var(--bee-page-bg); }
 .pets-page { --case-ink: var(--pets-text); --case-muted: var(--pets-muted); --case-surface: var(--pets-bg); }
 .coralline-page { --case-ink: var(--coralline-text); --case-muted: var(--coralline-muted); --case-surface: var(--coralline-bg); }
-.earmura-page { --case-ink: var(--earmura-text); --case-muted: var(--earmura-muted); --case-surface: var(--earmura-bg); }
 
 body.case-nav-ready .case-study-nav {
   position: fixed;
@@ -96,16 +95,10 @@ body.case-nav-ready main section[id] {
     --case-content-width: calc(var(--case-available-width) - 2 * var(--case-content-inset));
   }
 
-  body.case-nav-ready.earmura-page.detail-page-dark main { width: 100%; }
-  body.case-nav-ready.earmura-page.detail-page-dark main::before {
-    inset-inline: var(--case-content-start) var(--case-content-end);
-  }
-
   body.case-nav-ready main > section:not(#top) {
     --bee-shell: 100%;
     --pets-shell: 100%;
     --coralline-shell: 100%;
-    --earmura-shell: 100%;
     width: var(--case-content-width);
     min-width: 0;
     max-width: none;
@@ -172,19 +165,19 @@ body.case-nav-ready main section[id] {
 
 /* Consistent editorial heading scale across the four case studies.
    Cover titles and subtitles are deliberately excluded. */
-body:is(.bee-cue-page, .pets-page, .coralline-page, .earmura-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) h2 {
+body:is(.bee-cue-page, .pets-page, .coralline-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) h2 {
   font-size: 36px;
   line-height: 1.15;
 }
 
 @media (max-width: 768px) {
-  body:is(.bee-cue-page, .pets-page, .coralline-page, .earmura-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) h2 {
+  body:is(.bee-cue-page, .pets-page, .coralline-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) h2 {
     font-size: clamp(28px, 5vw, 36px);
   }
 }
 
 /* Secondary section summaries stay subordinate to the 36px headings. */
-body:is(.bee-cue-page, .pets-page, .coralline-page, .earmura-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) > p {
+body:is(.bee-cue-page, .pets-page, .coralline-page) main > section:not(#top) :is(.case-study-copy, .pets-section__intro, .coralline-section__intro) > p {
   font-size: 16px;
   line-height: 1.65;
 }

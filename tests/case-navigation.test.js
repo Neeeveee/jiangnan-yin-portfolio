@@ -4,7 +4,7 @@ const path = require("node:path");
 const test = require("node:test");
 
 const root = path.resolve(__dirname, "..");
-for (const page of ["project-five.html", "project-pets.html", "project-sanitation.html", "project-four.html", "project-earmura.html"]) {
+for (const page of ["project-five.html", "project-pets.html", "project-sanitation.html", "project-four.html"]) {
   test(`${page}: contents and primary navigation remain separate`, () => {
     const html = fs.readFileSync(path.join(root, page), "utf8");
     assert.match(html, /<header[^>]*data-site-nav/);

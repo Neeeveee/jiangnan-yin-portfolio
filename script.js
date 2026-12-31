@@ -119,7 +119,7 @@ if (progressBar) {
 }
 
 if (siteNav) {
-  const caseNav = document.querySelector('.bee-cue-anchor-nav, .pets-anchor-nav, .coralline-anchor-nav, .earmura-anchor-nav');
+  const caseNav = document.querySelector('.bee-cue-anchor-nav, .pets-anchor-nav, .coralline-anchor-nav');
   let lastScroll = Math.max(0, window.scrollY);
   let direction = 0;
   let distance = 0;
