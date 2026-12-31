@@ -6252,6 +6252,38 @@ body.landing-dark:not(.detail-page-dark) .work-derek-placeholder-inner p {
   list-style: none;
 }
 
+/* The whole system at a glance: one line joins the three parts. */
+.coralline-system { display: grid; grid-template-columns: 0.8fr 1.5fr 0.8fr; gap: 0 clamp(20px, 3vw, 44px); margin: 0; padding: 0; list-style: none; }
+.coralline-system li { position: relative; }
+.coralline-system figure { display: flex; align-items: center; justify-content: center; height: 300px; margin: 0 0 53px; }
+.coralline-system img { display: block; width: auto; max-width: 100%; height: auto; max-height: 100%; }
+.coralline-system .is-display img { border: 6px solid #111716; border-radius: 18px; background: #fff; }
+.coralline-system li::before,
+.coralline-system li::after { content: ""; position: absolute; background: var(--coralline-text); }
+.coralline-system li::before { top: 326px; left: 0; width: 9px; height: 9px; border-radius: 50%; }
+.coralline-system li::after { top: 330px; left: 0; width: calc(100% + clamp(20px, 3vw, 44px)); height: 1px; }
+.coralline-system li:last-child::after { display: none; }
+.coralline-system h3,
+.coralline-inside h3 { margin: 0 0 6px; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
+.coralline-system p,
+.coralline-inside p { margin: 0; color: var(--coralline-muted); font-size: 15px; line-height: 1.6; }
+.coralline-system a { display: inline-flex; align-items: center; min-height: 40px; color: var(--coralline-text); font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.coralline-page .coralline-system__note { margin: 20px 0 0; color: var(--coralline-muted); font-size: 13px; line-height: 1.6; }
+.coralline-inside { max-width: 620px; margin: 88px 0 40px; }
+.coralline-inside h3 { font-size: 22px; }
+#coralline-inside,
+#coralline-display,
+#coralline-home { scroll-margin-top: calc(var(--site-nav-height, 62px) + 20px); }
+
+@media (max-width: 768px) {
+  .coralline-system { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .coralline-system figure { height: auto; margin-bottom: 20px; }
+  .coralline-system img { max-height: 300px; }
+  .coralline-system li::before,
+  .coralline-system li::after { display: none; }
+  .coralline-inside { margin: 64px 0 32px; }
+}
+
 /* Take-apart view. --u is one render pixel; every part shares one 661 x 1300 frame.
    The stage is sized from the window height so the opened view fits on one screen. */
 .coralline-explode {
@@ -6834,15 +6866,19 @@ body.landing-dark:not(.detail-page-dark) .work-derek-placeholder-inner p {
 /* Before and now, at the same height */
 .coralline-compare {
   display: grid;
-  grid-template-columns: minmax(0, 1200fr) minmax(0, 1412fr);
-  gap: 24px;
+  grid-template-columns: minmax(0, 0.8fr) 40px minmax(0, 1.2fr);
+  gap: 14px;
+  align-items: center;
   margin-top: 72px;
 }
 
-.coralline-compare .coralline-photo { margin: 0; }
-.coralline-compare img { border-radius: 16px; }
-.coralline-compare figcaption { margin-top: 12px; color: var(--coralline-muted); font-size: 14px; line-height: 1.5; }
-.coralline-compare strong { margin-right: 6px; color: var(--coralline-text); }
+.coralline-compare .coralline-photo { margin: 0; padding: 20px; border-radius: 20px; }
+.coralline-compare .is-before { background: #dfe2e4; }
+.coralline-compare .is-now { background: #b9ddd8; }
+.coralline-compare img { padding: 6px; border-radius: 14px; background: #fff; }
+.coralline-compare figcaption { margin: 0 0 14px; color: #4d5558; font-size: 14px; line-height: 1.4; }
+.coralline-compare strong { display: block; color: var(--coralline-text); font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.coralline-compare svg { width: 100%; height: auto; color: var(--coralline-text); }
 .coralline-compare__why { margin-top: 32px; }
 .coralline-compare__why p { font-size: 14px; }
 
@@ -7048,8 +7084,10 @@ body.landing-dark:not(.detail-page-dark) .work-derek-placeholder-inner p {
   .coralline-dash__plant { right: 3%; height: 70%; }
   .coralline-dash__units { gap: 14px; margin-top: 12px !important; }
   .is-clean output { margin-top: 6px; }
-  .coralline-compare { gap: 12px; margin-top: 56px; }
-  .coralline-compare img { border-radius: 8px; }
+  .coralline-compare { grid-template-columns: minmax(0, 1fr); justify-items: center; margin-top: 56px; }
+  .coralline-compare .coralline-photo { width: 100%; padding: 16px; }
+  .coralline-compare .is-before { width: 78%; }
+  .coralline-compare svg { width: 40px; transform: rotate(90deg); margin: 8px 0; }
   .coralline-home__demo { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 36px; }
   .coralline-flow { margin-right: calc((100vw - 100%) / -2); padding-bottom: 8px; overflow-x: auto; scroll-snap-type: x proximity; }
   .coralline-flow__board { width: max-content; height: auto; }

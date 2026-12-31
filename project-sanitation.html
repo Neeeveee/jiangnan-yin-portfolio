@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Iansui&family=Manrope:wght@400;500;600;700;800&family=Waiting+for+the+Sunrise&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261228-copy2">
+  <link rel="stylesheet" href="styles.css?v=20261231-system">
   <link rel="stylesheet" href="case-navigation.css?v=20261214-reading-v6">
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
 </head>
@@ -113,10 +113,35 @@
         <header class="coralline-section__header">
           <div class="coralline-section-label">Final Outcome</div>
           <div class="coralline-section__intro">
-            <h2>One shell, two kinds of core, built to come apart for maintenance.</h2>
-            <p>Each unit holds either a filter core or a soil core. In a filter unit, the lid and fan lift off and the sleeve pulls out with everything that needs replacing, so the shell stays in place.</p>
+            <h2>A purifier, a wall display and an app, designed as one system.</h2>
+            <p>The purifier looks after the air. The display guides cleaning staff in public restrooms, and the app does the same for people at home.</p>
           </div>
         </header>
+        <ol class="coralline-system">
+          <li>
+            <figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-product.webp" width="1635" height="2000" alt="Three Coralline purifiers in small, medium and large" decoding="async"></figure>
+            <h3>Purifier</h3>
+            <p>Senses the air and switches its own fan.</p>
+            <a href="#coralline-inside">See inside</a>
+          </li>
+          <li>
+            <figure class="coralline-photo is-display" data-no-lightbox><img src="images/coralline/coralline-new-display.webp" width="1400" height="906" alt="Restroom display showing that the air is fresh and nothing needs doing" decoding="async"></figure>
+            <h3>Restroom display</h3>
+            <p>Tells cleaning staff whether anything needs doing.</p>
+            <a href="#coralline-display">See the display</a>
+          </li>
+          <li>
+            <figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-app-home.webp" width="565" height="1200" alt="Home app showing fresh air, fan modes and the state of both cores" decoding="async"></figure>
+            <h3>Home app</h3>
+            <p>Keeps track of filters, watering and parts.</p>
+            <a href="#coralline-home">See the app</a>
+          </li>
+        </ol>
+        <p class="coralline-system__note">The display and app are clickable prototypes from my 2026 redesign. They have not been tested or connected to the hardware yet.</p>
+        <div class="coralline-inside" id="coralline-inside">
+          <h3>One shell, two kinds of core, built to come apart for maintenance.</h3>
+          <p>Each unit holds either a filter core or a soil core. In a filter unit, the lid and fan lift off and the sleeve pulls out with everything that needs replacing, so the shell stays in place.</p>
+        </div>
         <div class="coralline-explode is-open" data-explode>
           <div class="coralline-explode__stage" id="coralline-explode-stage">
             <div class="coralline-explode__unit" role="img" aria-label="The purifier, with its lid, ring, fan, filter layers and sleeve inside the outer shell">
@@ -362,7 +387,7 @@
             <p>The first version mixed controls for cleaning staff with controls for the home, so I split it in two. The display stays on for staff to read at a glance, and the phone app is for people who take Coralline home. I redesigned both in 2026 and have not tested them yet.</p>
           </div>
         </header>
-        <div class="coralline-app" data-app data-state="fine">
+        <div class="coralline-app" id="coralline-display" data-app data-state="fine">
           <div class="coralline-app__head">
             <h3>Restroom display</h3>
             <div class="coralline-app__moments" role="group" aria-label="Choose a situation" hidden>
@@ -425,15 +450,16 @@
           </div>
         </div>
         <div class="coralline-compare">
-          <figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-first-display.webp" width="1200" height="914" alt="First version of the display, with seven groups of numbers and controls at the same size" loading="lazy" decoding="async"><figcaption><strong>Before</strong> First version, 2025</figcaption></figure>
-          <figure class="coralline-photo" data-no-lightbox><img src="images/coralline/coralline-new-display.webp" width="1400" height="906" alt="Redesigned display, with one large message on top and three simple details below" loading="lazy" decoding="async"><figcaption><strong>Now</strong> Redesign, 2026</figcaption></figure>
+          <figure class="coralline-photo is-before" data-no-lightbox><figcaption><strong>Before</strong> First version, 2025</figcaption><img src="images/coralline/coralline-first-display.webp" width="1200" height="914" alt="First version of the display, with seven groups of numbers and controls at the same size" loading="lazy" decoding="async"></figure>
+          <svg viewBox="0 0 48 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12H45M35 3l10 9-10 9"/></svg>
+          <figure class="coralline-photo is-now" data-no-lightbox><figcaption><strong>Now</strong> Redesign, 2026</figcaption><img src="images/coralline/coralline-new-display.webp" width="1400" height="906" alt="Redesigned display, with one large message on top and three simple details below" loading="lazy" decoding="async"></figure>
         </div>
         <div class="coralline-notes coralline-compare__why">
           <article><h3>Easy to learn</h3><p>I designed for Li, a persona of a 68-year-old cleaner. The display should make sense without training.</p></article>
           <article><h3>One message first</h3><p>Every number used to have the same weight. Now large words and color say what is happening and what to do.</p></article>
           <article><h3>Fewer, plainer details</h3><p>“300.52” and model numbers became Good, Low and Change. Fan speed is automatic.</p></article>
         </div>
-        <div class="coralline-home">
+        <div class="coralline-home" id="coralline-home">
           <div class="coralline-app__head"><h3>Home app</h3></div>
           <div class="coralline-home__demo">
             <div class="coralline-phone" data-phone data-mode="auto"><div class="coralline-phone__stage"><div class="coralline-phone__view" data-view="air" data-tab="air"><h4 tabindex="-1">My Coral</h4><p>Living room</p><div class="coralline-glow" aria-hidden="true"><svg viewBox="0 0 240 240" preserveAspectRatio="none" fill="none"><path d="M-10 34 C 40 20, 80 48, 125 34 S 205 20, 250 38"/><path d="M-10 66 C 40 52, 80 80, 125 66 S 205 52, 250 70"/><path d="M-10 98 C 40 84, 80 112, 125 98 S 205 84, 250 102"/><path d="M-10 130 C 40 116, 80 144, 125 130 S 205 116, 250 134"/><path d="M-10 162 C 40 148, 80 176, 125 162 S 205 148, 250 166"/></svg><img src="images/coralline/coralline-product.webp" alt="" loading="lazy"><i></i></div><div class="coralline-phone__air"><strong>Fresh</strong><p><span>Reading</span> <output data-home-reading>12</output></p></div>
@@ -504,7 +530,7 @@
   </footer>
 
 <script src="translations.js"></script>
-  <script src="coralline.js?v=20261228-copy2"></script>
+  <script src="coralline.js?v=20261231-system"></script>
   <script src="script.js?v=20261227-hero2"></script>
 </body>
 </html>
