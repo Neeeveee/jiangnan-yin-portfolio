@@ -1,5 +1,5 @@
 /* Portfolio guide. Suggested questions use the prepared ANSWERS below. `keys` are the words that lead to an answer.
-   With AI_ENDPOINT set, typed questions go to the backend in worker/, and fall back to ANSWERS if it can't help.
+   With AI_ENDPOINT set, typed questions go to the backend in worker/, and show a retry message if the request fails.
    With AI_ENDPOINT empty, nothing typed here leaves the page. */
 (function (root, factory) {
   const api = factory();
@@ -14,8 +14,8 @@
     best: {
       q: { en: "If I only look at one project, which one?", zh: "只看一个项目的话，看哪个？" },
       a: {
-        en: "Bee Cue. It's my graduation project, a working website that helps beekeepers decide what to do when the weather, the flowers and the bees stop lining up. I designed it and built it, so you can see both sides of how I work.",
-        zh: "看 Bee Cue。这是我的毕业设计，一个真正能用的网站。天气、花期和蜜蜂的活动对不上时，它帮养蜂人判断该怎么办。设计和开发都是我做的，所以两方面的能力都能看到。",
+        en: "I'd start with Bee Cue. Nevena designed and built a working website that helps beekeepers make decisions when weather, flowering and bee activity fall out of sync. It gives you a good picture of her design and development skills.",
+        zh: "我会推荐 Bee Cue。天气、花期和蜜蜂的活动对不上时，这个网站能帮养蜂人判断该怎么办。从设计到开发都是 Nevena 自己做的，可以同时看到她这两方面的能力。",
       },
       links: [["project-five.html", "Open Bee Cue", "查看 Bee Cue"]],
       keys: ["one project", "only", "best", "recommend", "favorite", "favourite", "start with", "which project", "strongest", "只看", "推荐", "最好", "最满意", "代表作", "哪个项目", "先看"],
@@ -23,8 +23,8 @@
     beecue: {
       q: { en: "What did you do on Bee Cue?", zh: "你在 Bee Cue 里做了什么？" },
       a: {
-        en: "I led the project and made the whole website: the system structure, the prediction logic, the interaction, the charts and the front end. My teammates designed the ecological corridor and the hive sensing. The prediction starts from ecological rules, and a machine learning step corrects it. On 706 historical samples, that cut the average error by about 19%. It still needs testing across more seasons and sites.",
-        zh: "我是项目负责人，整个网站都是我做的，包括系统架构、预测逻辑、交互、数据图表和前端。生态廊道和蜂箱传感由队友负责。预测先按生态规则计算，再用机器学习修正。在 706 条历史数据上，平均误差降低了约 19%，不过还需要更多季节和地点来验证。",
+        en: "Nevena led the project and made the whole website: the system structure, the prediction logic, the interaction, the charts and the front end. Her teammates designed the ecological corridor and the hive sensing. The prediction starts from ecological rules, and a machine learning step corrects it. In a backtest on 706 historical samples, that reduced the average error by about 19%.",
+        zh: "Nevena 是项目负责人，整个网站都是她做的，包括系统架构、预测逻辑、交互、数据图表和前端。生态廊道和蜂箱传感由队友负责。预测先按生态规则计算，再用机器学习修正。在 706 条历史数据的回测中，平均误差降低了约 19%。",
       },
       links: [["project-five.html", "Open Bee Cue", "查看 Bee Cue"]],
       keys: ["bee cue", "beecue", "bee", "bees", "beekeeper", "beekeeping", "hive", "prediction", "machine learning", "graduation project", "蜜蜂", "养蜂", "蜂", "预测", "机器学习", "毕业设计", "毕设"],
@@ -32,8 +32,8 @@
     ai: {
       q: { en: "How do you use AI in your work?", zh: "你在工作里怎么用 AI？" },
       a: {
-        en: "In two ways. In Bee Cue, AI is part of the product: beekeepers compare a few strategies first, then ask an assistant about the one they opened, so the decision stays with them. In He Said It's Clean, AI helped me build: I directed the browser version and Claude Code wrote the code.",
-        zh: "主要有两种。在 Bee Cue 里，AI 是产品的一部分：养蜂人先比较几个方案，再就打开的方案向助手提问，最后还是由他们自己决定。做《He Said It's Clean》时，AI 帮我开发：网页版由我主导，代码是 Claude Code 写的。",
+        en: "Nevena uses AI in two ways. In Bee Cue, AI is part of the product: beekeepers compare a few strategies first, then ask an assistant about the one they opened, so the decision stays with them. In He Said It's Clean, AI helped her build: Nevena directed the browser version and Claude Code wrote the code.",
+        zh: "她既会把 AI 做进产品，也会用它辅助开发。比如 Bee Cue 里的养蜂人可以针对选中的方案继续问 AI，最后由自己决定。做 He Said It's Clean 时，Nevena 主导网页版的设计，代码由 Claude Code 编写。",
       },
       links: [["project-five.html", "Open Bee Cue", "查看 Bee Cue"], ["project-four.html", "Open He Said It's Clean", "查看 He Said It's Clean"]],
       keys: ["ai", "artificial intelligence", "claude", "chatgpt", "gpt", "llm", "assistant", "vibe coding", "人工智能", "大模型", "助手"],
@@ -41,8 +41,8 @@
     pets: {
       q: { en: "What is From the Pet's Perspective?", zh: "From the Pet's Perspective 是什么项目？" },
       a: {
-        en: "It's a vet clinic planned around how animals experience a visit. I started from taking my French bulldog, Meme, to the vet, and talked to three pet owners. Cats and dogs get separate routes, the waiting bench has a sheltered spot for each pet, and a display on the operating-room window tells owners what's going on. It's a design proposal and hasn't been built.",
-        zh: "这是一个从动物感受出发设计的宠物医院。起点是我带自己的法斗 Meme 去看病，之后又访谈了三位主人。猫和狗走不同的路线，等候的长椅给每只宠物留了能躲的位置，手术室窗上的屏幕会告诉主人里面正在做什么。这是设计方案，没有实际建成。",
+        en: "It's Nevena's proposal for a vet clinic designed around the animals' experience. She separated the routes for cats and dogs, gave pets sheltered places to wait beside their owners, and designed a display that shows owners what's happening during surgery.",
+        zh: "这是 Nevena 从动物的感受出发设计的宠物医院方案。猫狗走不同的路线，候诊长椅给宠物留了可以躲藏的位置，手术室窗上的屏幕也能让主人知道里面正在发生什么。",
       },
       links: [["project-pets.html", "Open the project", "查看项目"]],
       keys: ["pet", "pets", "pet's", "pet's perspective", "vet", "veterinary", "clinic", "hospital", "dog", "dogs", "cat", "cats", "animal", "bulldog", "service design", "spatial", "宠物", "医院", "动物", "狗", "猫", "法斗", "服务设计", "空间"],
@@ -50,8 +50,8 @@
     coralline: {
       q: { en: "How does Coralline work?", zh: "Coralline 是怎么工作的？" },
       a: {
-        en: "Coralline is an air purifier concept for public restrooms. A sensor reads the air and turns the fan on and off, so cleaning staff don't have to. Each unit holds either a filter or an aloe planter. I built two working prototypes, one with the filter and fan and one with the Arduino circuit. I haven't measured how well it cleans the air yet.",
-        zh: "Coralline 是给公共卫生间设计的空气净化器概念。传感器检测空气，自动开关风扇，不用保洁员操心。每台机器里可以装滤芯，也可以装芦荟种植芯。我做了两个能运行的原型：一个是滤芯加风扇，一个是 Arduino 传感电路。净化效果目前还没有测量过。",
+        en: "Coralline is an air purifier concept for public restrooms. A sensor reads the air and turns the fan on and off, so cleaning staff don't have to. Each unit holds either a filter or an aloe planter. Nevena built a filter-and-fan prototype and used a separate Arduino circuit to demonstrate sensor-controlled fan operation.",
+        zh: "Coralline 通过传感器检测空气状况，自动控制风扇，保洁员就不用一直盯着机器了。机器里可以装滤芯，也可以换成芦荟种植芯。Nevena 制作了滤芯和风扇的实物原型，并通过独立的 Arduino 电路验证了自动控制风扇的功能。",
       },
       links: [["project-sanitation.html", "Open Coralline", "查看 Coralline"]],
       keys: ["coralline", "coral", "purifier", "air", "restroom", "toilet", "arduino", "sensor", "hardware", "filter", "physical", "connected device", "iot", "净化", "空气", "卫生间", "厕所", "传感器", "硬件", "滤芯", "珊瑚"],
@@ -62,14 +62,14 @@
         en: "It's a story game about people who clean more than they want to. You play Finn, who spends three days on an island where being clean is the only rule. Cleaning calms him down every time, and every time it costs him some health. You can play it in the browser in about 10 minutes.",
         zh: "这是一个剧情游戏，讲的是那些停不下来、总在清洁的人。你扮演 Finn，在一座只要求干净的岛上住三天。每次清洁都能让他平静下来，但也会损失一点健康。浏览器里就能玩，大约 10 分钟。",
       },
-      links: [["play/clean/index.html", "Play the game", "开始试玩"], ["project-four.html", "Read how I made it", "看看制作过程"]],
+      links: [["play/clean/index.html", "Play the game", "开始试玩"], ["project-four.html", "Read about the design process", "看看制作过程"]],
       keys: ["he said it's clean", "he said its clean", "clean", "cleaning", "game", "games", "finn", "frank", "play", "ocd", "twine", "unity", "游戏", "清洁", "洁癖", "强迫", "干净", "试玩"],
     },
     background: {
       q: { en: "What's your background?", zh: "你的教育背景是什么？" },
       a: {
-        en: "I studied Art & Technology at the China Academy of Art, in a joint program with L'École de design Nantes Atlantique. Since September 2026 I've been at the University of Washington for a master's in Technology Innovation, on the Connected Devices track. I expect to finish in June 2028.",
-        zh: "本科在中国美术学院读艺术与科技，是和法国南特大西洋设计学院合办的项目。2026 年 9 月开始在华盛顿大学读 Technology Innovation 硕士，方向是 Connected Devices，预计 2028 年 6 月毕业。",
+        en: "Nevena studied Art & Technology at the China Academy of Art, in a joint program with L'École de design Nantes Atlantique. Since September 2026 she's been at the University of Washington for a master's in Technology Innovation, on the Connected Devices track. She expects to finish in June 2028.",
+        zh: "Nevena 本科在中国美术学院读艺术与科技，是和法国南特大西洋设计学院合办的项目。2026 年 9 月开始在华盛顿大学读 Technology Innovation 硕士，方向是 Connected Devices，预计 2028 年 6 月毕业。",
       },
       links: [["resume.pdf", "Open resume", "打开简历"]],
       keys: ["background", "education", "study", "studied", "school", "university", "college", "degree", "master", "graduate", "graduating", "uw", "gix", "washington", "china academy of art", "who are you", "about you", "yourself", "背景", "学校", "大学", "专业", "硕士", "本科", "学历", "教育", "毕业", "你是谁", "介绍一下", "自我介绍"],
@@ -77,8 +77,8 @@
     experience: {
       q: { en: "What work experience do you have?", zh: "你有哪些工作经历？" },
       a: {
-        en: "In 2024 I was a UX design intern at Hongkang Information Technology in Hangzhou. I designed dashboards for print analytics and worked on the front end of a cloud-printing portal. Since June 2026 I've been mentoring design students part-time at Zhikemao Creative Design.",
-        zh: "2024 年我在杭州的 Hongkang Information Technology 做 UX 设计实习，设计打印数据看板，也参与了云打印门户的前端开发。2026 年 6 月开始，我在 Zhikemao Creative Design 兼职指导学生做设计项目。",
+        en: "In 2024 Nevena was a UX design intern at Hongkang Information Technology in Hangzhou. She designed dashboards for print analytics and worked on the front end of a cloud-printing portal. Since June 2026 she's been mentoring design students part-time at Zhikemao Creative Design.",
+        zh: "2024 年 Nevena 在杭州的 Hongkang Information Technology 做 UX 设计实习，设计打印数据看板，也参与了云打印门户的前端开发。2026 年 6 月开始，她在 Zhikemao Creative Design 兼职指导学生做设计项目。",
       },
       links: [["resume.pdf", "Open resume", "打开简历"]],
       keys: ["experience", "work experience", "job", "jobs", "intern", "internship experience", "worked", "company", "career", "mentor", "resume", "cv", "经历", "经验", "实习经历", "公司", "工作过", "简历", "导师"],
@@ -86,8 +86,8 @@
     skills: {
       q: { en: "What tools do you use?", zh: "你会用哪些工具？" },
       a: {
-        en: "I design in Figma and Adobe Creative Suite, and model in Blender. I write HTML, CSS, JavaScript and Python, and use Arduino when something needs to work in real life. I've also used Unity and TouchDesigner.",
-        zh: "设计用 Figma 和 Adobe 全家桶，建模用 Blender。代码会写 HTML、CSS、JavaScript 和 Python，需要做实物原型时用 Arduino。也用过 Unity 和 TouchDesigner。",
+        en: "Nevena designs in Figma and Adobe Creative Suite, and model in Blender. She writes HTML, CSS, JavaScript and Python, and use Arduino when something needs to work in real life. She's also used Unity and TouchDesigner.",
+        zh: "Nevena 设计用 Figma 和 Adobe 全家桶，建模用 Blender。代码会写 HTML、CSS、JavaScript 和 Python，需要做实物原型时用 Arduino。也用过 Unity 和 TouchDesigner。",
       },
       links: [],
       keys: ["tool", "tools", "skill", "skills", "software", "code", "coding", "program", "programming", "figma", "blender", "python", "javascript", "front end", "frontend", "工具", "技能", "软件", "代码", "编程", "前端", "会什么"],
@@ -95,8 +95,8 @@
     testing: {
       q: { en: "How do you test your ideas?", zh: "你怎么测试自己的想法？" },
       a: {
-        en: "I put something rough in front of people early. Members of a beekeeping cooperative walked through tasks in Bee Cue. Four people played He Said It's Clean as plain text before I drew anything. Two restroom cleaners looked at a model of Coralline and told me the plants would be a chore, so self-watering went into the plan.",
-        zh: "我会尽早拿粗糙的版本给人试。Bee Cue 请养蜂合作社的成员按任务走了一遍。《He Said It's Clean》在画画面之前，先让四个人玩了纯文字版。Coralline 给两位保洁员看了实物模型，他们说照顾植物太麻烦，所以我把自动浇水加进了改进计划。",
+        en: "Nevena tests early-stage prototypes with the people they are designed for. Members of a beekeeping cooperative walked through tasks in Bee Cue. Four people played He Said It's Clean as plain text before she drew anything. Two restroom cleaners looked at a model of Coralline and told her the plants would be a chore, so self-watering went into the plan.",
+        zh: "Nevena 会在设计早期就邀请目标用户体验原型，再根据反馈迭代。Bee Cue 请养蜂合作社的成员按任务走了一遍。《He Said It's Clean》在画画面之前，先让四个人玩了纯文字版。Coralline 给两位保洁员看了实物模型，他们说照顾植物太麻烦，所以她把自动浇水加进了改进计划。",
       },
       links: [["project-five.html", "Bee Cue", "Bee Cue"], ["project-four.html", "He Said It's Clean", "He Said It's Clean"], ["project-sanitation.html", "Coralline", "Coralline"]],
       keys: ["test", "tests", "testing", "tested", "process", "research", "user research", "usability", "interview", "interviews", "feedback", "method", "测试", "流程", "调研", "研究", "用户", "访谈", "反馈", "方法", "验证"],
@@ -104,7 +104,7 @@
     contact: {
       q: { en: "How can I work with you?", zh: "想合作的话怎么联系你？" },
       a: {
-        en: "Email me at nevenayin@gmail.com. I'm happy to talk about internships, collaborations and design opportunities.",
+        en: "Email Nevena at nevenayin@gmail.com. She's open to discussing internships, collaborations and design opportunities.",
         zh: "发邮件到 nevenayin@gmail.com 就好。实习、合作和设计相关的机会都可以聊。",
       },
       links: [["mailto:nevenayin@gmail.com", "Write an email", "写邮件"], ["resume.pdf", "Open resume", "打开简历"]],
@@ -124,6 +124,13 @@
         zh: "我是像素版的 Meme，照着 Nevena 的法斗画的。回答都是提前写好的，不是实时 AI。我答不上来的，发邮件问会更快。",
       },
       keys: ["are you a robot", "are you real", "are you ai", "are you an ai", "bot", "chatbot", "robot", "机器人", "你是ai", "是真人", "真人", "meme", "who is meme", "your name", "叫什么"],
+    },
+    unavailable: {
+      a: {
+        en: "I couldn't reach the AI just now. Please try asking again in a moment.",
+        zh: "刚才没能连上 AI，等一会儿再问我一次吧。",
+      },
+      keys: [],
     },
     unknown: {
       a: {
@@ -150,9 +157,52 @@
     email: ["mailto:nevenayin@gmail.com", "Write an email", "写邮件"],
   };
 
+  const SECTION_LABELS = {
+    overview: ["Overview", "项目概况"],
+    design: ["Design", "设计方案"],
+    outcome: ["Outcome", "设计成果"],
+    challenge: ["Design challenge", "设计问题"],
+    research: ["Research", "用户研究"],
+    keyuserneeds: ["User needs", "用户需求"],
+    goal: ["Design goals", "设计目标"],
+    logic: ["Prediction logic", "预测逻辑"],
+    evaluation: ["Evaluation", "评估与测试"],
+    film: ["Project film", "项目视频"],
+    reflection: ["Reflection", "项目反思"],
+    insight: ["Research insights", "研究发现"],
+    rules: ["Game mechanics", "游戏机制"],
+    story: ["Story", "故事设定"],
+    testing: ["Playtesting", "试玩测试"],
+    interface: ["Interface", "交互界面"],
+    strategy: ["Design strategy", "设计策略"],
+    process: ["Spatial design", "空间设计"],
+    iteration: ["Iteration", "设计迭代"],
+    test: ["Prototype testing", "原型测试"],
+    feedback: ["User feedback", "用户反馈"],
+    app: ["App redesign", "界面改版"],
+    "outcome-arrival": ["Arrival routes", "到院动线"],
+    "outcome-waiting": ["Waiting & seating", "候诊与座椅"],
+    "outcome-surgery": ["Surgery display", "手术显示屏"],
+    "outcome-ward": ["Recovery wards", "病房设计"],
+    "coralline-inside": ["Purifier structure", "净化器结构"],
+    "coralline-display": ["Restroom display", "卫生间显示屏"],
+    "coralline-home": ["Home app", "家庭端 App"],
+  };
+
+  function resolveAILink(name) {
+    if (typeof name !== "string") return null;
+    if (Object.hasOwn(AI_LINKS, name)) return AI_LINKS[name];
+    const [project, section, extra] = name.split("#");
+    if (extra !== undefined || !Object.values(PAGE_FIRST).includes(project) || !Object.hasOwn(SECTION_LABELS, section)) return null;
+    const [href, en, zh] = AI_LINKS[project];
+    const label = project === "coralline" && section === "iteration"
+      ? ["Concept selection", "方案选择"] : SECTION_LABELS[section];
+    return [href + "#" + section, `${en.replace(/^Open /, "")} · ${label[0]}`, `${zh.replace(/^查看 /, "")} · ${label[1]}`];
+  }
+
   const UI = {
-    en: { launch: "Ask Meme", title: "Meme", note: "Prepared answers", aiNote: "AI answers, can be wrong", privacy: "What you type is sent to Claude, an AI by Anthropic, to write the answer. Please leave out private details.", thinking: "Meme is fetching an answer", close: "Close", panel: "Portfolio questions", greet: "Woof! I'm Meme, Nevena's French bulldog. Ask me something and I'll fetch you Nevena's answer.", aiGreet: "Woof! I'm Meme, Nevena's French bulldog. Ask me about Nevena's projects, studies or work.", more: (n) => `Show ${n} more`, placeholder: "Type a question", send: "Send" },
-    zh: { launch: "问问 Meme", title: "Meme", note: "预设回答", aiNote: "AI 回答，可能有误", privacy: "你输入的问题会发给 Anthropic 的 AI（Claude）来回答，请不要写私人信息。", thinking: "Meme 正在去叼答案", close: "关闭", panel: "作品集问答", greet: "汪！我是 Meme，Nevena 家的法斗。想知道什么就问我，我去把 Nevena 的回答叼过来。", aiGreet: "汪！我是 Meme，Nevena 家的法斗。想了解 Nevena 的项目、学习或者工作经历，都可以问我。", more: (n) => `还有 ${n} 个问题`, placeholder: "输入你的问题", send: "发送" },
+    en: { launch: "Ask Meme", title: "Meme", note: "Prepared answers", aiNote: "AI answers, can be wrong", privacy: "Your questions are sent to Claude (Anthropic) or DeepSeek depending on your region. Please leave out private details.", thinking: "Meme is fetching an answer", close: "Close", panel: "Portfolio questions", greet: "Woof! I'm Meme, Nevena's French bulldog. Ask me something and I'll fetch you Nevena's answer.", aiGreet: "Woof! I'm Meme, Nevena's French bulldog. Ask me about Nevena's projects, studies or work.", more: (n) => `Show ${n} more`, placeholder: "Type a question", send: "Send" },
+    zh: { launch: "问问 Meme", title: "Meme", note: "预设回答", aiNote: "AI 回答，可能有误", privacy: "你输入的问题会根据所在地区发送给 Claude（Anthropic）或 DeepSeek，请不要写私人信息。", thinking: "Meme 正在去叼答案", close: "关闭", panel: "作品集问答", greet: "汪！我是 Meme，Nevena 家的法斗。想知道什么就问我，我去把 Nevena 的回答叼过来。", aiGreet: "汪！我是 Meme，Nevena 家的法斗。想了解 Nevena 的项目、学习或者工作经历，都可以问我。", more: (n) => `还有 ${n} 个问题`, placeholder: "输入你的问题", send: "发送" },
   };
 
   const normalize = (text) => String(text).toLowerCase().replace(/[’‘]/g, "'").replace(/[^\p{L}\p{N}']+/gu, " ").trim();
@@ -428,7 +478,8 @@
     };
 
     const pageClass = Object.keys(PAGE_FIRST).find((name) => document.body.classList.contains(name));
-    const order = pageClass ? [PAGE_FIRST[pageClass], ...ORDER.filter((id) => id !== PAGE_FIRST[pageClass])] : ORDER;
+    const project = PAGE_FIRST[pageClass];
+    const order = project ? [project, ...ORDER.filter((id) => id !== project)] : ORDER;
     let showAll = false;
     // On this computer, use the backend started with `npm run dev` in worker/.
     const endpoint = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? "http://localhost:8787" : AI_ENDPOINT;
@@ -490,7 +541,7 @@
         return node;
       }
       node.append(el("p", "ask-answer", turn.ai || answer.a[lang]));
-      const pages = turn.ai ? (Array.isArray(turn.links) ? turn.links : []).filter((name) => Object.hasOwn(AI_LINKS, name)).map((name) => AI_LINKS[name]) : answer.links;
+      const pages = turn.ai ? (Array.isArray(turn.links) ? turn.links : []).map(resolveAILink).filter(Boolean) : answer.links;
       if (pages?.length) {
         const links = el("p", "ask-links");
         pages.forEach(([href, en, zh]) => {
@@ -508,15 +559,46 @@
       const lang = language();
       const asked = new Set(log.map((turn) => turn.id));
       const left = order.filter((id) => !asked.has(id));
+      const projectQuestions = {
+        beecue: [
+          { en: "Why compare several strategies?", zh: "为什么要比较多个策略？" },
+          { en: "How was the prediction evaluated?", zh: "预测结果是怎么验证的？" },
+        ],
+        pets: [
+          { en: "Why did Nevena make this project?", zh: "为什么 Nevena 要做这个项目？" },
+          { en: "What changed after user testing?", zh: "用户测试后修改了什么？" },
+        ],
+        coralline: [
+          { en: "Why did she choose this design?", zh: "为什么选择这个设计方案？" },
+          { en: "What did the prototypes prove?", zh: "原型实验验证了什么？" },
+        ],
+        clean: [
+          { en: "Why does cleaning cost health?", zh: "为什么清洁会消耗健康值？" },
+          { en: "What changed after playtesting?", zh: "试玩后修改了什么？" },
+        ],
+      };
+      const askedText = new Set(log.filter((turn) => turn.id !== "unavailable" && turn.page === project).map((turn) => normalize(turn.text || "")));
+      const contextual = endpoint ? (projectQuestions[project] || []).filter((q) =>
+        !Object.values(q).some((value) => askedText.has(normalize(value)))) : [];
       choices.replaceChildren();
-      (showAll ? left : left.slice(0, VISIBLE)).forEach((id) => {
-        const button = el("button", "ask-choice", ANSWERS[id].q[lang]);
+      const options = [
+        ...left.filter((id) => id === project).map((id) => ({ id, q: ANSWERS[id].q })),
+        ...contextual.map((q) => ({ q })),
+        ...left.filter((id) => id !== project).map((id) => ({ id, q: ANSWERS[id].q })),
+      ];
+      (showAll ? options : options.slice(0, VISIBLE)).forEach(({ id, q }) => {
+        const button = el("button", "ask-choice", q[lang]);
         button.type = "button";
-        button.addEventListener("click", () => { add({ id }); (finePointer() ? input : body).focus({ preventScroll: true }); });
+        button.disabled = waiting;
+        button.addEventListener("click", () => {
+          if (waiting) return;
+          if (id) add({ id, page: project }); else askAI(q[lang]);
+          (finePointer() ? input : body).focus({ preventScroll: true });
+        });
         choices.append(button);
       });
-      if (!showAll && left.length > VISIBLE) {
-        const more = el("button", "ask-more", UI[lang].more(left.length - VISIBLE));
+      if (!showAll && options.length > VISIBLE) {
+        const more = el("button", "ask-more", UI[lang].more(options.length - VISIBLE));
         more.type = "button";
         more.addEventListener("click", () => {
           showAll = true;
@@ -539,14 +621,15 @@
       save();
     };
 
-    /* Asks the backend. Whatever goes wrong, the visitor still gets a prepared answer. */
+    /* Keep connection failures distinct from answers about the portfolio. */
     const askAI = async (text) => {
       const lang = language();
-      const history = log.slice(-4).map((turn) => ({
+      const history = log.filter((turn) => turn.id !== "unavailable" && !turn.pending).slice(-4).map((turn) => ({
         question: turn.text || ANSWERS[turn.id].q?.[lang] || "",
         answer: turn.ai || ANSWERS[turn.id].a[lang],
+        page: turn.page,
       }));
-      const turn = { text, pending: true };
+      const turn = { text, pending: true, page: PAGE_FIRST[pageClass] };
       waiting = true;
       send.disabled = true;
       add(turn);
@@ -554,13 +637,13 @@
         const response = await fetch(endpoint, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ question: text, page: PAGE_FIRST[pageClass], history }),
+          body: JSON.stringify({ question: text, page: PAGE_FIRST[pageClass], history, sectionLinks: true, multiProvider: true }),
           signal: AbortSignal.timeout(AI_TIMEOUT),
         });
         const data = response.ok ? await response.json() : null;
         if (typeof data?.answer === "string" && data.answer) Object.assign(turn, { ai: data.answer, links: data.links });
       } catch (_) { /* Offline, too slow or not running. */ }
-      if (!turn.ai) turn.id = match(text);
+      if (!turn.ai) turn.id = "unavailable";
       delete turn.pending;
       waiting = false;
       send.disabled = false;
@@ -615,7 +698,7 @@
       if (!text || waiting) return;
       input.value = "";
       const id = prepared(text) || (endpoint ? null : match(text));
-      if (id) add({ id, text }); else askAI(text);
+      if (id) add({ id, text, page: PAGE_FIRST[pageClass] }); else askAI(text);
     });
 
     document.body.append(rootNode);
@@ -624,5 +707,5 @@
     new MutationObserver(renderAll).observe(document.body, { attributes: true, attributeFilter: ["data-language"] });
   }
 
-  return { ANSWERS, ORDER, AI_LINKS, match, prepared, mount };
+  return { ANSWERS, ORDER, AI_LINKS, resolveAILink, match, prepared, mount };
 });

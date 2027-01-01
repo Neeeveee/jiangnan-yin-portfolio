@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "pretest": "python3 build_projects.py",
     "test": "node --test test/*.test.js",
     "demo": "node test/fake-claude.js & wrangler dev --port 8787 --var ALLOWED_ORIGINS:http://localhost:8000,http://localhost:8001 --var ANTHROPIC_BASE_URL:http://127.0.0.1:8790 --var ANTHROPIC_API_KEY:fake; kill %1 2>/dev/null",
     "dev": "wrangler dev --port 8787 --var ALLOWED_ORIGINS:http://localhost:8000,http://localhost:8001",

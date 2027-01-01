@@ -1,11 +1,13 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ask-meme",
+  "build": { "command": "python3 build_projects.py", "watch_dir": ["build_projects.py", "../project-five.html", "../project-pets.html", "../project-sanitation.html", "../project-four.html"] },
   "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "vars": {
     // To try another model, change this one line.
     "MODEL": "claude-haiku-5-5",
+    "DEEPSEEK_MODEL": "deepseek-flash",
     // Only these websites may use the backend.
     "ALLOWED_ORIGINS": "https://www.nevenayin.com,https://nevenayin.com",
     // Typed questions answered per day, for the whole site.

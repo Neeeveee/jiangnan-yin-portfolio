@@ -23,7 +23,7 @@
 ├── play/twine/                   # He Said It's Clean 文字原型英文版（Twine 导出，译自中文测试版）
 ├── styles.css                    # 全站样式
 ├── script.js                     # 全站交互脚本
-├── ask.js / ask.css              # 桌宠 Meme 和问答（现成问题的答案在 ask.js 的 ANSWERS；访客自己打的问题交给 AI，连不上时退回 ANSWERS）
+├── ask.js / ask.css              # 桌宠 Meme 和问答（现成问题的答案在 ask.js 的 ANSWERS；访客自己打的问题交给 AI，连不上时提示重试）
 ├── street.js / street.css        # 像素小街：首页首屏、项目页页尾的下一栋（加项目时在 street.js 的 P 里加一项）
 ├── worker/                       # Meme 的 AI 后台（Cloudflare，网址 ask-meme.nevenayin.workers.dev），说明见 worker/README.md
 ├── tools/meme-sprites.py         # 生成 Meme 的动作图 images/meme-sprites.png

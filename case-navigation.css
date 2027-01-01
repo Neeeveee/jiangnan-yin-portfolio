@@ -75,7 +75,11 @@ body.case-nav-ready .case-study-nav a[aria-current="location"] {
   font-weight: 700;
 }
 
-body.case-nav-ready main section[id] {
+body.case-nav-ready main section[id],
+body.case-nav-ready main .pets-moment[id],
+body.case-nav-ready main #coralline-inside,
+body.case-nav-ready main #coralline-display,
+body.case-nav-ready main #coralline-home {
   scroll-margin-top: calc(var(--site-nav-height, 62px) + 20px);
 }
 
