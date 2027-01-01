@@ -145,7 +145,7 @@ function step(t){requestAnimationFrame(step);const dt=Math.min(40,t-(last||t))/1
  const I=c.getImageData(0,0,vw,vh);tint(I.data,vw,vh,0);c.putImageData(I,0,0);c=mc;c.drawImage(front,0,0);
  caps.forEach((e,i)=>{e.style.transform=`translate(${(mid(P[i])-cam)*U}px,${(F+8)*U+12}px)`});
  tags.forEach(g=>{const p=P[g.i];g.e.classList.toggle('on',on===g.i);const w=g.w||(g.w=g.e.offsetWidth),x=(mid(p)-cam)*U+(g.k?1:-1)*(W<700?22:34)-w/2;g.e.style.transform=`translate(${Math.max(10,Math.min(W-w-10,x))}px,${(B-p.top)*U-(g.k?40:78)}px)`});
- const hn=$('.hint'),askMe=onMeme&&!run&&!b.held;if(hn.dataset.m!==(askMe?'ask':'throw')){hn.dataset.m=askMe?'ask':'throw';words()}hn.style.opacity=askMe||!END&&!(touched||b.vx||run)?1:0;hn.style.transform=askMe?`translate(${(m.x+18-cam)*U}px,${(F-20)*U}px)`:`translate(${(b.x-cam)*U+20}px,${F*U-29}px)`;
+ const hn=$('.hint'),askMe=onMeme&&!run&&!b.held,tip=askMe||!END&&!(touched||b.vx||run);if(tip&&hn.dataset.m!==(askMe?'ask':'throw')){hn.dataset.m=askMe?'ask':'throw';words()}hn.style.opacity=tip?1:0;if(tip)hn.style.transform=askMe?`translate(${(m.x+18-cam)*U}px,${(F-20)*U}px)`:`translate(${(b.x-cam)*U+20}px,${F*U-29}px)`;
  // the introduction follows the visitor's own choice, never Meme's idle walks
  const want2=on>=0&&(touched||END&&on!==HERE)?on:-1;if(want2!==told){told=want2;clearTimeout(tt);tt=setTimeout(()=>{const p=$('.t p');p.classList.add('out');tt=setTimeout(()=>{words();p.classList.remove('out')},140)},90)}
  const fr=run?4+(t/85|0)%3:b.held?11+(t/200|0)%2:at>=0?[11,12,11,12,9,9,10,9][(t/260|0)%8]:[9,9,9,10,9,11,12,11][(t/300|0)%8];
