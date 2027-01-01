@@ -179,8 +179,17 @@
   .hero-role { bottom: 134px; }
   .project-footer { padding-bottom: 134px; }
   .case-nav-ready .project-footer { padding-bottom: 186px; }
+  /* Smaller on project pages, where Meme sits over the text. */
+  .case-nav-ready .ask { --pet: 1.5px; }
+  .case-nav-ready .ask-launcher { gap: 2px; }
+  .case-nav-ready .ask-launcher__label { padding: 1px 5px; font-size: 11px; }
   /* 16px keeps iOS from zooming in on focus. */
   .ask-form input { font-size: 16px; }
+}
+
+/* A whole number of screen pixels per sprite pixel on 3x phones, so Meme stays sharp. */
+@media (max-width: 700px) and (min-resolution: 3dppx) {
+  .case-nav-ready .ask { --pet: calc(4px / 3); }
 }
 
 @media (prefers-reduced-motion: no-preference) {
