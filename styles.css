@@ -263,6 +263,15 @@ a {
   text-align: right;
 }
 
+@media (max-width: 700px) {
+  /* svh: the height that is visible while the phone browser shows its bars. */
+  .hero-derek { min-height: 100svh; }
+  .hero-curtain { height: min(58svh, 500px); }
+  /* Shorter strands on low screens, so the letters stay above .hero-role. */
+  .curtain-item { height: max(48px, calc(var(--drop) - max(0px, 630px - 79svh))); }
+  .hero-role { max-width: min(300px, 76vw); }
+}
+
 .hero-derek-copy {
   position: absolute;
   width: 1px;
