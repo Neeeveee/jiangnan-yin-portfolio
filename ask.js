@@ -41,8 +41,8 @@
     pets: {
       q: { en: "What is From the Pet's Perspective?", zh: "From the Pet's Perspective 是什么项目？" },
       a: {
-        en: "It's a vet clinic planned around how animals experience a visit. I started from a hospital trip with my own two French bulldogs and talked to three pet owners. Cats and dogs get separate routes, the waiting bench has a sheltered spot for each pet, and a display on the operating-room window tells owners what's going on. It's a design proposal and hasn't been built.",
-        zh: "这是一个从动物感受出发设计的宠物医院。起点是我带自己的两只法斗去看病，之后又访谈了三位主人。猫和狗走不同的路线，等候的长椅给每只宠物留了能躲的位置，手术室窗上的屏幕会告诉主人里面正在做什么。这是设计方案，没有实际建成。",
+        en: "It's a vet clinic planned around how animals experience a visit. I started from taking my French bulldog, Meme, to the vet, and talked to three pet owners. Cats and dogs get separate routes, the waiting bench has a sheltered spot for each pet, and a display on the operating-room window tells owners what's going on. It's a design proposal and hasn't been built.",
+        zh: "这是一个从动物感受出发设计的宠物医院。起点是我带自己的法斗 Meme 去看病，之后又访谈了三位主人。猫和狗走不同的路线，等候的长椅给每只宠物留了能躲的位置，手术室窗上的屏幕会告诉主人里面正在做什么。这是设计方案，没有实际建成。",
       },
       links: [["project-pets.html", "Open the project", "查看项目"]],
       keys: ["pet", "pets", "pet's", "pet's perspective", "vet", "veterinary", "clinic", "hospital", "dog", "dogs", "cat", "cats", "animal", "bulldog", "service design", "spatial", "宠物", "医院", "动物", "狗", "猫", "法斗", "服务设计", "空间"],
@@ -120,8 +120,8 @@
     },
     robot: {
       a: {
-        en: "I'm Meme, one of Nevena's two French bulldogs, in pixels. The answers were written ahead of time, so I'm not a live AI. If I can't help, email works better.",
-        zh: "我是 Meme，Nevena 家两只法斗里的一只，这是我的像素版。回答都是提前写好的，不是实时 AI。我答不上来的，发邮件问会更快。",
+        en: "I'm a pixel version of Meme, Nevena's French bulldog. The answers were written ahead of time, so I'm not a live AI. If I can't help, email works better.",
+        zh: "我是像素版的 Meme，照着 Nevena 的法斗画的。回答都是提前写好的，不是实时 AI。我答不上来的，发邮件问会更快。",
       },
       keys: ["are you a robot", "are you real", "are you ai", "are you an ai", "bot", "chatbot", "robot", "机器人", "你是ai", "是真人", "真人", "meme", "who is meme", "your name", "叫什么"],
     },

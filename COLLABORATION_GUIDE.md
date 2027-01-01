@@ -24,6 +24,7 @@
 ├── styles.css                    # 全站样式
 ├── script.js                     # 全站交互脚本
 ├── ask.js / ask.css              # 桌宠 Meme 和问答（现成问题的答案在 ask.js 的 ANSWERS；访客自己打的问题交给 AI，连不上时退回 ANSWERS）
+├── street.js / street.css        # 像素小街：首页首屏、项目页页尾的下一栋（加项目时在 street.js 的 P 里加一项）
 ├── worker/                       # Meme 的 AI 后台（Cloudflare，网址 ask-meme.nevenayin.workers.dev），说明见 worker/README.md
 ├── tools/meme-sprites.py         # 生成 Meme 的动作图 images/meme-sprites.png
 ├── images/                       # 首页和项目页图片
@@ -31,6 +32,7 @@
 ├── assets/images/                # 其他项目图片资源
 ├── resume.pdf                    # 首页链接使用的简历 PDF
 ├── PORTFOLIO_VISUAL_STYLE_GUIDE.md
+├── PIXEL_STREET_GUIDE.md         # 像素小街和房子的设计规则，加新项目前先看
 └── COLLABORATION_GUIDE.md
 ```
 

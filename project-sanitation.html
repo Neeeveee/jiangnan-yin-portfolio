@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="case-navigation.css?v=20261214-reading-v6">
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
   <link rel="stylesheet" href="ask.css?v=20261231-26">
+  <link rel="stylesheet" href="street.css?v=20261231-street11">
 </head>
 <body class="coralline-page">
   <div class="progress-bar" aria-hidden="true"></div>
@@ -494,24 +495,15 @@
       </div>
     </section>
 
-    <section aria-labelledby="coralline-see-also-title" class="coralline-see-also related-work reveal">
-      <div class="coralline-shell">
-        <header>
-          <span id="coralline-see-also-title">See also</span>
-        </header>
-        <div class="coralline-see-also-list">
-          <a href="project-five.html">
-            <img alt="Bee Cue project preview" src="images/beecue index.png">
-            <div><span>Predictive Support System</span><strong>Bee Cue</strong></div>
-            <b aria-hidden="true">→</b>
-          </a>
-          <a href="project-pets.html">
-            <img alt="From the Pet's Perspective project preview" src="images/pets index.png">
-            <div><span>Animal-Centered Design</span><strong>From the Pet's Perspective</strong></div>
-            <b aria-hidden="true">→</b>
-          </a>
-        </div>
+    <section class="street street--end" data-here="coralline" aria-labelledby="next-title">
+      <canvas aria-hidden="true"></canvas>
+      <div class="t">
+        <h2 id="next-title">Next on the street</h2>
+        <p></p>
+        <a class="go" href="project-pets.html"></a>
       </div>
+      <div class="hint"></div>
+      <div class="keys"></div>
     </section>
   </main>
 
@@ -531,6 +523,7 @@
 <script src="translations.js"></script>
   <script src="coralline.js?v=20261231-system"></script>
   <script src="script.js?v=20261231-rail-footer"></script>
-  <script src="ask.js?v=20261231-26"></script>
+  <script src="street.js?v=20261231-street11"></script>
+  <script src="ask.js?v=20261231-27"></script>
 </body>
 </html>
