@@ -95,8 +95,8 @@
     testing: {
       q: { en: "How do you test your ideas?", zh: "你怎么测试自己的想法？" },
       a: {
-        en: "Nevena tests early-stage prototypes with the people they are designed for. Members of a beekeeping cooperative walked through tasks in Bee Cue. Four people played He Said It's Clean as plain text before she drew anything. Two restroom cleaners looked at a model of Coralline and told her the plants would be a chore, so self-watering went into the plan.",
-        zh: "Nevena 会在设计早期就邀请目标用户体验原型，再根据反馈迭代。Bee Cue 请养蜂合作社的成员按任务走了一遍。《He Said It's Clean》在画画面之前，先让四个人玩了纯文字版。Coralline 给两位保洁员看了实物模型，他们说照顾植物太麻烦，所以她把自动浇水加进了改进计划。",
+        en: "Nevena tests early-stage prototypes with the people they are designed for. Members of three beekeeping cooperatives walked through tasks in Bee Cue. Four people played He Said It's Clean as plain text before she drew anything. Two restroom cleaners looked at a model of Coralline and told her the plants would be a chore, so self-watering went into the plan.",
+        zh: "Nevena 会在设计早期就邀请目标用户体验原型，再根据反馈迭代。Bee Cue 请三家养蜂合作社的成员按任务走了一遍。《He Said It's Clean》在画画面之前，先让四个人玩了纯文字版。Coralline 给两位保洁员看了实物模型，他们说照顾植物太麻烦，所以她把自动浇水加进了改进计划。",
       },
       links: [["project-five.html", "Bee Cue", "Bee Cue"], ["project-four.html", "He Said It's Clean", "He Said It's Clean"], ["project-sanitation.html", "Coralline", "Coralline"]],
       keys: ["test", "tests", "testing", "tested", "process", "research", "user research", "usability", "interview", "interviews", "feedback", "method", "测试", "流程", "调研", "研究", "用户", "访谈", "反馈", "方法", "验证"],

@@ -29,6 +29,18 @@ function refreshBeeCuePlayback() {
 beeCueMotion.addEventListener('change', refreshBeeCuePlayback);
 document.addEventListener('visibilitychange', refreshBeeCuePlayback);
 
+// Mark the note that matches what the recording is showing.
+beeCueVideos.forEach((video) => {
+  const steps = [...video.closest('figure').querySelectorAll('.bee-cue-steps li')];
+  if (!steps.length) return;
+  const markStep = () => {
+    const current = steps.filter((step) => Number(step.dataset.at) <= video.currentTime).pop() || steps[0];
+    steps.forEach((step) => step.classList.toggle('is-current', step === current));
+  };
+  video.addEventListener('timeupdate', markStep);
+  markStep();
+});
+
 // Reveal each research card once, including individually on narrow screens.
 const beeCueCardObserver = new IntersectionObserver((entries) => {
   entries.forEach(({ target: card, isIntersecting }) => {
